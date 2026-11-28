@@ -134,6 +134,8 @@ static func can_open_region(region_id: String) -> bool:
 
 
 static func show_notice(owner: Node, reason: String = "station") -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	if owner == null or not owner.is_inside_tree():
 		return
 	var active: Node = owner.get_node_or_null("StorySubscriptionNotice")
@@ -153,6 +155,8 @@ static func show_notice(owner: Node, reason: String = "station") -> void:
 
 
 static func _request_subscription(owner: Node) -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	var popup: CanvasLayer = owner.get_node_or_null("StorySubscriptionNotice") as CanvasLayer
 	if popup != null:
 		popup.queue_free()
