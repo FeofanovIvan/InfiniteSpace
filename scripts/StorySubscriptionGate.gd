@@ -83,6 +83,9 @@ static func _service() -> Node:
 
 
 static func has_verified_subscription() -> bool:
+	# Explicit free QA export only; normal release builds still require entitlement.
+	if OS.has_feature("mika_free_test"):
+		return true
 	if StoryTestEntitlement.is_active():
 		return true
 	var service: Node = _service()
