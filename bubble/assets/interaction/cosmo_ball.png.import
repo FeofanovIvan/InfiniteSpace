@@ -15,9 +15,9 @@ dest_files=["res://.godot/imported/cosmo_ball.png-ed6c33d14590c6f8745f3c874c85c4
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.7
+compress/lossy_quality=0.68
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/pear.webp-3548c4b4e13bcdef7e87b4528d647a00.ct
 
 compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.75
+compress/lossy_quality=0.65
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

@@ -15,9 +15,9 @@ dest_files=["res://.godot/imported/core_glow.png-22011d7018815177408e83b518f8c81
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.7
+compress/lossy_quality=0.68
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

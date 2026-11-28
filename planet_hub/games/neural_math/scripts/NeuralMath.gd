@@ -497,7 +497,7 @@ func _next_hint() -> void:
 
 func _play_problem_audio() -> void:
 	if speaker == null: return
-	var path: String = "res://planet_hub/games/neural_math/audio/problems/%s/%s.ogg" % [learning_locale,str(_current()["id"])]
+	var path: String = "res://planet_hub/games/neural_math/audio/problems/%s/%s.mp3" % [learning_locale,str(_current()["id"])]
 	if ResourceLoader.exists(path):
 		speaker.stop()
 		speaker.stream = load(path)
@@ -506,7 +506,7 @@ func _play_problem_audio() -> void:
 func _replay_audio() -> void:
 	if hint_step < 1: return
 	var q := _current()
-	var path: String = "res://planet_hub/games/neural_math/audio/hints/%s/%s_%d.ogg" % [learning_locale,str(q["id"]),hint_step]
+	var path: String = "res://planet_hub/games/neural_math/audio/hints/%s/%s_%d.mp3" % [learning_locale,str(q["id"]),hint_step]
 	if ResourceLoader.exists(path):
 		speaker.stop()
 		speaker.stream = load(path)

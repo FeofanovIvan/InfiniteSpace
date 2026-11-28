@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="2480" height="3508" viewBox="0 0 1447 2047" xml:lang="ru">
   <title>MIKA CH01 P05 — Russian NEBULA artistic dialogue draft</title>
   <desc>Editable transparent A4 overlay; ten stable speech IDs; the original pink home-world artwork and all character faces are preserved. Awaiting creative approval before six-language localization.</desc>
   <defs>
     <filter id="softShadow" x="-18%" y="-25%" width="145%" height="180%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.7" result="shadowBlur"/>
-      <feOffset in="shadowBlur" dx="2.2" dy="3.5" result="shifted"/>
-      <feComponentTransfer in="shifted" result="softAlpha"><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
-      <feMerge><feMergeNode in="softAlpha"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.7" result="shadowBlur" />
+      <feOffset in="shadowBlur" dx="2.2" dy="3.5" result="shifted" />
+      <feComponentTransfer in="shifted" result="softAlpha"><feFuncA type="linear" slope="0.35" /></feComponentTransfer>
+      <feMerge><feMergeNode in="softAlpha" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
-    <linearGradient id="aiNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102D56" stop-opacity="0.96"/><stop offset="1" stop-color="#160D3A" stop-opacity="0.97"/></linearGradient>
-    <linearGradient id="mikaPaper" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#FFFEF9"/><stop offset="1" stop-color="#FFF1C7"/></linearGradient>
-    <linearGradient id="authorPaper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFEF8"/><stop offset="1" stop-color="#EAF8FF"/></linearGradient>
-    <linearGradient id="stormPaper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF7DC"/><stop offset="1" stop-color="#FFE5BF"/></linearGradient>
+    <linearGradient id="aiNavy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102D56" stop-opacity="0.96" /><stop offset="1" stop-color="#160D3A" stop-opacity="0.97" /></linearGradient>
+    <linearGradient id="mikaPaper" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#FFFEF9" /><stop offset="1" stop-color="#FFF1C7" /></linearGradient>
+    <linearGradient id="authorPaper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFEF8" /><stop offset="1" stop-color="#EAF8FF" /></linearGradient>
+    <linearGradient id="stormPaper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF7DC" /><stop offset="1" stop-color="#FFE5BF" /></linearGradient>
     <style>
       .author{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:750;fill:#233454;letter-spacing:-0.2px}
       .speech{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:790;fill:#223454;letter-spacing:-0.2px}
@@ -21,25 +21,25 @@
     </style>
   </defs>
 
-  <!-- F01, beat 1: the AI lands the paperwork gag and is clearly nonhuman. -->
+  
   <g id="CH01_P05_L001" data-frame="1" data-speaker-id="CHR_013" data-kind="ai_core_voice" filter="url(#softShadow)">
-    <path d="M94 63 H426 L449 84 V174 L430 193 H96 L75 174 V84 Z" fill="url(#aiNavy)" stroke="#65EFF0" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M105 76 H213" stroke="#FFB347" stroke-width="4.4" stroke-linecap="round"/>
-    <path d="M415 180 H433" stroke="#FFA74D" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="430" cy="87" r="4.6" fill="#8DFFF3"/>
+    <path d="M94 63 H426 L449 84 V174 L430 193 H96 L75 174 V84 Z" fill="url(#aiNavy)" stroke="#65EFF0" stroke-width="4" stroke-linejoin="round" />
+    <path d="M105 76 H213" stroke="#FFB347" stroke-width="4.4" stroke-linecap="round" />
+    <path d="M415 180 H433" stroke="#FFA74D" stroke-width="4" stroke-linecap="round" />
+    <circle cx="430" cy="87" r="4.6" fill="#8DFFF3" />
     <text id="TXT_CH01_P05_L001" class="hud" font-size="21.9">
       <tspan x="105" y="113" font-size="28" fill="#86FAF4">Конечно!</tspan>
       <tspan x="105" y="148">Ты же сам указал</tspan>
       <tspan x="105" y="177" fill="#FFE0A5">имя в анкете!</tspan>
     </text>
-    <path d="M208 196 Q222 210 239 217 M230 196 Q245 216 257 224" fill="none" stroke="#74E8F5" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="3 8" opacity="0.9"/>
+    <path d="M208 196 Q222 210 239 217 M230 196 Q245 216 257 224" fill="none" stroke="#74E8F5" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="3 8" opacity="0.9" />
   </g>
 
-  <!-- F01, beat 2: Mika's bubble lives left of his face, tail to his mouth. -->
+  
   <g id="CH01_P05_L002" data-frame="1" data-speaker-id="CHR_001" data-kind="speech" filter="url(#softShadow)">
-    <path d="M78 351 H403 L559 308 L443 387 V459 Q443 480 422 480 H78 Q54 480 54 458 V374 Q54 351 78 351 Z" fill="url(#mikaPaper)" stroke="#2C3C5D" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M79 363 H163" stroke="#FFB738" stroke-width="4.4" stroke-linecap="round"/>
-    <path d="M402 467 H425" stroke="#9668E1" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M78 351 H403 L559 308 L443 387 V459 Q443 480 422 480 H78 Q54 480 54 458 V374 Q54 351 78 351 Z" fill="url(#mikaPaper)" stroke="#2C3C5D" stroke-width="4" stroke-linejoin="round" />
+    <path d="M79 363 H163" stroke="#FFB738" stroke-width="4.4" stroke-linecap="round" />
+    <path d="M402 467 H425" stroke="#9668E1" stroke-width="3.5" stroke-linecap="round" />
     <text id="TXT_CH01_P05_L002" class="speech" font-size="20.1">
       <tspan x="82" y="393">Поможешь мне понять,</tspan>
       <tspan x="82" y="427">что стало с моим домом,</tspan>
@@ -47,22 +47,22 @@
     </text>
   </g>
 
-  <!-- F01, beat 3: the AI invites the story without being threatening. -->
+  
   <g id="CH01_P05_L003" data-frame="1" data-speaker-id="CHR_013" data-kind="ai_core_voice" filter="url(#softShadow)">
-    <path d="M1041 357 H1363 L1397 380 V452 L1368 476 H1041 L1018 455 V379 Z" fill="url(#aiNavy)" stroke="#65EFF0" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M1047 372 H1145" stroke="#FFAE42" stroke-width="4.4" stroke-linecap="round"/>
-    <circle cx="1377" cy="382" r="4" fill="#80FFEE"/>
-    <text id="TXT_CH01_P05_L003" class="hud" font-size="21.3">
+    <path d="M1041 357 H1363 L1397 380 V452 L1368 476 H1041 L1018 455 V379 Z" fill="url(#aiNavy)" stroke="#65EFF0" stroke-width="4" stroke-linejoin="round" />
+    <path d="M1047 372 H1145" stroke="#FFAE42" stroke-width="4.4" stroke-linecap="round" />
+    <circle cx="1377" cy="382" r="4" fill="#80FFEE" />
+    <text id="TXT_CH01_P05_L003" class="hud" font-size="21.3" transform="matrix(1 0 0 1 -8.3288 0)">
       <tspan x="1045" y="412">Расскажи мне о своём доме.</tspan>
       <tspan x="1045" y="446" fill="#AEFAF8">Каким он был?</tspan>
     </text>
   </g>
 
-  <!-- F02, pink homeworld: Mika's spoken recollection points across the memory gutter. -->
+  
   <g id="CH01_P05_L004" data-frame="2" data-speaker-id="CHR_001" data-kind="speech_recollection" filter="url(#softShadow)">
-    <path d="M728 572 H1005 Q1038 572 1038 603 V740 Q1038 769 1006 769 H730 L639 791 L698 712 V601 Q698 572 728 572 Z" fill="url(#mikaPaper)" stroke="#2D3B62" stroke-width="3.7" stroke-linejoin="round"/>
-    <path d="M722 585 H810" stroke="#F8A83B" stroke-width="4.2" stroke-linecap="round"/>
-    <path d="M997 754 H1019" stroke="#9266E1" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M728 572 H1005 Q1038 572 1038 603 V740 Q1038 769 1006 769 H730 L639 791 L698 712 V601 Q698 572 728 572 Z" fill="url(#mikaPaper)" stroke="#2D3B62" stroke-width="3.7" stroke-linejoin="round" />
+    <path d="M722 585 H810" stroke="#F8A83B" stroke-width="4.2" stroke-linecap="round" />
+    <path d="M997 754 H1019" stroke="#9266E1" stroke-width="3.5" stroke-linecap="round" />
     <text id="TXT_CH01_P05_L004" class="speech" font-size="19.2">
       <tspan x="723" y="620">Мы жили на огромном</tspan>
       <tspan x="723" y="660" fill="#B36A11">розовом газовом</tspan>
@@ -71,12 +71,11 @@
     </text>
   </g>
 
-  <!-- F02: the narrator is moved into the lower-right of the left frame,
-       beside Mika closing his eyes. The pink city frame remains unobstructed. -->
+  
   <g id="CH01_P05_L005" data-frame="2" data-speaker-id="CHR_004" data-kind="narration" filter="url(#softShadow)">
-    <path d="M452 829 H610 Q633 829 633 851 V968 Q633 991 610 991 H452 Q430 991 430 968 V851 Q430 829 452 829 Z" fill="url(#authorPaper)" stroke="#2B3B60" stroke-width="3.4"/>
-    <path d="M432 850 V970" stroke="#9669DF" stroke-width="7.5" stroke-linecap="round"/>
-    <path d="M452 842 H516" stroke="#32D4E9" stroke-width="4" stroke-linecap="round"/>
+    <path d="M452 829 H610 Q633 829 633 851 V968 Q633 991 610 991 H452 Q430 991 430 968 V851 Q430 829 452 829 Z" fill="url(#authorPaper)" stroke="#2B3B60" stroke-width="3.4" />
+    <path d="M432 850 V970" stroke="#9669DF" stroke-width="7.5" stroke-linecap="round" />
+    <path d="M452 842 H516" stroke="#32D4E9" stroke-width="4" stroke-linecap="round" />
     <text id="TXT_CH01_P05_L005" class="author" font-size="16">
       <tspan x="453" y="866">Мика прикрыл</tspan>
       <tspan x="453" y="898">глаза. Перед ним</tspan>
@@ -85,30 +84,30 @@
     </text>
   </g>
 
-  <!-- F03, Mika sees the recollection break: short breath-catching line. -->
+  
   <g id="CH01_P05_L006" data-frame="3" data-speaker-id="CHR_001" data-kind="speech" filter="url(#softShadow)">
-    <path d="M364 1199 H500 Q528 1199 528 1224 V1269 Q528 1292 502 1292 H399 L324 1320 L354 1266 V1225 Q354 1199 364 1199 Z" fill="url(#mikaPaper)" stroke="#293D5F" stroke-width="3.7" stroke-linejoin="round"/>
-    <path d="M367 1211 H420" stroke="#FFC344" stroke-width="4" stroke-linecap="round"/>
+    <path d="M364 1199 H500 Q528 1199 528 1224 V1269 Q528 1292 502 1292 H399 L324 1320 L354 1266 V1225 Q354 1199 364 1199 Z" fill="url(#mikaPaper)" stroke="#293D5F" stroke-width="3.7" stroke-linejoin="round" />
+    <path d="M367 1211 H420" stroke="#FFC344" stroke-width="4" stroke-linecap="round" />
     <text id="TXT_CH01_P05_L006" class="speech" font-size="24.2">
       <tspan x="372" y="1259">Но потом…</tspan>
     </text>
   </g>
 
-  <!-- F04, energetic author impact: clear genre shift from warm memory to storm. -->
+  
   <g id="CH01_P05_L007" data-frame="4" data-speaker-id="CHR_004" data-kind="narration_impact" filter="url(#softShadow)">
-    <path d="M606 1059 L634 1066 L648 1048 L676 1059 H911 L941 1050 L963 1071 L950 1104 L961 1143 L936 1169 H608 L585 1146 L593 1108 L580 1076 Z" fill="url(#stormPaper)" stroke="#CC507B" stroke-width="3.8" stroke-linejoin="round"/>
-    <path d="M605 1083 H681" stroke="#FF9D31" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M606 1059 L634 1066 L648 1048 L676 1059 H911 L941 1050 L963 1071 L950 1104 L961 1143 L936 1169 H608 L585 1146 L593 1108 L580 1076 Z" fill="url(#stormPaper)" stroke="#CC507B" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M605 1083 H681" stroke="#FF9D31" stroke-width="4.8" stroke-linecap="round" />
     <text id="TXT_CH01_P05_L007" class="impact" font-size="24">
       <tspan x="621" y="1109">И ВДРУГ…</tspan>
       <tspan x="621" y="1149" font-size="30.2" fill="#B3345B">ГРЯНУЛ ШТОРМ!</tspan>
     </text>
   </g>
 
-  <!-- F05, city bends and the evacuation begins. Mika's terrified face stays clear. -->
+  
   <g id="CH01_P05_L008" data-frame="5" data-speaker-id="CHR_004" data-kind="narration" filter="url(#softShadow)">
-    <path d="M1180 1054 H1384 Q1407 1054 1407 1077 V1195 Q1407 1219 1383 1219 H1178 Q1156 1219 1156 1195 V1078 Q1156 1054 1180 1054 Z" fill="url(#authorPaper)" stroke="#293858" stroke-width="3.6"/>
-    <path d="M1158 1076 V1198" stroke="#FF9A3F" stroke-width="8.5" stroke-linecap="round"/>
-    <path d="M1180 1067 H1268" stroke="#5BDDEB" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1180 1054 H1384 Q1407 1054 1407 1077 V1195 Q1407 1219 1383 1219 H1178 Q1156 1219 1156 1195 V1078 Q1156 1054 1180 1054 Z" fill="url(#authorPaper)" stroke="#293858" stroke-width="3.6" />
+    <path d="M1158 1076 V1198" stroke="#FF9A3F" stroke-width="8.5" stroke-linecap="round" />
+    <path d="M1180 1067 H1268" stroke="#5BDDEB" stroke-width="4" stroke-linecap="round" />
     <text id="TXT_CH01_P05_L008" class="author" font-size="17.2">
       <tspan x="1181" y="1097">Мир менялся.</tspan>
       <tspan x="1181" y="1130">Города теряли форму.</tspan>
@@ -117,22 +116,22 @@
     </text>
   </g>
 
-  <!-- F06, Mika is sad. An amber speech bubble with subtle violet trim, not a thought balloon. -->
+  
   <g id="CH01_P05_L009" data-frame="6" data-speaker-id="CHR_001" data-kind="speech" filter="url(#softShadow)">
-    <path d="M480 1799 H687 Q716 1799 716 1828 V1904 Q716 1930 688 1930 H478 Q451 1930 451 1905 V1898 L404 1879 L451 1850 V1827 Q451 1799 480 1799 Z" fill="url(#mikaPaper)" stroke="#293C5E" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M477 1813 H555" stroke="#9B76E1" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M480 1799 H687 Q716 1799 716 1828 V1904 Q716 1930 688 1930 H478 Q451 1930 451 1905 V1898 L404 1879 L451 1850 V1827 Q451 1799 480 1799 Z" fill="url(#mikaPaper)" stroke="#293C5E" stroke-width="4" stroke-linejoin="round" />
+    <path d="M477 1813 H555" stroke="#9B76E1" stroke-width="4.6" stroke-linecap="round" />
     <text id="TXT_CH01_P05_L009" class="speech" font-size="22.4">
       <tspan x="480" y="1851">Я успел улететь…</tspan>
       <tspan x="480" y="1896" fill="#7952BA">И вот я здесь.</tspan>
     </text>
   </g>
 
-  <!-- F07, emotional question: preserve the protagonist's eyes and outstretched hands. -->
+  
   <g id="CH01_P05_L010" data-frame="7" data-speaker-id="CHR_001" data-kind="speech_question" filter="url(#softShadow)">
-    <path d="M1147 1573 H1371 Q1401 1573 1401 1601 V1719 Q1401 1746 1373 1746 H1151 L1102 1804 L1117 1701 V1602 Q1117 1573 1147 1573 Z" fill="url(#mikaPaper)" stroke="#273A5A" stroke-width="4.3" stroke-linejoin="round"/>
-    <path d="M1145 1587 H1237" stroke="#FFB738" stroke-width="4.8" stroke-linecap="round"/>
-    <path d="M1361 1731 H1380" stroke="#A274E6" stroke-width="3.4" stroke-linecap="round"/>
-    <text id="TXT_CH01_P05_L010" class="speech" font-size="20.8">
+    <path d="M1147 1573 H1371 Q1401 1573 1401 1601 V1719 Q1401 1746 1373 1746 H1151 L1102 1804 L1117 1701 V1602 Q1117 1573 1147 1573 Z" fill="url(#mikaPaper)" stroke="#273A5A" stroke-width="4.3" stroke-linejoin="round" />
+    <path d="M1145 1587 H1237" stroke="#FFB738" stroke-width="4.8" stroke-linecap="round" />
+    <path d="M1361 1731 H1380" stroke="#A274E6" stroke-width="3.4" stroke-linecap="round" />
+    <text id="TXT_CH01_P05_L010" class="speech" font-size="20.8" transform="matrix(1 0 0 1 -14.1357 0)">
       <tspan x="1144" y="1616">Теперь скажи…</tspan>
       <tspan x="1144" y="1653">Что случилось</tspan>
       <tspan x="1144" y="1689">с моим миром?</tspan>

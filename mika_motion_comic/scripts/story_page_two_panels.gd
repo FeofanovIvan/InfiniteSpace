@@ -1211,7 +1211,7 @@ func _prepare_page_three() -> void:
 		if third_page.load_webp_from_buffer(FileAccess.get_file_as_bytes(PAGE_THREE_FILE)) == OK:
 			_page_three_texture = ImageTexture.create_from_image(third_page)
 	if _page_three_texture == null:
-		_page_three_texture = load(PAGE_THREE_FILE) as Texture2D
+		_page_three_texture = MIKA_PAGE_ASSEMBLER.from_legacy(PAGE_THREE_FILE, str(MobileLocale.language))
 	if _page_three_texture == null:
 		push_error("MIKA Story: could not open page three image: " + PAGE_THREE_FILE)
 
@@ -1228,7 +1228,7 @@ func _prepare_page_four() -> void:
 		if fourth_page.load_webp_from_buffer(FileAccess.get_file_as_bytes(PAGE_FOUR_FILE)) == OK:
 			_page_four_texture = ImageTexture.create_from_image(fourth_page)
 	if _page_four_texture == null:
-		_page_four_texture = load(PAGE_FOUR_FILE) as Texture2D
+		_page_four_texture = MIKA_PAGE_ASSEMBLER.from_legacy(PAGE_FOUR_FILE, str(MobileLocale.language))
 	if _page_four_texture == null:
 		push_error("MIKA Story: could not open page four image: " + PAGE_FOUR_FILE)
 
@@ -1245,7 +1245,7 @@ func _prepare_page_five() -> void:
 		if fifth_page.load_webp_from_buffer(FileAccess.get_file_as_bytes(PAGE_FIVE_FILE)) == OK:
 			_page_five_texture = ImageTexture.create_from_image(fifth_page)
 	if _page_five_texture == null:
-		_page_five_texture = load(PAGE_FIVE_FILE) as Texture2D
+		_page_five_texture = MIKA_PAGE_ASSEMBLER.from_legacy(PAGE_FIVE_FILE, str(MobileLocale.language))
 	if _page_five_texture == null:
 		push_error("MIKA Story: could not open page five image: " + PAGE_FIVE_FILE)
 
@@ -1262,7 +1262,7 @@ func _prepare_page_six() -> void:
 		if sixth_page.load_webp_from_buffer(FileAccess.get_file_as_bytes(PAGE_SIX_FILE)) == OK:
 			_page_six_texture = ImageTexture.create_from_image(sixth_page)
 	if _page_six_texture == null:
-		_page_six_texture = load(PAGE_SIX_FILE) as Texture2D
+		_page_six_texture = MIKA_PAGE_ASSEMBLER.from_legacy(PAGE_SIX_FILE, str(MobileLocale.language))
 	if _page_six_texture == null:
 		push_error("MIKA Story: could not open page six image: " + PAGE_SIX_FILE)
 
@@ -1279,7 +1279,7 @@ func _prepare_page_seven() -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(PAGE_SEVEN_FILE)) == OK:
 			_page_seven_texture = ImageTexture.create_from_image(sheet)
 	if _page_seven_texture == null:
-		_page_seven_texture = load(PAGE_SEVEN_FILE) as Texture2D
+		_page_seven_texture = MIKA_PAGE_ASSEMBLER.from_legacy(PAGE_SEVEN_FILE, str(MobileLocale.language))
 	if _page_seven_texture == null:
 		push_error("MIKA Story: could not open page seven image: " + PAGE_SEVEN_FILE)
 
@@ -1304,7 +1304,7 @@ func _prepare_chapter_two_page(one: bool) -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(path)) == OK:
 			result = ImageTexture.create_from_image(sheet)
 	if result == null:
-		result = load(path) as Texture2D
+		result = MIKA_PAGE_ASSEMBLER.from_legacy(path, str(MobileLocale.language))
 	if result == null:
 		push_error("MIKA Story: could not open chapter-two comic image: " + path)
 	if one:
@@ -1325,7 +1325,7 @@ func _prepare_chapter_two_page_three() -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(CHAPTER_TWO_PAGE_THREE)) == OK:
 			_ch02_page_three_texture = ImageTexture.create_from_image(sheet)
 	if _ch02_page_three_texture == null:
-		_ch02_page_three_texture = load(CHAPTER_TWO_PAGE_THREE) as Texture2D
+		_ch02_page_three_texture = MIKA_PAGE_ASSEMBLER.from_legacy(CHAPTER_TWO_PAGE_THREE, str(MobileLocale.language))
 	if _ch02_page_three_texture == null:
 		push_error("MIKA Story: missing original PDF 2-3 artwork: " + CHAPTER_TWO_PAGE_THREE)
 
@@ -1342,7 +1342,7 @@ func _prepare_chapter_two_page_four() -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(CHAPTER_TWO_PAGE_FOUR)) == OK:
 			_ch02_page_four_texture = ImageTexture.create_from_image(sheet)
 	if _ch02_page_four_texture == null:
-		_ch02_page_four_texture = load(CHAPTER_TWO_PAGE_FOUR) as Texture2D
+		_ch02_page_four_texture = MIKA_PAGE_ASSEMBLER.from_legacy(CHAPTER_TWO_PAGE_FOUR, str(MobileLocale.language))
 	if _ch02_page_four_texture == null:
 		push_error("MIKA Story: missing original PDF 2-4 artwork: " + CHAPTER_TWO_PAGE_FOUR)
 
@@ -1359,7 +1359,7 @@ func _prepare_chapter_three_page_one() -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(CHAPTER_THREE_PAGE_ONE)) == OK:
 			_ch03_page_one_texture = ImageTexture.create_from_image(sheet)
 	if _ch03_page_one_texture == null:
-		_ch03_page_one_texture = load(CHAPTER_THREE_PAGE_ONE) as Texture2D
+		_ch03_page_one_texture = MIKA_PAGE_ASSEMBLER.from_legacy(CHAPTER_THREE_PAGE_ONE, str(MobileLocale.language))
 	if _ch03_page_one_texture == null:
 		push_error("MIKA Story: missing original PDF 3-1 artwork: " + CHAPTER_THREE_PAGE_ONE)
 
@@ -1383,7 +1383,7 @@ func _prepare_chapter_three_page(path: String, second: bool) -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(path)) == OK:
 			result = ImageTexture.create_from_image(sheet)
 	if result == null:
-		result = load(path) as Texture2D
+		result = MIKA_PAGE_ASSEMBLER.from_legacy(path, str(MobileLocale.language))
 	if result == null:
 		push_error("MIKA Story: missing original chapter-three PDF artwork: " + path)
 	if second:
@@ -1404,7 +1404,7 @@ func _prepare_chapter_three_page_four() -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(CHAPTER_THREE_PAGE_FOUR)) == OK:
 			_ch03_page_four_texture = ImageTexture.create_from_image(sheet)
 	if _ch03_page_four_texture == null:
-		_ch03_page_four_texture = load(CHAPTER_THREE_PAGE_FOUR) as Texture2D
+		_ch03_page_four_texture = MIKA_PAGE_ASSEMBLER.from_legacy(CHAPTER_THREE_PAGE_FOUR, str(MobileLocale.language))
 	if _ch03_page_four_texture == null:
 		push_error("MIKA Story: missing original PDF 3-4 artwork: " + CHAPTER_THREE_PAGE_FOUR)
 
@@ -1429,7 +1429,7 @@ func _prepare_chapter_four_page(two: bool) -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(path)) == OK:
 			result = ImageTexture.create_from_image(sheet)
 	if result == null:
-		result = load(path) as Texture2D
+		result = MIKA_PAGE_ASSEMBLER.from_legacy(path, str(MobileLocale.language))
 	if result == null:
 		push_error("MIKA Story: missing original chapter-four PDF artwork: " + path)
 	if two:
@@ -1450,7 +1450,7 @@ func _prepare_chapter_four_page_three() -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(CHAPTER_FOUR_PAGE_THREE)) == OK:
 			_ch04_page_three_texture = ImageTexture.create_from_image(sheet)
 	if _ch04_page_three_texture == null:
-		_ch04_page_three_texture = load(CHAPTER_FOUR_PAGE_THREE) as Texture2D
+		_ch04_page_three_texture = MIKA_PAGE_ASSEMBLER.from_legacy(CHAPTER_FOUR_PAGE_THREE, str(MobileLocale.language))
 	if _ch04_page_three_texture == null:
 		push_error("MIKA Story: missing original PDF 4-3 artwork: " + CHAPTER_FOUR_PAGE_THREE)
 
@@ -1475,7 +1475,7 @@ func _prepare_chapter_four_later_page(four: bool) -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(path)) == OK:
 			result = ImageTexture.create_from_image(sheet)
 	if result == null:
-		result = load(path) as Texture2D
+		result = MIKA_PAGE_ASSEMBLER.from_legacy(path, str(MobileLocale.language))
 	if result == null:
 		push_error("MIKA Story: missing original chapter-four PDF artwork: " + path)
 	if four:
@@ -1503,7 +1503,7 @@ func _prepare_chapter_five_page(one: bool) -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(path)) == OK:
 			texture = ImageTexture.create_from_image(sheet)
 	if texture == null:
-		texture = load(path) as Texture2D
+		texture = MIKA_PAGE_ASSEMBLER.from_legacy(path, str(MobileLocale.language))
 	if texture == null:
 		push_error("MIKA Story: missing Chapter 5 PDF artwork " + path)
 	if one:
@@ -1530,7 +1530,7 @@ func _prepare_chapter_five_later_page(three: bool) -> void:
 		if sheet.load_webp_from_buffer(FileAccess.get_file_as_bytes(path)) == OK:
 			texture = ImageTexture.create_from_image(sheet)
 	if texture == null:
-		texture = load(path) as Texture2D
+		texture = MIKA_PAGE_ASSEMBLER.from_legacy(path, str(MobileLocale.language))
 	if texture == null:
 		push_error("MIKA Story: missing original Chapter 5 PDF page: " + path)
 	if three:
@@ -1567,7 +1567,7 @@ func _prepare_panel_artwork(panel_id: String) -> void:
 		if _page_two_texture == null:
 			_page_two_texture = _ch01_p02_bridge.call("selected_texture") as Texture2D
 			if _page_two_texture == null:
-				_page_two_texture = load(PAGE_FILE) as Texture2D
+				_page_two_texture = MIKA_PAGE_ASSEMBLER.from_legacy(PAGE_FILE, str(MobileLocale.language))
 	# Decode at the PAGE boundary, not all PDFs at the start of a long story.
 	# A single A4 WebP is ~35 MB once decoded; mobile should hold only one.
 	if panel_id.begins_with("p03_"):

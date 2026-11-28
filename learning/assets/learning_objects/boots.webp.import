@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/boots.webp-1e1f3a14401966655bb13cbf9bd62b1c.c
 
 compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.75
+compress/lossy_quality=0.65
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

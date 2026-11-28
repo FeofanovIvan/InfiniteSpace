@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/snail_body.webp-06b71b9804a85c3dfe48b4ee9af4f
 
 compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.75
+compress/lossy_quality=0.65
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

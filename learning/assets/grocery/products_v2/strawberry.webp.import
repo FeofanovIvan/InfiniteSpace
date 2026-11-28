@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/strawberry.webp-d79030680c7f2df63972c4c4fd9b5
 
 compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.75
+compress/lossy_quality=0.65
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

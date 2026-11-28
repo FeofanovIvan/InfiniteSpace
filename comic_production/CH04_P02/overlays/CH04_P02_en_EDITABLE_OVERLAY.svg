@@ -26,13 +26,13 @@
 <path d="M 600,226 Q 598,251 609,270 Q 637,253 639,228 Z" fill="#F9E4FD" stroke="#C784CE" stroke-width="5" stroke-linejoin="round"/>
 <rect x="476" y="132" width="274" height="99" rx="41" fill="#F9E4FD" stroke="#C784CE" stroke-width="5"/>
 <ellipse cx="511" cy="149" rx="14" ry="5" fill="#F3C7F8"/>
-<text x="501.0" y="191.11" font-family="Noto Sans" font-stretch="semi-condensed" font-size="31" font-weight="700" fill="#633B6A">Буль-буль…</text>
+<text x="501.0" y="191.11" font-family="Noto Sans" font-stretch="semi-condensed" font-size="31" font-weight="700" fill="#633B6A">Bool-bool…</text>
 </g>
 <g id="CH04_P02_L005" data-speaker="Фазовый принц" data-kind="sfx">
 <path d="M 921,284 Q 916,336 963,404 Q 955,338 960,286 Z" fill="#E2FBFE" stroke="#3ABBD1" stroke-width="5" stroke-linejoin="round"/>
 <rect x="806" y="200" width="241" height="92" rx="41" fill="#E2FBFE" stroke="#3ABBD1" stroke-width="5"/>
 <ellipse cx="841" cy="217" rx="14" ry="5" fill="#A6EEF5"/>
-<text x="831.0" y="254.06" font-family="Noto Sans" font-stretch="semi-condensed" font-size="26" font-weight="700" fill="#205769">Ш-ш-ш…</text>
+<text x="831.0" y="254.06" font-family="Noto Sans" font-stretch="semi-condensed" font-size="26" font-weight="700" fill="#205769">Shhh…</text>
 </g>
 <g id="CH04_P02_L006" data-speaker="Мика" data-kind="thought">
 <path d="M 1048 353 Q 1072 307 1123 337 Q 1167 305 1203 336 Q 1255 321 1279 360 Q 1348 371 1326 422 Q 1351 470 1296 493 Q 1265 526 1228 499 Q 1184 531 1138 500 Q 1073 522 1053 487 Q 1009 460 1026 434 Q 1008 380 1048 353 Z" fill="#EEE1FF" stroke="#9D75C6" stroke-width="5"/>
@@ -101,7 +101,7 @@
 <path d="M 1398,1812 Q 1408,1840 1473,1872 Q 1447,1842 1437,1814 Z" fill="#E2FBFE" stroke="#3ABBD1" stroke-width="5" stroke-linejoin="round"/>
 <rect x="1297" y="1716" width="293" height="101" rx="41" fill="#E2FBFE" stroke="#3ABBD1" stroke-width="5"/>
 <ellipse cx="1332" cy="1733" rx="14" ry="5" fill="#A6EEF5"/>
-<text x="1322.0" y="1776.73" font-family="Noto Sans" font-stretch="semi-condensed" font-size="33" font-weight="700" fill="#205769">Шу-у… Буль…</text>
+<text x="1322.0" y="1776.73" font-family="Noto Sans" font-stretch="semi-condensed" font-size="33" font-weight="700" fill="#205769">Shooo… Bool…</text>
 </g>
 <g id="CH04_P02_L015" data-speaker="Мика (переводит)" data-kind="trans">
 <rect x="87" y="2287" width="1628" height="194" rx="19" fill="#13102A" opacity="0.12"/>

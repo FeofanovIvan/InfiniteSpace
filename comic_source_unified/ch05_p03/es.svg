@@ -32,7 +32,7 @@
 <path d="M 94 1915 h 54" stroke="#FFA957" stroke-width="7" stroke-linecap="round" />
 <path d="M 1107 2053 h 51" stroke="#FFA957" stroke-width="6" stroke-linecap="round" />
 <rect x="93" y="1923" width="104" height="27" rx="8" fill="#F0AC56" />
-<text x="145" y="1943" fill="#182745" font-size="18" text-anchor="middle" font-family="DejaVu Sans" font-weight="700">АРХИВ</text>
+<text x="145" y="1943" fill="#182745" font-size="18" text-anchor="middle" font-family="DejaVu Sans" font-weight="700">ARCHIVO</text>
 <text x="97.0" y="1994.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#F8FBFF"><tspan x="97.0" dy="0">Hace tiempo teníamos un aspecto algo distinto y</tspan><tspan x="97.0" dy="42">vivíamos en otro mundo.</tspan></text></g>
 <g id="CH05_P03_L005" data-kind="archive" data-speaker="Центральный архив" data-frame="F04">
 <rect x="1369" y="1904" width="1027" height="171" rx="21" fill="#000B1D" opacity=".21" />
@@ -40,7 +40,7 @@
 <path d="M 1388 1915 h 54" stroke="#FFA957" stroke-width="7" stroke-linecap="round" />
 <path d="M 2313 2053 h 51" stroke="#FFA957" stroke-width="6" stroke-linecap="round" />
 <rect x="1387" y="1923" width="104" height="27" rx="8" fill="#F0AC56" />
-<text x="1439" y="1943" fill="#182745" font-size="18" text-anchor="middle" font-family="DejaVu Sans" font-weight="700">АРХИВ</text>
+<text x="1439" y="1943" fill="#182745" font-size="18" text-anchor="middle" font-family="DejaVu Sans" font-weight="700">ARCHIVO</text>
 <text x="1391.0" y="1994.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#F8FBFF"><tspan x="1391.0" dy="0">Pero la tormenta también llegó hasta nosotros.</tspan><tspan x="1391.0" dy="42">Tuvimos que evacuar.</tspan></text></g>
 <g id="CH05_P03_L006" data-kind="archive" data-speaker="Центральный архив" data-frame="F05">
 <rect x="99" y="3096" width="1110" height="231" rx="21" fill="#000B1D" opacity=".21" />
@@ -48,6 +48,6 @@
 <path d="M 118 3107 h 54" stroke="#FFA957" stroke-width="7" stroke-linecap="round" />
 <path d="M 1126 3305 h 51" stroke="#FFA957" stroke-width="6" stroke-linecap="round" />
 <rect x="117" y="3115" width="104" height="27" rx="8" fill="#F0AC56" />
-<text x="169" y="3135" fill="#182745" font-size="18" text-anchor="middle" font-family="DejaVu Sans" font-weight="700">АРХИВ</text>
+<text x="169" y="3135" fill="#182745" font-size="18" text-anchor="middle" font-family="DejaVu Sans" font-weight="700">ARCHIVO</text>
 <text x="121.0" y="3186.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#F8FBFF"><tspan x="121.0" dy="0">Por entonces ya habíamos estudiado las anomalías</tspan><tspan x="121.0" dy="41">gravitatorias y aprendido a atravesarlas. Así pudimos</tspan><tspan x="121.0" dy="41">dejar nuestro antiguo mundo.</tspan></text></g>
 </svg>

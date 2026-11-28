@@ -1,4 +1,5 @@
 extends Control
+# MIKA_COMIC_DOWNLOAD_GRID_V1
 ## Native story checkpoint catalogue. The newest chapter returns to the main
 ## save; previous chapter sections replay in an independent progress lane.
 
@@ -257,6 +258,8 @@ var _heading: Label
 var _close: Button
 var _scroll: ScrollContainer
 var _list: VBoxContainer
+var _comic_download_screen: Control
+const COMIC_DOWNLOAD_WORDS := {"ru": "Скачать комикс", "en": "Download comic", "pt_BR": "Baixar quadrinho", "es": "Descargar cómic", "fr": "Télécharger la BD", "de": "Comic herunterladen"}
 
 
 func _ready() -> void:
@@ -402,6 +405,51 @@ func _rebuild_items() -> void:
 	hint.add_theme_font_size_override("font_size", 18)
 	hint.add_theme_color_override("font_color", Color("95c9e8"))
 	_list.add_child(hint)
+	# Permanent completion, not the active replay position or unlocked final chapter.
+	if not StoryProgress.completed_ending_beat().is_empty():
+		var download := Button.new()
+		download.name = "DownloadCompletedComic"
+		download.text = str(COMIC_DOWNLOAD_WORDS.get(language, COMIC_DOWNLOAD_WORDS["en"])) + " · PDF"
+		download.custom_minimum_size = Vector2(0.0, 72.0)
+		download.mouse_filter = Control.MOUSE_FILTER_PASS
+		download.focus_mode = Control.FOCUS_NONE
+		download.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+		download.add_theme_font_size_override("font_size", 21)
+		download.add_theme_color_override("font_color", Color("eaffff"))
+		download.add_theme_stylebox_override("normal", _style(Color("23557a"), Color("6bd5f5"), 18))
+		download.add_theme_stylebox_override("hover", _style(Color("2c729c"), Color("a2f5ff"), 18))
+		download.add_theme_stylebox_override("pressed", _style(Color("1b6477"), Color("b2ffff"), 18))
+		download.pressed.connect(_open_comic_download)
+		_list.add_child(download)
+
+
+func _open_comic_download() -> void:
+	if StoryProgress.completed_ending_beat().is_empty() or is_instance_valid(_comic_download_screen):
+		return
+	var drawing: Image = null
+	var drawing_path := "user://mika_story_ending2_drawing.png"
+	if FileAccess.file_exists(drawing_path):
+		var loaded := Image.load_from_file(drawing_path)
+		if loaded != null and not loaded.is_empty():
+			drawing = loaded
+	var screen_script: Script = load("res://mika_motion_comic/scripts/comic_completion_screen.gd") as Script
+	if screen_script == null:
+		return
+	_comic_download_screen = screen_script.new() as Control
+	_comic_download_screen.call("setup", drawing, true)
+	_comic_download_screen.connect("continue_pressed", _close_comic_download)
+	add_child(_comic_download_screen)
+	_comic_download_screen.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_panel.hide()
+	_veil.hide()
+
+
+func _close_comic_download() -> void:
+	if is_instance_valid(_comic_download_screen):
+		_comic_download_screen.queue_free()
+	_comic_download_screen = null
+	_panel.show()
+	_veil.show()
 
 
 func _choose_arc(arc_id: String) -> void:

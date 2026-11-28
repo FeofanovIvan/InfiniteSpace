@@ -1,55 +1,55 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="2480" height="3508" viewBox="0 0 1447 2047" xml:lang="ru">
   <title>MIKA / InfiniteSpace — CH01 P06 — NEBULA Russian lettering</title>
   <desc>Transparent, editable lettering. AI: dark cyan panels; Mika: warm speech bubbles; narrator: pale cream rectangles; Bubble: playful sonic effect. Stable line IDs for ElevenLabs and Godot. First Russian draft.</desc>
   <defs>
     <filter id="shadow" x="-18%" y="-25%" width="145%" height="180%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.1" result="blur"/>
-      <feOffset in="blur" dx="2.7" dy="3.3" result="shift"/>
-      <feComponentTransfer in="shift" result="alpha"><feFuncA type="linear" slope="0.47"/></feComponentTransfer>
-      <feMerge><feMergeNode in="alpha"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.1" result="blur" />
+      <feOffset in="blur" dx="2.7" dy="3.3" result="shift" />
+      <feComponentTransfer in="shift" result="alpha"><feFuncA type="linear" slope="0.47" /></feComponentTransfer>
+      <feMerge><feMergeNode in="alpha" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
     <linearGradient id="ai" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B2F53" stop-opacity="0.96"/><stop offset="1" stop-color="#241042" stop-opacity="0.97"/>
+      <stop offset="0" stop-color="#0B2F53" stop-opacity="0.96" /><stop offset="1" stop-color="#241042" stop-opacity="0.97" />
     </linearGradient>
     <linearGradient id="paper" x1="0" y1="0" x2="0.9" y2="1">
-      <stop offset="0" stop-color="#FFFEF6"/><stop offset="1" stop-color="#FFE9B2"/>
+      <stop offset="0" stop-color="#FFFEF6" /><stop offset="1" stop-color="#FFE9B2" />
     </linearGradient>
     <linearGradient id="narrator" x1="0" y1="0" x2="0.9" y2="1">
-      <stop offset="0" stop-color="#FFFDF5"/><stop offset="1" stop-color="#E8F7FF"/>
+      <stop offset="0" stop-color="#FFFDF5" /><stop offset="1" stop-color="#E8F7FF" />
     </linearGradient>
     <linearGradient id="beeps" x1="0" y1="0" x2="0.9" y2="1">
-      <stop offset="0" stop-color="#FFF5BB"/><stop offset="1" stop-color="#FFCAE7"/>
+      <stop offset="0" stop-color="#FFF5BB" /><stop offset="1" stop-color="#FFCAE7" />
     </linearGradient>
     <linearGradient id="destination" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#41216F" stop-opacity="0.97"/><stop offset="0.58" stop-color="#1D3364" stop-opacity="0.96"/><stop offset="1" stop-color="#062F4A" stop-opacity="0.96"/>
+      <stop offset="0" stop-color="#41216F" stop-opacity="0.97" /><stop offset="0.58" stop-color="#1D3364" stop-opacity="0.96" /><stop offset="1" stop-color="#062F4A" stop-opacity="0.96" />
     </linearGradient>
-    <style><![CDATA[
+    <style>
       .ai-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:750;fill:#EDFDFD;letter-spacing:-0.1px}
       .mika-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:760;fill:#273456;letter-spacing:-0.12px}
       .author-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:740;fill:#243854;letter-spacing:-0.12px}
       .sound-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;fill:#AD276C;letter-spacing:0.4px}
       .title-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;fill:#FFFDF6;letter-spacing:0.8px}
-    ]]></style>
+    </style>
   </defs>
 
-  <!-- F01: a theory, deliberately provisional. The pink planet remains visible below. -->
+  
   <g id="CH01_P06_L001" data-frame="1" data-speaker-id="CHR_013" data-kind="ai_core_voice" filter="url(#shadow)">
-    <path d="M69 53 H558 L577 73 V157 L554 179 H69 L51 159 V74 Z" fill="url(#ai)" stroke="#72F5F0" stroke-width="3.7" stroke-linejoin="round"/>
-    <path d="M74 67 H183" stroke="#FFA943" stroke-width="4.5" stroke-linecap="round"/>
-    <circle cx="555" cy="73" r="4.5" fill="#A7FFF6"/>
+    <path d="M69 53 H558 L577 73 V157 L554 179 H69 L51 159 V74 Z" fill="url(#ai)" stroke="#72F5F0" stroke-width="3.7" stroke-linejoin="round" />
+    <path d="M74 67 H183" stroke="#FFA943" stroke-width="4.5" stroke-linecap="round" />
+    <circle cx="555" cy="73" r="4.5" fill="#A7FFF6" />
     <text id="TXT_CH01_P06_L001" class="ai-text" font-size="21.7">
       <tspan x="77" y="102">Похоже, шторм вызвали</tspan>
       <tspan x="77" y="130" fill="#B4FFFA">гравитационные, магнитные</tspan>
       <tspan x="77" y="158">и пространственные аномалии.</tspan>
     </text>
-    <path d="M108 184 Q121 195 138 204 M148 186 Q166 200 187 208" stroke="#82F1F8" stroke-width="3.1" stroke-linecap="round" stroke-dasharray="3 9" fill="none"/>
+    <path d="M108 184 Q121 195 138 204 M148 186 Q166 200 187 208" stroke="#82F1F8" stroke-width="3.1" stroke-linecap="round" stroke-dasharray="3 9" fill="none" />
   </g>
 
-  <!-- F02: the core AI admits its observational limit. -->
+  
   <g id="CH01_P06_L002" data-frame="2" data-speaker-id="CHR_013" data-kind="ai_core_voice" filter="url(#shadow)">
-    <path d="M1104 65 H1382 L1400 83 V242 L1380 258 H1107 L1088 241 V86 Z" fill="url(#ai)" stroke="#6AEBF2" stroke-width="3.5" stroke-linejoin="round"/>
-    <path d="M1112 80 H1191" stroke="#FFA84B" stroke-width="4.3" stroke-linecap="round"/>
+    <path d="M1104 65 H1382 L1400 83 V242 L1380 258 H1107 L1088 241 V86 Z" fill="url(#ai)" stroke="#6AEBF2" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M1112 80 H1191" stroke="#FFA84B" stroke-width="4.3" stroke-linecap="round" />
     <text id="TXT_CH01_P06_L002" class="ai-text" font-size="18.9">
       <tspan x="1110" y="111">Буря могла охватить</tspan>
       <tspan x="1110" y="141">не только твой мир,</tspan>
@@ -57,13 +57,13 @@
       <tspan x="1110" y="204">Её точный масштаб</tspan>
       <tspan x="1110" y="234" fill="#A4F8F3">нам пока неизвестен.</tspan>
     </text>
-    <path d="M1233 265 Q1243 281 1259 292 M1276 264 Q1289 281 1306 291" stroke="#8EF8FF" stroke-width="3" stroke-dasharray="4 9" stroke-linecap="round" fill="none"/>
+    <path d="M1233 265 Q1243 281 1259 292 M1276 264 Q1289 281 1306 291" stroke="#8EF8FF" stroke-width="3" stroke-dasharray="4 9" stroke-linecap="round" fill="none" />
   </g>
 
-  <!-- F03: local observation, not a false claim about the entire Universe. -->
+  
   <g id="CH01_P06_L003" data-frame="3" data-speaker-id="CHR_013" data-kind="ai_core_voice" filter="url(#shadow)">
-    <path d="M74 548 H361 L382 570 V742 L361 765 H75 L53 742 V570 Z" fill="url(#ai)" stroke="#6DEEF5" stroke-width="3.5" stroke-linejoin="round"/>
-    <path d="M75 563 H157" stroke="#F7B251" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M74 548 H361 L382 570 V742 L361 765 H75 L53 742 V570 Z" fill="url(#ai)" stroke="#6DEEF5" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M75 563 H157" stroke="#F7B251" stroke-width="4.4" stroke-linecap="round" />
     <text id="TXT_CH01_P06_L003" class="ai-text" font-size="19.5">
       <tspan x="80" y="603">Но в той части</tspan>
       <tspan x="80" y="637">Вселенной, которую</tspan>
@@ -73,11 +73,11 @@
     </text>
   </g>
 
-  <!-- F03, beat 2: next destination, placed alongside the two holographic galaxies. -->
+  
   <g id="CH01_P06_L004" data-frame="3" data-speaker-id="CHR_013" data-kind="ai_core_voice" filter="url(#shadow)">
-    <path d="M592 519 H833 L854 540 V747 L832 769 H589 L569 747 V541 Z" fill="url(#ai)" stroke="#6CEBFA" stroke-width="3.5" stroke-linejoin="round"/>
-    <path d="M591 533 H682" stroke="#FFB04A" stroke-width="4.2" stroke-linecap="round"/>
-    <text id="TXT_CH01_P06_L004" class="ai-text" font-size="18.4">
+    <path d="M592 519 H833 L854 540 V747 L832 769 H589 L569 747 V541 Z" fill="url(#ai)" stroke="#6CEBFA" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M591 533 H682" stroke="#FFB04A" stroke-width="4.2" stroke-linecap="round" />
+    <text id="TXT_CH01_P06_L004" class="ai-text" font-size="18.4" transform="matrix(1 0 0 1 -9.11913 0)">
       <tspan x="598" y="560">Попробуй добраться</tspan>
       <tspan x="598" y="592" fill="#9FFAF9">до Большого</tspan>
       <tspan x="598" y="624" fill="#9FFAF9">Магелланова Облака.</tspan>
@@ -88,44 +88,44 @@
     </text>
   </g>
 
-  <!-- F04: the AI announces only a gift, and Mika's warm bubble turns toward him. -->
+  
   <g id="CH01_P06_L005" data-frame="4" data-speaker-id="CHR_013" data-kind="ai_core_voice" filter="url(#shadow)">
-    <path d="M1151 450 H1385 L1401 467 V565 L1385 580 H1148 L1132 562 V468 Z" fill="url(#ai)" stroke="#6CEBFA" stroke-width="3.5" stroke-linejoin="round"/>
-    <path d="M1155 465 H1241" stroke="#FFAD4A" stroke-width="4.3" stroke-linecap="round"/>
+    <path d="M1151 450 H1385 L1401 467 V565 L1385 580 H1148 L1132 562 V468 Z" fill="url(#ai)" stroke="#6CEBFA" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M1155 465 H1241" stroke="#FFAD4A" stroke-width="4.3" stroke-linecap="round" />
     <text id="TXT_CH01_P06_L005" class="ai-text" font-size="22.5">
       <tspan x="1156" y="507">А у меня для тебя</tspan>
       <tspan x="1156" y="549" fill="#FFE3A5">есть подарок!</tspan>
     </text>
   </g>
   <g id="CH01_P06_L006" data-frame="4" data-speaker-id="CHR_001" data-kind="speech" filter="url(#shadow)">
-    <path d="M933 690 H1054 L1106 657 L1086 729 Q1083 756 1057 756 H932 Q909 756 909 733 V714 Q909 690 933 690 Z" fill="url(#paper)" stroke="#344067" stroke-width="3.7" stroke-linejoin="round"/>
-    <path d="M932 702 H986" stroke="#FFB23A" stroke-width="4.1" stroke-linecap="round"/>
+    <path d="M933 690 H1054 L1106 657 L1086 729 Q1083 756 1057 756 H932 Q909 756 909 733 V714 Q909 690 933 690 Z" fill="url(#paper)" stroke="#344067" stroke-width="3.7" stroke-linejoin="round" />
+    <path d="M932 702 H986" stroke="#FFB23A" stroke-width="4.1" stroke-linecap="round" />
     <text id="TXT_CH01_P06_L006" class="mika-text" font-size="29.6"><tspan x="946" y="738" fill="#A65A9F">Правда?!</tspan></text>
   </g>
 
-  <!-- F05: the mysterious helper audibly appears off-camera. Leave the globe open. -->
+  
   <g id="CH01_P06_L007" data-frame="5" data-speaker-id="CHR_014" data-kind="bubble_sfx_offscreen" filter="url(#shadow)">
-    <path d="M577 844 L592 826 L605 838 L622 821 L640 836 L664 825 L682 840 L706 832 L718 852 L744 846 L749 867 L765 884 L746 898 L744 917 L717 918 L709 940 L689 930 L667 945 L648 930 L624 941 L611 919 L586 921 L584 897 L565 885 L584 867 Z" fill="url(#beeps)" stroke="#D648A1" stroke-width="3.7" stroke-linejoin="round"/>
+    <path d="M577 844 L592 826 L605 838 L622 821 L640 836 L664 825 L682 840 L706 832 L718 852 L744 846 L749 867 L765 884 L746 898 L744 917 L717 918 L709 940 L689 930 L667 945 L648 930 L624 941 L611 919 L586 921 L584 897 L565 885 L584 867 Z" fill="url(#beeps)" stroke="#D648A1" stroke-width="3.7" stroke-linejoin="round" />
     <text id="TXT_CH01_P06_L007" class="sound-text" font-size="22.7">
       <tspan x="599" y="875">БИП-БИП!</tspan>
       <tspan x="626" y="908" font-size="19.9" fill="#8E4BC4">БИ-ИП!</tspan>
     </text>
-    <path d="M756 832 Q776 815 794 829 M760 949 Q778 970 799 946" stroke="#EFA7FF" stroke-width="5.3" stroke-linecap="round" fill="none"/>
+    <path d="M756 832 Q776 815 794 829 M760 949 Q778 970 799 946" stroke="#EFA7FF" stroke-width="5.3" stroke-linecap="round" fill="none" />
   </g>
   <g id="CH01_P06_L008" data-frame="5" data-speaker-id="CHR_001" data-kind="speech_question_surprise" filter="url(#shadow)">
-    <path d="M606 1059 H811 Q838 1059 838 1085 V1157 Q838 1184 811 1184 H609 Q583 1184 583 1159 V1137 L498 1080 L587 1101 V1086 Q587 1059 606 1059 Z" fill="url(#paper)" stroke="#344069" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M607 1073 H675" stroke="#F7A835" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M606 1059 H811 Q838 1059 838 1085 V1157 Q838 1184 811 1184 H609 Q583 1184 583 1159 V1137 L498 1080 L587 1101 V1086 Q587 1059 606 1059 Z" fill="url(#paper)" stroke="#344069" stroke-width="4" stroke-linejoin="round" />
+    <path d="M607 1073 H675" stroke="#F7A835" stroke-width="4.6" stroke-linecap="round" />
     <text id="TXT_CH01_P06_L008" class="mika-text" font-size="26">
       <tspan x="617" y="1112">А?!</tspan>
       <tspan x="617" y="1154" font-size="24" fill="#9E53B5">Что это?!</tspan>
     </text>
   </g>
 
-  <!-- F06: narrator typography is distinct; Bubble and Mika remain visible in elevator. -->
+  
   <g id="CH01_P06_L009" data-frame="6" data-speaker-id="CHR_004" data-kind="narration" filter="url(#shadow)">
-    <path d="M1158 1052 H1382 Q1402 1052 1402 1074 V1185 Q1402 1207 1381 1207 H1158 Q1137 1207 1137 1185 V1075 Q1137 1052 1158 1052 Z" fill="url(#narrator)" stroke="#334466" stroke-width="3.4"/>
-    <path d="M1140 1072 V1188" stroke="#9865DB" stroke-width="7" stroke-linecap="round"/>
-    <path d="M1159 1066 H1239" stroke="#37CFE8" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M1158 1052 H1382 Q1402 1052 1402 1074 V1185 Q1402 1207 1381 1207 H1158 Q1137 1207 1137 1185 V1075 Q1137 1052 1158 1052 Z" fill="url(#narrator)" stroke="#334466" stroke-width="3.4" />
+    <path d="M1140 1072 V1188" stroke="#9865DB" stroke-width="7" stroke-linecap="round" />
+    <path d="M1159 1066 H1239" stroke="#37CFE8" stroke-width="3.8" stroke-linecap="round" />
     <text id="TXT_CH01_P06_L009" class="author-text" font-size="18">
       <tspan x="1163" y="1094" font-size="20.8" fill="#9B50AD">Баббл — живой</tspan>
       <tspan x="1163" y="1127">помощник с ИИ.</tspan>
@@ -134,24 +134,24 @@
     </text>
   </g>
 
-  <!-- F07: it was not mischief but a biological gas release. Mika escapes the elevator. -->
+  
   <g id="CH01_P06_L010" data-frame="7" data-speaker-id="CHR_001" data-kind="speech_panic" filter="url(#shadow)">
-    <path d="M106 1244 L129 1252 L145 1237 L168 1248 L190 1237 L206 1249 L232 1239 L248 1253 L275 1248 L283 1267 L308 1267 L306 1284 L329 1296 L311 1315 L322 1334 L294 1338 L280 1359 L254 1352 L230 1372 L210 1355 L183 1363 L163 1348 L136 1354 L124 1334 L99 1329 L107 1311 L89 1297 L104 1281 L94 1263 Z" fill="url(#paper)" stroke="#BE5082" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M106 1244 L129 1252 L145 1237 L168 1248 L190 1237 L206 1249 L232 1239 L248 1253 L275 1248 L283 1267 L308 1267 L306 1284 L329 1296 L311 1315 L322 1334 L294 1338 L280 1359 L254 1352 L230 1372 L210 1355 L183 1363 L163 1348 L136 1354 L124 1334 L99 1329 L107 1311 L89 1297 L104 1281 L94 1263 Z" fill="url(#paper)" stroke="#BE5082" stroke-width="3.8" stroke-linejoin="round" />
     <text id="TXT_CH01_P06_L010" class="mika-text" font-size="19.7">
       <tspan x="131" y="1283" fill="#B43C79">Фу-у, Баббл!</tspan>
       <tspan x="131" y="1313" font-size="18.7">Я подожду тебя</tspan>
       <tspan x="151" y="1343" font-size="20.4">в шаттле!</tspan>
     </text>
-    <path d="M308 1337 Q397 1366 474 1379 L322 1326" fill="url(#paper)" stroke="#BE5082" stroke-width="3.1" stroke-linejoin="round"/>
+    <path d="M308 1337 Q397 1366 474 1379 L322 1326" fill="url(#paper)" stroke="#BE5082" stroke-width="3.1" stroke-linejoin="round" />
   </g>
   <g id="SFX_CH01_P06_F07_GAS" data-frame="7" data-speaker-id="CHR_014" data-kind="bubble_gas_release_sfx" filter="url(#shadow)">
     <text class="sound-text" x="312" y="1438" font-size="23" style="fill:#F4FFAC;paint-order:stroke fill" stroke="#245A4D" stroke-width="3" transform="rotate(-11 312 1438)">ПФ-Ф!</text>
-    <path d="M311 1409 Q327 1391 326 1377 M350 1408 Q366 1392 367 1378" fill="none" stroke="#B1FA72" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+    <path d="M311 1409 Q327 1391 326 1377 M350 1408 Q366 1392 367 1378" fill="none" stroke="#B1FA72" stroke-width="5" stroke-linecap="round" opacity="0.9" />
   </g>
   <g id="CH01_P06_L011" data-frame="7" data-speaker-id="CHR_004" data-kind="narration_comic_reveal" filter="url(#shadow)">
-    <path d="M77 1462 H678 Q696 1462 696 1484 V1573 Q696 1595 675 1595 H76 Q56 1595 56 1574 V1484 Q56 1462 77 1462 Z" fill="url(#narrator)" stroke="#3A4268" stroke-width="3.5"/>
-    <path d="M58 1486 V1577" stroke="#F89E46" stroke-width="8.5" stroke-linecap="round"/>
-    <path d="M81 1475 H171" stroke="#AD76DD" stroke-width="4" stroke-linecap="round"/>
+    <path d="M77 1462 H678 Q696 1462 696 1484 V1573 Q696 1595 675 1595 H76 Q56 1595 56 1574 V1484 Q56 1462 77 1462 Z" fill="url(#narrator)" stroke="#3A4268" stroke-width="3.5" />
+    <path d="M58 1486 V1577" stroke="#F89E46" stroke-width="8.5" stroke-linecap="round" />
+    <path d="M81 1475 H171" stroke="#AD76DD" stroke-width="4" stroke-linecap="round" />
     <text id="TXT_CH01_P06_L011" class="author-text" font-size="19.1">
       <tspan x="86" y="1506">Но ИИ забыл предупредить:</tspan>
       <tspan x="86" y="1542">Бабблу нужен уход…</tspan>
@@ -159,22 +159,22 @@
     </text>
   </g>
 
-  <!-- F08: the journey resumes; show both engines and the pilot's route. -->
+  
   <g id="CH01_P06_L012" data-frame="8" data-speaker-id="CHR_004" data-kind="narration_adventure" filter="url(#shadow)">
-    <path d="M751 1239 H1028 Q1053 1239 1053 1261 V1333 Q1053 1354 1031 1354 H752 Q730 1354 730 1332 V1262 Q730 1239 751 1239 Z" fill="url(#narrator)" stroke="#2F4870" stroke-width="3.5"/>
-    <path d="M734 1260 V1335" stroke="#42CAE9" stroke-width="8" stroke-linecap="round"/>
-    <path d="M751 1253 H832" stroke="#FFA748" stroke-width="4" stroke-linecap="round"/>
+    <path d="M751 1239 H1028 Q1053 1239 1053 1261 V1333 Q1053 1354 1031 1354 H752 Q730 1354 730 1332 V1262 Q730 1239 751 1239 Z" fill="url(#narrator)" stroke="#2F4870" stroke-width="3.5" />
+    <path d="M734 1260 V1335" stroke="#42CAE9" stroke-width="8" stroke-linecap="round" />
+    <path d="M751 1253 H832" stroke="#FFA748" stroke-width="4" stroke-linecap="round" />
     <text id="TXT_CH01_P06_L012" class="author-text" font-size="20.5">
       <tspan x="762" y="1289">И вот наши друзья</tspan>
       <tspan x="762" y="1327" fill="#8D52B9">отправились в путь!</tspan>
     </text>
   </g>
 
-  <!-- F09: cinematic station vista. The orbital shipyard remains uncovered at center. -->
+  
   <g id="CH01_P06_L013" data-frame="9" data-speaker-id="CHR_004" data-kind="narration_destination_title" filter="url(#shadow)">
-    <path d="M77 1653 H626 L646 1677 V1772 L627 1792 H76 L55 1770 V1677 Z" fill="url(#destination)" stroke="#8D78F8" stroke-width="4.2" stroke-linejoin="round"/>
-    <path d="M80 1669 H202" stroke="#FFBE62" stroke-width="5" stroke-linecap="round"/>
-    <path d="M607 1672 L616 1681 L607 1690 L598 1681 Z" fill="#83FEF4"/>
+    <path d="M77 1653 H626 L646 1677 V1772 L627 1792 H76 L55 1770 V1677 Z" fill="url(#destination)" stroke="#8D78F8" stroke-width="4.2" stroke-linejoin="round" />
+    <path d="M80 1669 H202" stroke="#FFBE62" stroke-width="5" stroke-linecap="round" />
+    <path d="M607 1672 L616 1681 L607 1690 L598 1681 Z" fill="#83FEF4" />
     <text id="TXT_CH01_P06_L013" class="title-text">
       <tspan x="89" y="1709" font-size="23.5" fill="#8CFFFA">СЛЕДУЮЩАЯ ОСТАНОВКА:</tspan>
       <tspan x="89" y="1749" font-size="25.9">ОРБИТАЛЬНАЯ ВЕРФЬ</tspan>
@@ -182,9 +182,9 @@
     </text>
   </g>
   <g id="CH01_P06_L014" data-frame="9" data-speaker-id="CHR_004" data-kind="narration_objective" filter="url(#shadow)">
-    <path d="M977 1820 H1388 Q1408 1820 1408 1841 V1963 Q1408 1984 1387 1984 H976 Q956 1984 956 1963 V1841 Q956 1820 977 1820 Z" fill="url(#narrator)" stroke="#334669" stroke-width="3.6"/>
-    <path d="M959 1841 V1962" stroke="#F4A548" stroke-width="8" stroke-linecap="round"/>
-    <path d="M979 1834 H1084" stroke="#40CFE1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M977 1820 H1388 Q1408 1820 1408 1841 V1963 Q1408 1984 1387 1984 H976 Q956 1984 956 1963 V1841 Q956 1820 977 1820 Z" fill="url(#narrator)" stroke="#334669" stroke-width="3.6" />
+    <path d="M959 1841 V1962" stroke="#F4A548" stroke-width="8" stroke-linecap="round" />
+    <path d="M979 1834 H1084" stroke="#40CFE1" stroke-width="4" stroke-linecap="round" />
     <text id="TXT_CH01_P06_L014" class="author-text" font-size="20.5">
       <tspan x="985" y="1870">Здесь корабль Мики</tspan>
       <tspan x="985" y="1906">модернизируют для</tspan>

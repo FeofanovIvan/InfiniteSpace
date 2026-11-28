@@ -15,9 +15,9 @@ dest_files=["res://.godot/imported/lmc_p05_clouds.png-0b540f2cde9e9a7d3eaeff5835
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.7
+compress/lossy_quality=0.68
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

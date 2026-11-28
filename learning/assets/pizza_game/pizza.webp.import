@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/pizza.webp-67ba4370697924e0c9539a6050ae78a4.c
 
 compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.75
+compress/lossy_quality=0.65
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

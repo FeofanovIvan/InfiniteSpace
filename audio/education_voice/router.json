@@ -29721,7 +29721,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29729,7 +29729,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29737,7 +29737,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29745,7 +29745,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29753,7 +29753,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29761,7 +29761,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29790,7 +29790,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29798,7 +29798,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29806,7 +29806,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29814,7 +29814,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29822,7 +29822,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29830,7 +29830,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29859,7 +29859,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29867,7 +29867,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29875,7 +29875,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29883,7 +29883,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29891,7 +29891,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29899,7 +29899,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29928,7 +29928,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29936,7 +29936,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29944,7 +29944,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29952,7 +29952,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29960,7 +29960,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29968,7 +29968,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -29997,7 +29997,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30005,7 +30005,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30013,7 +30013,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30021,7 +30021,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30029,7 +30029,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30037,7 +30037,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30066,7 +30066,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30074,7 +30074,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30082,7 +30082,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30090,7 +30090,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30098,7 +30098,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30106,7 +30106,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30135,7 +30135,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30143,7 +30143,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30151,7 +30151,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30159,7 +30159,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30167,7 +30167,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30175,7 +30175,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30204,7 +30204,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30212,7 +30212,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30220,7 +30220,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30228,7 +30228,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30236,7 +30236,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30244,7 +30244,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30273,7 +30273,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30281,7 +30281,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30289,7 +30289,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30297,7 +30297,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30305,7 +30305,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30313,7 +30313,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30342,7 +30342,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30350,7 +30350,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30358,7 +30358,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30366,7 +30366,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30374,7 +30374,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30382,7 +30382,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30411,7 +30411,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30419,7 +30419,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30427,7 +30427,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30435,7 +30435,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30443,7 +30443,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30451,7 +30451,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30480,7 +30480,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30488,7 +30488,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30496,7 +30496,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30504,7 +30504,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30512,7 +30512,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30520,7 +30520,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30549,7 +30549,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30557,7 +30557,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30565,7 +30565,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30573,7 +30573,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30581,7 +30581,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30589,7 +30589,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30618,7 +30618,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30626,7 +30626,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30634,7 +30634,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30642,7 +30642,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30650,7 +30650,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30658,7 +30658,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30687,7 +30687,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30695,7 +30695,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30703,7 +30703,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30711,7 +30711,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30719,7 +30719,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30727,7 +30727,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30756,7 +30756,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30764,7 +30764,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30772,7 +30772,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30780,7 +30780,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30788,7 +30788,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30796,7 +30796,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30825,7 +30825,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30833,7 +30833,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30841,7 +30841,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30849,7 +30849,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30857,7 +30857,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30865,7 +30865,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30894,7 +30894,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30902,7 +30902,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30910,7 +30910,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30918,7 +30918,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30926,7 +30926,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30934,7 +30934,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30963,7 +30963,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30971,7 +30971,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30979,7 +30979,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30987,7 +30987,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -30995,7 +30995,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31003,7 +31003,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31032,7 +31032,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31040,7 +31040,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31048,7 +31048,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31056,7 +31056,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31064,7 +31064,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31072,7 +31072,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31101,7 +31101,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31109,7 +31109,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31117,7 +31117,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31125,7 +31125,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31133,7 +31133,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31141,7 +31141,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31170,7 +31170,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31178,7 +31178,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31186,7 +31186,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31194,7 +31194,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31202,7 +31202,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31210,7 +31210,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31239,7 +31239,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31247,7 +31247,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31255,7 +31255,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31263,7 +31263,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31271,7 +31271,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31279,7 +31279,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31308,7 +31308,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l1_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31316,7 +31316,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l1_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31324,7 +31324,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l1_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31332,7 +31332,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l1_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31340,7 +31340,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l1_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31348,7 +31348,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l1_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31377,7 +31377,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31385,7 +31385,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31393,7 +31393,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31401,7 +31401,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31409,7 +31409,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31417,7 +31417,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31446,7 +31446,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31454,7 +31454,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31462,7 +31462,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31470,7 +31470,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31478,7 +31478,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31486,7 +31486,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31515,7 +31515,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31523,7 +31523,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31531,7 +31531,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31539,7 +31539,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31547,7 +31547,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31555,7 +31555,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31584,7 +31584,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31592,7 +31592,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31600,7 +31600,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31608,7 +31608,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31616,7 +31616,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31624,7 +31624,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31653,7 +31653,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31661,7 +31661,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31669,7 +31669,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31677,7 +31677,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31685,7 +31685,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31693,7 +31693,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31722,7 +31722,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31730,7 +31730,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31738,7 +31738,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31746,7 +31746,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31754,7 +31754,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31762,7 +31762,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31791,7 +31791,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31799,7 +31799,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31807,7 +31807,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31815,7 +31815,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31823,7 +31823,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31831,7 +31831,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31860,7 +31860,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31868,7 +31868,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31876,7 +31876,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31884,7 +31884,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31892,7 +31892,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31900,7 +31900,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31929,7 +31929,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31937,7 +31937,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31945,7 +31945,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31953,7 +31953,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31961,7 +31961,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31969,7 +31969,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -31998,7 +31998,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32006,7 +32006,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32014,7 +32014,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32022,7 +32022,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32030,7 +32030,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32038,7 +32038,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32067,7 +32067,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32075,7 +32075,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32083,7 +32083,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32091,7 +32091,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32099,7 +32099,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32107,7 +32107,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32136,7 +32136,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32144,7 +32144,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32152,7 +32152,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32160,7 +32160,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32168,7 +32168,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32176,7 +32176,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32205,7 +32205,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32213,7 +32213,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32221,7 +32221,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32229,7 +32229,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32237,7 +32237,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32245,7 +32245,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32274,7 +32274,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32282,7 +32282,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32290,7 +32290,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32298,7 +32298,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32306,7 +32306,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32314,7 +32314,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32343,7 +32343,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32351,7 +32351,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32359,7 +32359,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32367,7 +32367,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32375,7 +32375,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32383,7 +32383,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32412,7 +32412,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32420,7 +32420,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32428,7 +32428,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32436,7 +32436,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32444,7 +32444,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32452,7 +32452,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32481,7 +32481,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32489,7 +32489,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32497,7 +32497,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32505,7 +32505,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32513,7 +32513,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32521,7 +32521,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32550,7 +32550,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32558,7 +32558,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32566,7 +32566,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32574,7 +32574,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32582,7 +32582,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32590,7 +32590,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32619,7 +32619,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32627,7 +32627,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32635,7 +32635,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32643,7 +32643,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32651,7 +32651,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32659,7 +32659,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32688,7 +32688,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32696,7 +32696,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32704,7 +32704,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32712,7 +32712,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32720,7 +32720,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32728,7 +32728,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32757,7 +32757,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32765,7 +32765,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32773,7 +32773,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32781,7 +32781,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32789,7 +32789,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32797,7 +32797,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32826,7 +32826,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32834,7 +32834,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32842,7 +32842,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32850,7 +32850,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32858,7 +32858,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32866,7 +32866,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32895,7 +32895,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32903,7 +32903,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32911,7 +32911,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32919,7 +32919,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32927,7 +32927,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32935,7 +32935,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32964,7 +32964,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l2_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32972,7 +32972,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l2_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32980,7 +32980,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l2_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32988,7 +32988,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l2_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -32996,7 +32996,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l2_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33004,7 +33004,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l2_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33033,7 +33033,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33041,7 +33041,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33049,7 +33049,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33057,7 +33057,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33065,7 +33065,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33073,7 +33073,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_01_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_01_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33102,7 +33102,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33110,7 +33110,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33118,7 +33118,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33126,7 +33126,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33134,7 +33134,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33142,7 +33142,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_01_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_01_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33171,7 +33171,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33179,7 +33179,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33187,7 +33187,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33195,7 +33195,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33203,7 +33203,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33211,7 +33211,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_01_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_01_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33240,7 +33240,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33248,7 +33248,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33256,7 +33256,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33264,7 +33264,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33272,7 +33272,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33280,7 +33280,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_02_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_02_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33309,7 +33309,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33317,7 +33317,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33325,7 +33325,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33333,7 +33333,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33341,7 +33341,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33349,7 +33349,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_02_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_02_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33378,7 +33378,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33386,7 +33386,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33394,7 +33394,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33402,7 +33402,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33410,7 +33410,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33418,7 +33418,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_02_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_02_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33447,7 +33447,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33455,7 +33455,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33463,7 +33463,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33471,7 +33471,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33479,7 +33479,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33487,7 +33487,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_03_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_03_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33516,7 +33516,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33524,7 +33524,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33532,7 +33532,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33540,7 +33540,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33548,7 +33548,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33556,7 +33556,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_03_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_03_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33585,7 +33585,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33593,7 +33593,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33601,7 +33601,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33609,7 +33609,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33617,7 +33617,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33625,7 +33625,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_03_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_03_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33654,7 +33654,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33662,7 +33662,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33670,7 +33670,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33678,7 +33678,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33686,7 +33686,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33694,7 +33694,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_04_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_04_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33723,7 +33723,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33731,7 +33731,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33739,7 +33739,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33747,7 +33747,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33755,7 +33755,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33763,7 +33763,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_04_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_04_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33792,7 +33792,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33800,7 +33800,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33808,7 +33808,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33816,7 +33816,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33824,7 +33824,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33832,7 +33832,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_04_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_04_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33861,7 +33861,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33869,7 +33869,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33877,7 +33877,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33885,7 +33885,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33893,7 +33893,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33901,7 +33901,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_05_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_05_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33930,7 +33930,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33938,7 +33938,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33946,7 +33946,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33954,7 +33954,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33962,7 +33962,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33970,7 +33970,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_05_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_05_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -33999,7 +33999,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34007,7 +34007,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34015,7 +34015,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34023,7 +34023,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34031,7 +34031,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34039,7 +34039,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_05_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_05_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34068,7 +34068,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34076,7 +34076,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34084,7 +34084,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34092,7 +34092,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34100,7 +34100,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34108,7 +34108,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_06_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_06_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34137,7 +34137,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34145,7 +34145,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34153,7 +34153,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34161,7 +34161,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34169,7 +34169,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34177,7 +34177,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_06_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_06_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34206,7 +34206,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34214,7 +34214,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34222,7 +34222,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34230,7 +34230,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34238,7 +34238,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34246,7 +34246,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_06_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_06_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34275,7 +34275,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34283,7 +34283,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34291,7 +34291,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34299,7 +34299,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34307,7 +34307,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34315,7 +34315,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_07_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_07_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34344,7 +34344,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34352,7 +34352,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34360,7 +34360,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34368,7 +34368,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34376,7 +34376,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34384,7 +34384,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_07_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_07_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34413,7 +34413,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34421,7 +34421,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34429,7 +34429,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34437,7 +34437,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34445,7 +34445,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34453,7 +34453,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_07_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_07_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34482,7 +34482,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34490,7 +34490,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34498,7 +34498,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34506,7 +34506,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34514,7 +34514,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34522,7 +34522,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_08_1.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_08_1.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34551,7 +34551,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34559,7 +34559,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34567,7 +34567,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34575,7 +34575,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34583,7 +34583,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34591,7 +34591,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_08_2.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_08_2.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34620,7 +34620,7 @@
       "files": {
         "ru": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/ru/l3_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34628,7 +34628,7 @@
         },
         "en": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/en/l3_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34636,7 +34636,7 @@
         },
         "pt_BR": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/pt/l3_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34644,7 +34644,7 @@
         },
         "es": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/es/l3_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34652,7 +34652,7 @@
         },
         "fr": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/fr/l3_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,
@@ -34660,7 +34660,7 @@
         },
         "de": {
           "status": "original_reference",
-          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_08_3.ogg",
+          "asset_path": "res://planet_hub/games/neural_math/audio/hints/de/l3_08_3.mp3",
           "relative_install_path": null,
           "legacy_note": "direct_existing",
           "source_is_existing_godot_file": true,

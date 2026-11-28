@@ -33,7 +33,7 @@ static func normalized_language(code: String) -> String:
 		return "pt_BR"
 	return code.to_lower().substr(0, 2)
 
-static func compose(page: Dictionary, language: String, drawing: Image = null) -> Image:
+static func compose(page: Dictionary, language: String, drawing: Image = null, print_quality: bool = false) -> Image:
 	var lang := normalized_language(language)
 	var overlays: Dictionary = page.get("overlays", {})
 	var overlay_path := str(overlays.get(lang, ""))
@@ -51,7 +51,7 @@ static func compose(page: Dictionary, language: String, drawing: Image = null) -
 		if image.get_size() != Vector2i(WIDTH, HEIGHT):
 			image.resize(WIDTH, HEIGHT, Image.INTERPOLATE_LANCZOS)
 		image.convert(Image.FORMAT_RGBA8)
-	var layer := image_at(overlay_path)
+	var layer: Image = _print_layer(overlay_path) if print_quality else image_at(overlay_path)
 	if layer == null:
 		push_error("MIKA: missing overlay texture " + overlay_path)
 		return null
@@ -94,3 +94,27 @@ static func from_legacy(path: String, language: String = "") -> Texture2D:
 	if lang == "story" or lang == "full":
 		lang = language
 	return texture_for(found.get_string(1), lang)
+
+# MIKA_PRINT_HQ_V1: rasterize native SVG only for PDF.
+static func _print_layer(path: String) -> Image:
+	var packed_path := path + ".mikaprint"
+	var file := FileAccess.open(packed_path, FileAccess.READ)
+	if file == null or file.get_length() <= 8:
+		push_error("MIKA PDF: missing print SVG " + packed_path)
+		return null
+	var unpacked_size := file.get_32()
+	var raster_scale := file.get_float()
+	if unpacked_size <= 0 or unpacked_size > 8 * 1024 * 1024 or raster_scale <= 0.0 or raster_scale > 16.0:
+		push_error("MIKA PDF: invalid print SVG header " + packed_path)
+		return null
+	var compressed := file.get_buffer(file.get_length() - 8)
+	file.close()
+	var raw := compressed.decompress(unpacked_size, FileAccess.COMPRESSION_ZSTD)
+	if raw.size() != unpacked_size:
+		push_error("MIKA PDF: invalid print SVG data " + packed_path)
+		return null
+	var image := Image.new()
+	if image.load_svg_from_buffer(raw, raster_scale) != OK or image.is_empty():
+		push_error("MIKA PDF: could not render print SVG " + packed_path)
+		return null
+	return image

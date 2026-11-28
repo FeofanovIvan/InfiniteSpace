@@ -9,6 +9,14 @@ var language: String = "en"
 var _strings: Dictionary = {}
 var _captions: Dictionary = {}
 
+var _packed_comic_svg := preload("res://mika_motion_comic/scripts/packed_comic_svg.gd").new()
+
+func _enter_tree() -> void:
+    ResourceLoader.add_resource_format_loader(_packed_comic_svg)
+
+func _exit_tree() -> void:
+    ResourceLoader.remove_resource_format_loader(_packed_comic_svg)
+
 func _ready() -> void:
     _strings = _read_json(UI_PATH)
     _captions = _read_json(INTRO_PATH)

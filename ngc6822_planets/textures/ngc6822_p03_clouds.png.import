@@ -15,9 +15,9 @@ dest_files=["res://.godot/imported/ngc6822_p03_clouds.png-37ff743981a21b1a5d3065
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.7
+compress/lossy_quality=0.68
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

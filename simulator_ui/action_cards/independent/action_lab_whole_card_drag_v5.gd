@@ -306,14 +306,14 @@ func _v125_refresh_speaker() -> void:
         return
     _v125_voice_locale = _v124_locale()
     var action_word: String = _v124_action_title().to_lower()
-    var cue_id := "W_ACTION_" + str(current_action.get("id", "")).to_upper()
+    var cue_id := "W_ACTION_" + str(current_action.get("slug", "")).to_upper()
     _v125_speaker.call("configure", action_word, _v125_voice_locale, "tablet", "action_lab", cue_id, self)
 
 func _v125_speak_action() -> void:
     if not is_inside_tree() or current_action.is_empty() or answer_solved:
         return
     var locale: String = _v124_locale()
-    var cue_id := "W_ACTION_" + str(current_action.get("id", "")).to_upper()
+    var cue_id := "W_ACTION_" + str(current_action.get("slug", "")).to_upper()
     if not EduVoice.play_id(cue_id, self, locale):
         MikaVoice.speak_text(_v124_action_title().to_lower(), locale, "tablet", "action_lab", self)
 

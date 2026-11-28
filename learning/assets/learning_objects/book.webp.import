@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/book.webp-82921ed29a6d2ddcd9171332f6ad481c.ct
 
 compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.75
+compress/lossy_quality=0.65
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

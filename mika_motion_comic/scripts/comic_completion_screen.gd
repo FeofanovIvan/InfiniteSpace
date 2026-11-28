@@ -1,4 +1,5 @@
 class_name ComicCompletionScreen
+# MIKA_COMIC_DOWNLOAD_GRID_V1
 extends Control
 
 signal continue_pressed
@@ -26,14 +27,21 @@ var _panel: Panel
 var _title: Label
 var _subtitle: Label
 var _language_label: Label
-var _language: OptionButton
+var _language: Control
+var _language_buttons: Array[Button] = []
+var _selected_index: int = 0
+var _archive_mode := false
+const DOWNLOAD_LABELS := {"ru": "Скачать комикс", "en": "Download comic", "pt_BR": "Baixar quadrinho", "es": "Descargar cómic", "fr": "Télécharger la BD", "de": "Comic herunterladen"}
+const BACK_LABELS := {"ru": "Назад к главам", "en": "Back to chapters", "pt_BR": "Voltar aos capítulos", "es": "Volver a los capítulos", "fr": "Retour aux chapitres", "de": "Zurück zu den Kapiteln"}
+const SHORT_LANGS := ["RU", "EN", "PT", "ES", "FR", "DE"]
 var _progress: ProgressBar
 var _status: Label
 var _download: Button
 var _continue: Button
 var _busy := false
 
-func setup(drawing: Image = null) -> void:
+func setup(drawing: Image = null, archive_mode: bool = false) -> void:
+	_archive_mode = archive_mode
 	_drawing = drawing.duplicate() if drawing != null and not drawing.is_empty() else null
 
 func _ready() -> void:
@@ -69,14 +77,18 @@ func _build_ui() -> void:
 	_panel.add_child(_subtitle)
 	_language_label = _label(18, Color.WHITE)
 	_panel.add_child(_language_label)
-	_language = OptionButton.new()
-	_language.focus_mode = Control.FOCUS_NONE
-	_language.add_theme_font_size_override("font_size", 19)
-	for item in LANGUAGES:
-		_language.add_item(str(item[1]))
-		_language.set_item_metadata(_language.item_count - 1, str(item[0]))
+	_language = Control.new()
 	_panel.add_child(_language)
+	for index in range(LANGUAGES.size()):
+		var button := _button()
+		button.name = "ComicLanguage_" + str(LANGUAGES[index][0])
+		button.toggle_mode = true
+		button.pressed.connect(_choose_language.bind(index))
+		button.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+		_language.add_child(button)
+		_language_buttons.append(button)
 	_select_current_language()
+
 	_progress = ProgressBar.new()
 	_progress.min_value = 0
 	_progress.max_value = 35
@@ -140,50 +152,97 @@ func _apply_copy() -> void:
 	_title.text = str(copy[0])
 	_subtitle.text = str(copy[1])
 	_language_label.text = str(copy[2])
-	_download.text = str(copy[3])
-	_continue.text = str(copy[4])
+	var code := _ui_language()
+	_download.text = str(DOWNLOAD_LABELS.get(code, DOWNLOAD_LABELS["en"])) + " · PDF"
+	_continue.text = str(BACK_LABELS.get(code, BACK_LABELS["en"])) if _archive_mode else str(copy[4])
 	_layout()
 
-func _select_current_language() -> void:
+func _ui_language() -> String:
 	var current := str(MobileLocale.language) if MobileLocale != null else "en"
-	if current.to_lower().begins_with("pt"):
-		current = "pt_BR"
-	else:
-		current = current.to_lower().substr(0, 2)
-	for index in range(_language.item_count):
-		if str(_language.get_item_metadata(index)) == current:
-			_language.select(index)
-			return
+	return "pt_BR" if current.to_lower().begins_with("pt") else current.to_lower().substr(0, 2)
+
+func _select_current_language() -> void:
+	var current := _ui_language()
+	var selected := 1
+	for index in range(LANGUAGES.size()):
+		if str(LANGUAGES[index][0]) == current:
+			selected = index
+			break
+	_choose_language(selected)
+
+func _choose_language(index: int) -> void:
+	if _busy or index < 0 or index >= _language_buttons.size():
+		return
+	_selected_index = index
+	for i in range(_language_buttons.size()):
+		var button: Button = _language_buttons[i]
+		var selected := i == index
+		button.set_pressed_no_signal(selected)
+		button.text = "%s  %s" % [SHORT_LANGS[i], LANGUAGES[i][1]]
+		var normal := StyleBoxFlat.new()
+		normal.bg_color = Color("205b79") if selected else Color("0b223c")
+		normal.border_color = Color("82eeff") if selected else Color("345575")
+		normal.set_border_width_all(3 if selected else 1)
+		normal.set_corner_radius_all(12)
+		var hover := normal.duplicate() as StyleBoxFlat
+		hover.bg_color = Color("2c729c") if selected else Color("173f60")
+		button.add_theme_stylebox_override("normal", normal)
+		button.add_theme_stylebox_override("pressed", normal)
+		button.add_theme_stylebox_override("hover", hover)
+		button.add_theme_stylebox_override("hover_pressed", hover)
+		button.add_theme_color_override("font_color", Color("eafaff"))
+		button.add_theme_color_override("font_pressed_color", Color("b2ffff"))
+
+func _disable_languages(disabled: bool) -> void:
+	for button in _language_buttons:
+		button.disabled = disabled
 
 func _layout() -> void:
-	if _panel == null:
+	if _panel == null or _continue == null:
 		return
 	var view := size
 	if view.x < 160.0 or view.y < 160.0:
 		return
-	var panel_size := Vector2(minf(view.x * 0.88, 760.0), minf(view.y * 0.88, 680.0))
-	_panel.position = (view - panel_size) * 0.5
+	var safe: Rect2 = MobileLocale.safe_rect(view) if MobileLocale != null else Rect2(Vector2.ZERO, view)
+	var panel_size := Vector2(minf(safe.size.x * 0.94, 760.0), minf(safe.size.y * 0.94, 680.0))
+	_panel.position = safe.position + (safe.size - panel_size) * 0.5
 	_panel.size = panel_size
-	var pad := maxf(18.0, panel_size.x * 0.07)
-	var inner_w := panel_size.x - pad * 2.0
-	_title.position = Vector2(pad, panel_size.y * 0.055)
-	_title.size = Vector2(inner_w, panel_size.y * 0.11)
-	_title.add_theme_font_size_override("font_size", maxi(22, roundi(minf(panel_size.y * 0.064, inner_w / 19.0))))
-	_subtitle.position = Vector2(pad, panel_size.y * 0.17)
-	_subtitle.size = Vector2(inner_w, panel_size.y * 0.13)
-	_subtitle.add_theme_font_size_override("font_size", maxi(14, roundi(panel_size.y * 0.032)))
-	_language_label.position = Vector2(pad, panel_size.y * 0.325)
-	_language_label.size = Vector2(inner_w, panel_size.y * 0.06)
-	_language.position = Vector2(pad, panel_size.y * 0.39)
-	_language.size = Vector2(inner_w, panel_size.y * 0.09)
-	_progress.position = Vector2(pad, panel_size.y * 0.505)
-	_progress.size = Vector2(inner_w, maxf(10.0, panel_size.y * 0.025))
-	_status.position = Vector2(pad, panel_size.y * 0.535)
-	_status.size = Vector2(inner_w, panel_size.y * 0.09)
-	_download.position = Vector2(pad, panel_size.y * 0.64)
-	_download.size = Vector2(inner_w, panel_size.y * 0.12)
-	_continue.position = Vector2(pad, panel_size.y * 0.79)
-	_continue.size = Vector2(inner_w, panel_size.y * 0.12)
+	var pad := maxf(12.0, panel_size.x * 0.055)
+	var w := panel_size.x - pad * 2.0
+	var h := panel_size.y
+	_title.position = Vector2(pad, h * 0.035)
+	_title.size = Vector2(w, h * 0.10)
+	_title.add_theme_font_size_override("font_size", clampi(roundi(minf(h * 0.063, w / 23.0)), 16, 34))
+	_subtitle.position = Vector2(pad, h * 0.135)
+	_subtitle.size = Vector2(w, h * 0.12)
+	_subtitle.add_theme_font_size_override("font_size", clampi(roundi(minf(h * 0.038, w / 25.0)), 12, 20))
+	_language_label.position = Vector2(pad, h * 0.265)
+	_language_label.size = Vector2(w, h * 0.055)
+	_language_label.add_theme_font_size_override("font_size", clampi(roundi(h * 0.038), 12, 20))
+	_language.position = Vector2(pad, h * 0.33)
+	_language.size = Vector2(w, h * 0.32)
+	var cols := 3 if w >= 480.0 else 2
+	var rows := 2 if cols == 3 else 3
+	var gap := clampf(h * 0.012, 4.0, 8.0)
+	var bw := (w - gap * (cols - 1)) / cols
+	var bh := (_language.size.y - gap * (rows - 1)) / rows
+	for i in range(_language_buttons.size()):
+		var button: Button = _language_buttons[i]
+		button.add_theme_font_size_override("font_size", clampi(roundi(minf(bh * 0.43, bw / 10.5)), 10, 21))
+		button.position = Vector2((i % cols) * (bw + gap), floori(float(i) / cols) * (bh + gap))
+		button.size = Vector2(bw, bh)
+	_progress.position = Vector2(pad, h * 0.66)
+	_progress.size = Vector2(w, maxf(5.0, h * 0.018))
+	_status.position = Vector2(pad, h * 0.685)
+	_status.size = Vector2(w, h * 0.08)
+	_status.add_theme_font_size_override("font_size", clampi(roundi(h * 0.032), 10, 15))
+	_download.position = Vector2(pad, h * 0.775)
+	_download.size = Vector2(w, h * 0.10)
+	_continue.position = Vector2(pad, h * 0.885)
+	_continue.size = Vector2(w, h * 0.085)
+	for button in [_download, _continue]:
+		button.add_theme_font_size_override("font_size", clampi(roundi(minf(h * 0.043, w / 24.0)), 12, 22))
+		button.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 
 func _download_pdf() -> void:
 	if _busy:
@@ -191,7 +250,7 @@ func _download_pdf() -> void:
 	_busy = true
 	_download.disabled = true
 	_continue.disabled = true
-	_language.disabled = true
+	_disable_languages(true)
 	_progress.value = 0
 	_progress.show()
 	_status.text = str(_current_copy()[5])
@@ -213,10 +272,10 @@ func _download_pdf() -> void:
 	_busy = false
 	_download.disabled = false
 	_continue.disabled = false
-	_language.disabled = false
+	_disable_languages(false)
 
 func _selected_language() -> String:
-	return str(_language.get_item_metadata(_language.selected))
+	return str(LANGUAGES[_selected_index][0])
 
 func _publish_pdf(user_path: String) -> String:
 	var source := ProjectSettings.globalize_path(user_path)

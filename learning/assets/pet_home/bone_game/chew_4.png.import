@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/chew_4.png-5f4fc3011a6b33fe6dbfb19048c9686d.c
 
 compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.75
+compress/lossy_quality=0.65
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

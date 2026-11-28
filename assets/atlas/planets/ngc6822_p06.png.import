@@ -15,9 +15,9 @@ dest_files=["res://.godot/imported/ngc6822_p06.png-86c3d944284420649c69b98aea611
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.7
+compress/lossy_quality=0.68
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

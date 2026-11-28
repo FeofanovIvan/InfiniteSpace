@@ -113,7 +113,7 @@ func _emit_sync(event_name: String, details: String = "") -> void:
     sync_event.emit(event_name, ident, details)
     if _debug_label != null:
         _debug_label.text = "CAMERA-FIRST v2.2 | P%02d %s | %s | %s" % [_page_number(), _locale, ident, event_name]
-        _debug_label.visible = _active and _owner != null and _owner.visible
+        _debug_label.visible = false
 
 func _camera_is_committed() -> bool:
     if _owner == null or not _owner.visible:
@@ -562,7 +562,7 @@ func _ru_on_event(event_name: String, detail: String) -> void:
     sync_event.emit(event_name, _ru_sequence.line_id, detail)
     if is_instance_valid(_debug_label):
         _debug_label.text = "CAMERA-FIRST RU v3.0 | %s | %s" % [_ru_sequence.line_id, event_name]
-        _debug_label.visible = _active and is_instance_valid(_owner) and _owner.is_visible_in_tree()
+        _debug_label.visible = false
 
 func is_ru_sequence(panel: String) -> bool:
     return _locale == "ru" and is_active_for(panel)

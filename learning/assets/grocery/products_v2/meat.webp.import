@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/meat.webp-92fd7990c33895ec4804ded0e218eb50.ct
 
 compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.75
+compress/lossy_quality=0.65
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

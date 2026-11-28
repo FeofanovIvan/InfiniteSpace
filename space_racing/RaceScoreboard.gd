@@ -12,6 +12,14 @@ func _time_label(value: float) -> String:
  var secs: float = maxf(0.0, value)
  return "%02d:%04.1f" % [int(secs / 60.0), fmod(secs, 60.0)]
 
+# MIKA_RACE_TIMING_V1
+func _gap_label(value: float) -> String:
+ if value < 0.0:
+  return "—"
+ if value >= 60.0:
+  return "+" + _time_label(value)
+ return "+%.1f" % value
+
 func _draw() -> void:
  var factor: float = size.x / 320.0
  var font: Font = ThemeDB.fallback_font
@@ -31,5 +39,6 @@ func _draw() -> void:
   var ink: Color = CYAN if highlight else WHITE
   draw_string(font, Vector2(15.0, 77.0 + float(i) * 33.0) * factor, str(i + 1), HORIZONTAL_ALIGNMENT_LEFT, -1, 15 * factor, ink)
   draw_string(font, Vector2(45.0, 77.0 + float(i) * 33.0) * factor, str(racer.get("name", "")), HORIZONTAL_ALIGNMENT_LEFT, -1, 14 * factor, ink)
-  draw_string(font, Vector2(181.0, 77.0 + float(i) * 33.0) * factor, _time_label(float(racer.get("time", 0.0))), HORIZONTAL_ALIGNMENT_LEFT, -1, 14 * factor, WHITE)
+  var timing_text: String = _time_label(float(racer.get("time", elapsed))) if i == 0 else _gap_label(float(racer.get("gap", -1.0)))
+  draw_string(font, Vector2(181.0, 77.0 + float(i) * 33.0) * factor, timing_text, HORIZONTAL_ALIGNMENT_LEFT, -1, 14 * factor, WHITE)
   draw_string(font, Vector2(269.0, 77.0 + float(i) * 33.0) * factor, "%d/3" % int(racer.get("lap", 1)), HORIZONTAL_ALIGNMENT_LEFT, -1, 14 * factor, Color(0.46, 0.92, 0.72))

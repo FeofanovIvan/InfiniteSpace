@@ -139,6 +139,11 @@ var _difficulty: String = "normal"
 var _return_scene: String = "res://scenes/main.tscn"
 var _scoreboard: Control
 var _race_elapsed: float = 0.0
+# MIKA_RACE_TIMING_V1
+var _race_timing = preload("res://space_racing/RaceTiming.gd").new()
+var _timing_prefix: PackedFloat64Array = PackedFloat64Array()
+var _timing_length: float = 0.0
+var _timing_player_max: float = -INF
 var _exit_button: Button
 var _campaign_requested: String = "st_mw"
 var _campaign_waiting: bool = false
@@ -287,6 +292,13 @@ func _apply_route() -> void:
 	_laps_finished = 0
 	_lap_elapsed = 0.0
 	_race_elapsed = 0.0
+	_race_timing.reset()
+	_timing_prefix.clear()
+	_timing_length = 0.0
+	_timing_player_max = -INF
+	for timing_i in range(_route.size()):
+		_timing_prefix.append(_timing_length)
+		_timing_length += _route[timing_i].distance_to(_route[(timing_i + 1) % _route.size()])
 	_race_distance = 0.0
 	_last_progress_index = 0
 	_race_position = 1
@@ -481,20 +493,52 @@ func _physics_process(delta: float) -> void:
 	_lap_display.set("current_time", _lap_elapsed)
 	_lap_display.queue_redraw()
 	var standings: Array[Dictionary] = []
-	var route_length: float = float(_rivals.get_meta("route_length", 1.0))
-	var player_progress: float = float(_laps_finished) * route_length
-	for j in range(_progress_index):
-		player_progress += _route[j].distance_to(_route[(j + 1) % _route.size()])
-	standings.append({"name": _mika_campaign_text("mika"), "progress": player_progress, "lap": mini(3, _laps_finished + 1), "time": _race_elapsed, "mika": true})
+	var player_progress: float = _timing_player_distance()
+	standings.append({"key": 4, "name": _mika_campaign_text("mika"), "progress": player_progress, "lap": mini(3, _laps_finished + 1), "finish_time": _race_elapsed if _lap_complete else -1.0, "mika": true})
 	for rival in _rivals.get("racers"):
 		var distance: float = float(rival["distance"])
-		standings.append({"name": _mika_campaign_text("rival") % (int(rival["id"]) + 1), "progress": distance, "lap": mini(3, maxi(1, int(rival["lap"]) + 1)), "time": minf(_race_elapsed, float(rival.get("finish_time", _race_elapsed))), "mika": false})
-	standings.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return float(a["progress"]) > float(b["progress"]))
+		standings.append({"key": int(rival["id"]), "name": _mika_campaign_text("rival") % (int(rival["id"]) + 1), "progress": distance, "lap": mini(3, maxi(1, int(rival["lap"]) + 1)), "finish_time": float(rival.get("finish_time", -1.0)), "mika": false})
+	standings = _race_timing.update(standings, _race_elapsed, _running or _lap_complete, _lap_complete)
+	for timing_place in range(standings.size()):
+		if bool(standings[timing_place]["mika"]):
+			_race_position = timing_place + 1
+			break
+	_lap_display.set("place", _race_position)
+	if not _lap_complete:
+		_info.text = "PLACE %d/5 | LAP %d/%d | %s" % [_race_position, mini(TOTAL_LAPS, _laps_finished + 1), _base_info]
 	_scoreboard.set("elapsed", _race_elapsed)
 	_scoreboard.set("standings", standings)
 	_scoreboard.queue_redraw()
 	if _lap_complete:
 		_info.text = "FINISH! PLACE %d/5 | %d LAPS | Press NEW ROUTE to try again" % [_race_position, TOTAL_LAPS]
+
+func _timing_player_distance() -> float:
+	if _timing_prefix.size() != _route.size() or _route.is_empty():
+		return 0.0
+	if _lap_complete:
+		return _timing_length * float(TOTAL_LAPS)
+	var n: int = _route.size()
+	var index: int = clampi(_progress_index, 0, n - 1)
+	var world: Vector2 = _world()
+	var best_error: float = INF
+	var best_distance: float = _timing_prefix[index]
+	# Project onto either segment adjacent to the accepted progress index.
+	# The preceding segment at index 0 is negative relative to this lap.
+	for side in [-1, 0]:
+		var seg: int = posmod(index + int(side), n)
+		var a: Vector2 = _route[seg]
+		var edge: Vector2 = _route[(seg + 1) % n] - a
+		var fraction: float = clampf((world - a).dot(edge) / maxf(edge.length_squared(), 0.0001), 0.0, 1.0)
+		var error: float = world.distance_squared_to(a + edge * fraction)
+		if error < best_error:
+			best_error = error
+			best_distance = _timing_prefix[seg] + edge.length() * fraction
+			if index == 0 and side == -1:
+				best_distance -= _timing_length
+	var progress: float = float(_laps_finished) * _timing_length + best_distance
+	progress = minf(progress, _timing_length * float(TOTAL_LAPS) - 0.01)
+	_timing_player_max = maxf(_timing_player_max, progress)
+	return _timing_player_max
 
 func _world() -> Vector2:
 	return Vector2(_navigator.sector) * 512.0 + _navigator.local
@@ -585,6 +629,7 @@ func _mika_campaign_finish() -> void:
 		if rival.has("finish_time") and float(rival["finish_time"]) <= _race_elapsed:
 			earlier_finishers += 1
 	var final_place: int = 1 + earlier_finishers
+	_race_position = final_place
 	if final_place != 1:
 		_mika_campaign_dialog(_mika_campaign_text("finish_other") % final_place, _mika_campaign_text("retry"), _mika_campaign_retry, _mika_campaign_text("exit"), _leave_race)
 		return

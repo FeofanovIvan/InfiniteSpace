@@ -19,7 +19,12 @@ config/description="Procedural endless deep space for a lightweight 2D mobile ga
 config/version="0.36.0"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://assets/ships/miko_player_ship.png"
+config/icon="res://assets/app_icons_mika/app_icon_1024.png"
+boot_splash/image="res://assets/ui/mika_boot_splash.png"
+boot_splash/show_image=true
+boot_splash/stretch_mode=1
+boot_splash/use_filter=true
+boot_splash/bg_color=Color(0.004, 0.051, 0.18, 1)
 
 [audio]
 

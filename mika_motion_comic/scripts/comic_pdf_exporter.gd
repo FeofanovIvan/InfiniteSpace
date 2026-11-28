@@ -1,6 +1,9 @@
 class_name ComicPdfExporter
 extends RefCounted
 
+# MIKA_PDF_COVER_V1: export-only cover, not a story page.
+const MIKA_PDF_COVER: Texture2D = preload("res://mika_motion_comic/assets/mika_pdf_cover.webp")
+
 const MIKA_PAGE_ASSEMBLER = preload("res://mika_motion_comic/scripts/comic_page_assembler.gd")
 
 signal progress_changed(done: int, total: int)
@@ -26,6 +29,8 @@ func export_pdf(language: String, drawing: Image, tree: SceneTree) -> String:
 	if pages.is_empty():
 		last_error = "Comic catalog contains no pages."
 		return ""
+	pages = pages.duplicate()
+	pages.push_front({"id": "mika_pdf_cover", "section": "cover"})
 	var output_path := "user://MIKA_Infinite_Space_%s.pdf" % language
 	var file := FileAccess.open(output_path, FileAccess.WRITE)
 	if file == null:
@@ -51,7 +56,7 @@ func export_pdf(language: String, drawing: Image, tree: SceneTree) -> String:
 			return ""
 		image.resize(EXPORT_WIDTH, EXPORT_HEIGHT, Image.INTERPOLATE_LANCZOS)
 		image.convert(Image.FORMAT_RGB8)
-		var jpg := image.save_jpg_to_buffer(0.92)
+		var jpg := image.save_jpg_to_buffer(0.98)
 		var page_object: int = 3 + index * 3
 		var content_object: int = page_object + 1
 		var image_object: int = page_object + 2
@@ -101,7 +106,13 @@ func _page_path(catalog: Dictionary, page: Dictionary, language: String) -> Stri
 	return template.replace("{id}", str(page.get("id", ""))).replace("{language}", language)
 
 func _load_page_image(_catalog: Dictionary, page: Dictionary, language: String, drawing: Image) -> Image:
-	return MIKA_PAGE_ASSEMBLER.compose(page, language, drawing)
+	if str(page.get("id", "")) == "mika_pdf_cover":
+		var cover_image: Image = MIKA_PDF_COVER.get_image()
+		if cover_image != null and cover_image.is_compressed():
+			if cover_image.decompress() != OK:
+				return null
+		return cover_image
+	return MIKA_PAGE_ASSEMBLER.compose(page, language, drawing, true)
 
 func _load_image(path: String) -> Image:
 	if not FileAccess.file_exists(path):

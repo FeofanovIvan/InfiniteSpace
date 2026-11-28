@@ -1,29 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="2480" height="3508" viewBox="0 0 1447 2047" xml:lang="pt-BR">
   <title>MIKA CH01 P04 — NEBULA Português brasileiro transparent overlay</title>
   <desc>Final six-language adapted transparent comic overlay, stable line IDs and approved Russian bubble geometry.</desc>
   <defs>
     <filter id="softShadow" x="-15%" y="-25%" width="135%" height="175%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.7" result="b"/>
-      <feOffset in="b" dx="2" dy="3.8" result="d"/>
-      <feComponentTransfer in="d" result="a"><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
-      <feMerge><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.7" result="b" />
+      <feOffset in="b" dx="2" dy="3.8" result="d" />
+      <feComponentTransfer in="d" result="a"><feFuncA type="linear" slope="0.35" /></feComponentTransfer>
+      <feMerge><feMergeNode in="a" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
     <linearGradient id="authorPaper" x1="0" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#FFFEF9"/><stop offset="1" stop-color="#EEF9FF"/>
+      <stop offset="0" stop-color="#FFFEF9" /><stop offset="1" stop-color="#EEF9FF" />
     </linearGradient>
     <linearGradient id="mikaPaper" x1="0" y1="0" x2="0.9" y2="1">
-      <stop offset="0" stop-color="#FFFDF4"/><stop offset="1" stop-color="#FFF0C0"/>
+      <stop offset="0" stop-color="#FFFDF4" /><stop offset="1" stop-color="#FFF0C0" />
     </linearGradient>
     <linearGradient id="clerkPaper" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#E9FDFF"/><stop offset="1" stop-color="#D4F2FF"/>
+      <stop offset="0" stop-color="#E9FDFF" /><stop offset="1" stop-color="#D4F2FF" />
     </linearGradient>
     <linearGradient id="aiNavy" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#132D58" stop-opacity="0.94"/>
-      <stop offset="1" stop-color="#100F41" stop-opacity="0.96"/>
+      <stop offset="0" stop-color="#132D58" stop-opacity="0.94" />
+      <stop offset="1" stop-color="#100F41" stop-opacity="0.96" />
     </linearGradient>
     <linearGradient id="reaction" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFFCEB"/><stop offset="1" stop-color="#FFE38C"/>
+      <stop offset="0" stop-color="#FFFCEB" /><stop offset="1" stop-color="#FFE38C" />
     </linearGradient>
     <style>
       .author{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:750;fill:#233454;letter-spacing:-0.22px}
@@ -33,82 +33,82 @@
     </style>
   </defs>
 
-  <!-- F01: the soft-edged author panel lives in the clear Mars sky, far from the descending ship. -->
+  
   <g id="CH01_P04_L001" data-frame="1" data-speaker-id="CHR_004" data-kind="narration" filter="url(#softShadow)">
-    <path d="M84 73 H501 Q518 73 518 92 V212 Q518 232 501 232 H84 Q65 232 65 213 V91 Q65 73 84 73 Z" fill="url(#authorPaper)" stroke="#273959" stroke-width="3.4"/>
-    <path d="M67 94 V215" stroke="#EC8A26" stroke-width="9" stroke-linecap="round"/>
-    <path d="M87 86 H182" stroke="#29D6E8" stroke-width="4.3" stroke-linecap="round"/>
-    <path d="M470 220 H495" stroke="#9468E3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M84 73 H501 Q518 73 518 92 V212 Q518 232 501 232 H84 Q65 232 65 213 V91 Q65 73 84 73 Z" fill="url(#authorPaper)" stroke="#273959" stroke-width="3.4" />
+    <path d="M67 94 V215" stroke="#EC8A26" stroke-width="9" stroke-linecap="round" />
+    <path d="M87 86 H182" stroke="#29D6E8" stroke-width="4.3" stroke-linecap="round" />
+    <path d="M470 220 H495" stroke="#9468E3" stroke-width="4" stroke-linecap="round" />
     <text id="TXT_CH01_P04_L001" class="author" font-size="19.4"><tspan x="91" y="120" fill="#BB680D" font-size="24.5">MARTE.</tspan><tspan x="91" y="154">A nave de Mika pousou</tspan><tspan x="91" y="182">no porto espacial do</tspan><tspan x="91" y="210">Centro Central de Dados da IA.</tspan></text>
   </g>
 
-  <!-- F02: sandstorm narrator. A narrow wind SFX is separate and unvoiced. -->
+  
   <g id="CH01_P04_L002" data-frame="2" data-speaker-id="CHR_004" data-kind="narration" filter="url(#softShadow)">
-    <path d="M387 460 H709 Q733 460 733 485 V567 Q733 593 706 593 H387 Q367 593 367 568 V485 Q367 460 387 460 Z" fill="url(#authorPaper)" stroke="#273959" stroke-width="3.5"/>
-    <path d="M369 482 V571" stroke="#FFAD3A" stroke-width="8" stroke-linecap="round"/>
-    <path d="M390 473 H481" stroke="#39DDEB" stroke-width="4" stroke-linecap="round"/>
+    <path d="M387 460 H709 Q733 460 733 485 V567 Q733 593 706 593 H387 Q367 593 367 568 V485 Q367 460 387 460 Z" fill="url(#authorPaper)" stroke="#273959" stroke-width="3.5" />
+    <path d="M369 482 V571" stroke="#FFAD3A" stroke-width="8" stroke-linecap="round" />
+    <path d="M390 473 H481" stroke="#39DDEB" stroke-width="4" stroke-linecap="round" />
     <text id="TXT_CH01_P04_L002" class="author" font-size="19.8"><tspan x="396" y="506">O Planeta Vermelho</tspan><tspan x="396" y="542">recebeu Mika com</tspan><tspan x="396" y="578" fill="#BA6820">uma tempestade de areia!</tspan></text>
   </g>
   <g id="CH01_P04_UI_WIND" data-frame="2" data-kind="sfx" data-audio="optional" filter="url(#softShadow)">
     <text class="impact" font-size="24" transform="translate(72 495) rotate(-9)">FUUUUSH!</text>
-    <path d="M72 514 Q119 505 154 512" fill="none" stroke="#FFC56A" stroke-width="4.5" stroke-linecap="round"/>
-    <path d="M76 523 Q130 517 175 525" fill="none" stroke="#FFF0B8" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M72 514 Q119 505 154 512" fill="none" stroke="#FFC56A" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M76 523 Q130 517 175 525" fill="none" stroke="#FFF0B8" stroke-width="2.5" stroke-linecap="round" />
   </g>
 
-  <!-- F03: a tiny request from Mika fits between both faces and points at his mouth. -->
+  
   <g id="CH01_P04_L003" data-frame="3" data-speaker-id="CHR_001" data-kind="speech" filter="url(#softShadow)">
-    <path d="M1006 441 H1154 Q1178 441 1178 460 V519 Q1178 537 1154 537 H1079 L1018 604 L1036 537 H1004 Q981 537 981 518 V460 Q981 441 1006 441 Z" fill="url(#mikaPaper)" stroke="#273A5B" stroke-width="3.8" stroke-linejoin="round"/>
-    <path d="M1001 453 H1062" stroke="#FFC03D" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M1006 441 H1154 Q1178 441 1178 460 V519 Q1178 537 1154 537 H1079 L1018 604 L1036 537 H1004 Q981 537 981 518 V460 Q981 441 1006 441 Z" fill="url(#mikaPaper)" stroke="#273A5B" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M1001 453 H1062" stroke="#FFC03D" stroke-width="4.2" stroke-linecap="round" />
     <text id="TXT_CH01_P04_L003" class="speech" font-size="17.6"><tspan x="1005" y="481">Com licença…</tspan><tspan x="1005" y="513">Posso ver a IA?</tspan></text>
   </g>
 
-  <!-- F03: the clerk's answer is compact and beneath the clipboard, tail towards his torso/hand. -->
+  
   <g id="CH01_P04_L004" data-frame="3" data-speaker-id="CHR_012" data-kind="speech" filter="url(#softShadow)">
-    <path d="M1191 688 H1370 Q1393 688 1393 710 V793 Q1393 817 1369 817 H1191 Q1169 817 1169 793 V714 Q1169 690 1191 688 L1239 615 L1251 688 Z" fill="url(#clerkPaper)" stroke="#284261" stroke-width="3.9" stroke-linejoin="round"/>
-    <path d="M1191 701 H1264" stroke="#24CFE9" stroke-width="4.5" stroke-linecap="round"/>
-    <circle cx="1374" cy="705" r="4" fill="#39DCEB"/>
+    <path d="M1191 688 H1370 Q1393 688 1393 710 V793 Q1393 817 1369 817 H1191 Q1169 817 1169 793 V714 Q1169 690 1191 688 L1239 615 L1251 688 Z" fill="url(#clerkPaper)" stroke="#284261" stroke-width="3.9" stroke-linejoin="round" />
+    <path d="M1191 701 H1264" stroke="#24CFE9" stroke-width="4.5" stroke-linecap="round" />
+    <circle cx="1374" cy="705" r="4" fill="#39DCEB" />
     <text id="TXT_CH01_P04_L004" class="speech" font-size="19"><tspan x="1193" y="732">Claro!</tspan><tspan x="1193" y="764">Mas antes…</tspan><tspan x="1193" y="796" fill="#B06D10">umas fichas.</tspan></text>
   </g>
 
-  <!-- F03: Mika's wordless comic reaction; no audio line is minted for punctuation. -->
+  
   <g id="CH01_P04_UI_REACTION" data-frame="3" data-kind="reaction" data-speaker-id="CHR_001" data-audio="none" filter="url(#softShadow)">
-    <path d="M808 669 L827 675 L840 654 L857 668 L878 661 L881 688 L900 699 L883 722 L894 741 L869 744 L860 767 L836 752 L811 766 L807 741 L781 733 L800 708 L784 685 Z" fill="url(#reaction)" stroke="#273A5D" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M808 669 L827 675 L840 654 L857 668 L878 661 L881 688 L900 699 L883 722 L894 741 L869 744 L860 767 L836 752 L811 766 L807 741 L781 733 L800 708 L784 685 Z" fill="url(#reaction)" stroke="#273A5D" stroke-width="3.6" stroke-linejoin="round" />
     <text class="impact" font-size="41" x="812" y="731" fill="#D67304">?!</text>
-    <path d="M880 684 Q895 666 911 651" stroke="#F7B03B" stroke-width="3.3" stroke-linecap="round" fill="none" stroke-dasharray="4 6"/>
+    <path d="M880 684 Q895 666 911 651" stroke="#F7B03B" stroke-width="3.3" stroke-linecap="round" fill="none" stroke-dasharray="4 6" />
   </g>
 
-  <!-- F04: one compact author caption carries both the bureaucratic gag and the deep elevator ride. -->
+  
   <g id="CH01_P04_L005" data-frame="4" data-speaker-id="CHR_004" data-kind="narration" filter="url(#softShadow)">
-    <path d="M412 1164 H704 Q727 1164 727 1187 V1272 Q727 1293 706 1293 H410 Q390 1293 390 1271 V1187 Q390 1164 412 1164 Z" fill="url(#authorPaper)" stroke="#293C62" stroke-width="3.5"/>
-    <path d="M391 1182 V1273" stroke="#9167E1" stroke-width="9" stroke-linecap="round"/>
-    <path d="M412 1176 H495" stroke="#3AD8F0" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M412 1164 H704 Q727 1164 727 1187 V1272 Q727 1293 706 1293 H410 Q390 1293 390 1271 V1187 Q390 1164 412 1164 Z" fill="url(#authorPaper)" stroke="#293C62" stroke-width="3.5" />
+    <path d="M391 1182 V1273" stroke="#9167E1" stroke-width="9" stroke-linecap="round" />
+    <path d="M412 1176 H495" stroke="#3AD8F0" stroke-width="4.2" stroke-linecap="round" />
     <text id="TXT_CH01_P04_L005" class="author" font-size="16.4"><tspan x="414" y="1199">Nem no futuro a papelada</tspan><tspan x="414" y="1226">dá uma trégua!</tspan><tspan x="414" y="1253">Depois de preencher tudo,</tspan><tspan x="414" y="1280">Mika desceu pelo elevador.</tspan></text>
   </g>
 
-  <!-- F05: unobtrusive lower-left caption leaves the huge blue AI sphere fully visible. -->
+  
   <g id="CH01_P04_L006" data-frame="5" data-speaker-id="CHR_004" data-kind="narration" filter="url(#softShadow)">
-    <path d="M803 1178 H1085 Q1097 1178 1097 1197 V1284 Q1097 1300 1082 1300 H799 Q783 1300 783 1282 V1199 Q783 1178 803 1178 Z" fill="url(#authorPaper)" stroke="#27395C" stroke-width="3.4"/>
-    <path d="M785 1196 V1281" stroke="#5ACEE8" stroke-width="8" stroke-linecap="round"/>
-    <path d="M806 1191 H890" stroke="#F8A345" stroke-width="4" stroke-linecap="round"/>
-    <text id="TXT_CH01_P04_L006" class="author" font-size="16.5"><tspan x="807" y="1220">No coração de Marte,</tspan><tspan x="807" y="1250">havia um salão imenso.</tspan><tspan x="807" y="1280">Uma ponte levava a uma esfera…</tspan></text>
+    <path d="M803 1178 H1085 Q1097 1178 1097 1197 V1284 Q1097 1300 1082 1300 H799 Q783 1300 783 1282 V1199 Q783 1178 803 1178 Z" fill="url(#authorPaper)" stroke="#27395C" stroke-width="3.4" />
+    <path d="M785 1196 V1281" stroke="#5ACEE8" stroke-width="8" stroke-linecap="round" />
+    <path d="M806 1191 H890" stroke="#F8A345" stroke-width="4" stroke-linecap="round" />
+    <text id="TXT_CH01_P04_L006" class="author" font-size="16.5" transform="matrix(0.996214843 0 0 0.996214843 -14.9817944 4.71305759)"><tspan x="807" y="1220">No coração de Marte,</tspan><tspan x="807" y="1250">havia um salão imenso.</tspan><tspan x="807" y="1280">Uma ponte levava a uma esfera…</tspan></text>
   </g>
 
-  <!-- F06: the AI speaks out of a cyan-lit, nonhuman tech box. Do not reveal the paper joke. -->
+  
   <g id="CH01_P04_L007" data-frame="6" data-speaker-id="CHR_013" data-kind="ai_core_voice" filter="url(#softShadow)">
-    <path d="M925 1393 H1342 L1375 1421 V1494 L1341 1513 H925 L906 1493 V1415 Z" fill="url(#aiNavy)" stroke="#59F2F4" stroke-width="4.1" stroke-linejoin="round"/>
-    <path d="M929 1407 H1044" stroke="#FFA82C" stroke-width="4" stroke-linecap="round"/>
-    <path d="M1329 1501 H1350" stroke="#FFB24D" stroke-width="4.3" stroke-linecap="round"/>
-    <circle cx="1350" cy="1428" r="5" fill="#79FFF2"/>
+    <path d="M925 1393 H1342 L1375 1421 V1494 L1341 1513 H925 L906 1493 V1415 Z" fill="url(#aiNavy)" stroke="#59F2F4" stroke-width="4.1" stroke-linejoin="round" />
+    <path d="M929 1407 H1044" stroke="#FFA82C" stroke-width="4" stroke-linecap="round" />
+    <path d="M1329 1501 H1350" stroke="#FFB24D" stroke-width="4.3" stroke-linecap="round" />
+    <circle cx="1350" cy="1428" r="5" fill="#79FFF2" />
     <text id="TXT_CH01_P04_L007" class="hud" font-size="40" text-anchor="middle" letter-spacing="3"><tspan x="1140" y="1473">Mika…</tspan></text>
-    <path d="M931 1519 Q914 1541 914 1562 M949 1517 Q935 1543 940 1571 M971 1519 Q959 1534 965 1556" fill="none" stroke="#72E8F4" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 10" opacity="0.9"/>
+    <path d="M931 1519 Q914 1541 914 1562 M949 1517 Q935 1543 940 1571 M971 1519 Q959 1534 965 1556" fill="none" stroke="#72E8F4" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 10" opacity="0.9" />
   </g>
 
-  <!-- F06: Mika's speech bubble points towards his open mouth, not the holographic sphere. -->
+  
   <g id="CH01_P04_L008" data-frame="6" data-speaker-id="CHR_001" data-kind="speech_question" filter="url(#softShadow)">
-    <path d="M915 1769 H1350 Q1380 1769 1380 1798 V1894 Q1380 1925 1348 1925 H915 Q890 1925 890 1899 V1820 L727 1622 L964 1769 Z" fill="url(#mikaPaper)" stroke="#283B60" stroke-width="4.6" stroke-linejoin="round"/>
-    <path d="M916 1784 H1026" stroke="#FFA426" stroke-width="5" stroke-linecap="round"/>
-    <path d="M1330 1908 H1356" stroke="#8D66E0" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="1353" cy="1787" r="4.5" fill="#3ED9EA"/>
+    <path d="M915 1769 H1350 Q1380 1769 1380 1798 V1894 Q1380 1925 1348 1925 H915 Q890 1925 890 1899 V1820 L727 1622 L964 1769 Z" fill="url(#mikaPaper)" stroke="#283B60" stroke-width="4.6" stroke-linejoin="round" />
+    <path d="M916 1784 H1026" stroke="#FFA426" stroke-width="5" stroke-linecap="round" />
+    <path d="M1330 1908 H1356" stroke="#8D66E0" stroke-width="4" stroke-linecap="round" />
+    <circle cx="1353" cy="1787" r="4.5" fill="#3ED9EA" />
     <text id="TXT_CH01_P04_L008" class="speech" font-size="30"><tspan x="925" y="1833">Você…</tspan><tspan x="925" y="1884">sabe meu nome?!</tspan></text>
   </g>
 </svg>
