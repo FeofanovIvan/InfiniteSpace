@@ -115,7 +115,7 @@ func _should_count_time() -> bool:
 		and not subscription_active and not is_preview_expired()
 
 func _development_access_enabled() -> bool:
-	return DEVELOPMENT_ACCESS_BYPASS and OS.is_debug_build()
+	return OS.has_feature("mika_free_test") or (DEVELOPMENT_ACCESS_BYPASS and OS.is_debug_build())
 
 func _update_reported_time() -> void:
 	var remaining := get_remaining_preview_seconds()

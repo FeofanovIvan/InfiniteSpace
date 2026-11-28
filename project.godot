@@ -29,6 +29,8 @@ boot_splash/bg_color=Color(0.004, 0.051, 0.18, 1)
 [audio]
 
 general/text_to_speech=true
+general/ios/session_category=3
+general/ios/mix_with_others=true
 
 [autoload]
 
