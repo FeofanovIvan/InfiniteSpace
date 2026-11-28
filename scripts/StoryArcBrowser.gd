@@ -284,10 +284,13 @@ func _ready() -> void:
 	_close.add_theme_stylebox_override("normal", _style(Color("092c50"), Color("32dfff"), 13))
 	_close.add_theme_color_override("font_color", Color.WHITE)
 	_panel.add_child(_close)
-	_scroll = ScrollContainer.new()
+	_scroll = preload("res://scripts/TouchScrollContainer.gd").new()
 	_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_SHOW_NEVER if OS.has_feature("mobile") else ScrollContainer.SCROLL_MODE_AUTO
+	_scroll.scroll_deadzone = 10
 	_panel.add_child(_scroll)
 	_list = VBoxContainer.new()
+	_list.mouse_filter = Control.MOUSE_FILTER_PASS
 	_list.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_list.add_theme_constant_override("separation", 15)
 	_scroll.add_child(_list)
@@ -378,6 +381,7 @@ func _rebuild_items() -> void:
 		entry.custom_minimum_size = Vector2(0.0, 78.0)
 		entry.disabled = not available
 		entry.focus_mode = Control.FOCUS_NONE
+		entry.mouse_filter = Control.MOUSE_FILTER_PASS
 		entry.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 		entry.add_theme_font_size_override("font_size", 20)
 		entry.add_theme_color_override("font_color", Color("eaffff"))

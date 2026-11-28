@@ -178,16 +178,18 @@ func _construct_native_page() -> void:
     _search.text_changed.connect(_search_changed)
     outer.add_child(_search)
 
-    _scroll = ScrollContainer.new()
+    _scroll = preload("res://scripts/TouchScrollContainer.gd").new()
     _scroll.name = "MikaEncyclopediaTouchScroll"
     _scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-    _scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
+    _scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_SHOW_NEVER if OS.has_feature("mobile") else ScrollContainer.SCROLL_MODE_AUTO
+    _scroll.scroll_deadzone = 10
     _scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
     _scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
     _scroll.follow_focus = true
     outer.add_child(_scroll)
 
     _list = VBoxContainer.new()
+    _list.mouse_filter = Control.MOUSE_FILTER_PASS
     _list.name = "MikaEncyclopediaArticles"
     _list.size_flags_horizontal = Control.SIZE_EXPAND_FILL
     _list.add_theme_constant_override("separation", 12)
@@ -250,6 +252,7 @@ func _open_categories() -> void:
     var intro: Label = _label(_tr("book_tagline"), 19, Color("#b9e0ee"))
     _list.add_child(intro)
     _category_grid = GridContainer.new()
+    _category_grid.mouse_filter = Control.MOUSE_FILTER_PASS
     _category_grid.columns = 3
     _category_grid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
     _category_grid.add_theme_constant_override("h_separation", 12)
@@ -265,6 +268,7 @@ func _open_categories() -> void:
 func _add_category_tile(section: String, quantity: int) -> void:
     var tile: PanelContainer = PanelContainer.new()
     tile.name = "Category_" + section
+    tile.mouse_filter = Control.MOUSE_FILTER_PASS
     tile.custom_minimum_size.y = 164
     tile.size_flags_horizontal = Control.SIZE_EXPAND_FILL
     tile.add_theme_stylebox_override("panel", STYLE.box(Color("#0b2846"), 17, SECTIONS_TINT.get(section, STYLE.CYAN), 1, 12))
@@ -289,6 +293,7 @@ func _add_category_tile(section: String, quantity: int) -> void:
     hit_area.flat = true
     hit_area.tooltip_text = _tr("category_" + section)
     hit_area.focus_mode = Control.FOCUS_ALL
+    hit_area.mouse_filter = Control.MOUSE_FILTER_PASS
     hit_area.add_theme_stylebox_override("normal", StyleBoxEmpty.new())
     hit_area.add_theme_stylebox_override("hover", STYLE.box(Color(0.2, 0.5, 0.7, 0.12), 17, SECTIONS_TINT.get(section, STYLE.CYAN), 1, 2))
     hit_area.add_theme_stylebox_override("focus", STYLE.box(Color.TRANSPARENT, 17, SECTIONS_TINT.get(section, STYLE.CYAN), 2, 2))
@@ -388,6 +393,7 @@ func _image_path(item: Dictionary) -> String:
 
 func _add_article_row(item: Dictionary) -> void:
     var card: PanelContainer = PanelContainer.new()
+    card.mouse_filter = Control.MOUSE_FILTER_PASS
     card.add_theme_stylebox_override("panel", _panel_style(true))
     card.size_flags_horizontal = Control.SIZE_EXPAND_FILL
     _list.add_child(card)

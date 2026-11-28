@@ -81,7 +81,6 @@ var _last_compact_layout: bool = false
 
 # Gesture state: a drag scrolls; a short release opens a card, never both.
 var _drag_target: String = ""
-var _drag_origin: Vector2 = Vector2.ZERO
 var _drag_distance: float = 0.0
 var _dragged: bool = false
 var _touch_id: int = -1
@@ -313,21 +312,20 @@ func _build() -> void:
 	_search_input.text_changed.connect(_on_search_changed)
 	main.add_child(_search_input)
 
-	_scroll = ScrollContainer.new()
+	_scroll = preload("res://scripts/TouchScrollContainer.gd").new()
 	_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	_scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_SHOW_NEVER
 	_scroll.follow_focus = false
+	_scroll.scroll_deadzone = 10
 	_scroll.clip_contents = true
 	_scroll.mouse_filter = Control.MOUSE_FILTER_STOP
 	_scroll.gui_input.connect(_on_scroll_blank_input)
+	_scroll.scroll_started.connect(func() -> void: _dragged = true)
 	main.add_child(_scroll)
-	# Invisible bar: only swipe, mouse wheel, trackpad or mouse-drag can scroll.
-	_scroll.get_v_scroll_bar().modulate = Color(1.0, 1.0, 1.0, 0.0)
-	_scroll.get_v_scroll_bar().mouse_filter = Control.MOUSE_FILTER_IGNORE
-
 	_cards = VBoxContainer.new()
+	_cards.mouse_filter = Control.MOUSE_FILTER_PASS
 	_cards.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_cards.add_theme_constant_override("separation", 13)
 	_scroll.add_child(_cards)
@@ -442,7 +440,7 @@ func _make_card(height: int, name: String, route: String) -> PanelContainer:
 	var card: PanelContainer = PanelContainer.new()
 	card.name = name
 	card.custom_minimum_size = Vector2(0, height)
-	card.mouse_filter = Control.MOUSE_FILTER_STOP
+	card.mouse_filter = Control.MOUSE_FILTER_PASS
 	card.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND if not route.is_empty() else Control.CURSOR_ARROW
 	card.add_theme_stylebox_override("panel", _rounded(Color(0.006, 0.055, 0.13, 0.92), Color("#2c9bc2"), 24, 2, 0.19))
 	if not route.is_empty():
@@ -699,9 +697,8 @@ func _navigate_to(route: String) -> void:
 		_search_input.visible = false
 	_show_page(true)
 
-func _start_drag(route: String, origin: Vector2, kind: String, touch: int = -1) -> void:
+func _start_drag(route: String, kind: String, touch: int = -1) -> void:
 	_drag_target = route
-	_drag_origin = origin
 	_drag_distance = 0.0
 	_dragged = false
 	_pointer_type = kind
@@ -711,7 +708,7 @@ func _move_drag(delta: Vector2) -> void:
 	_drag_distance += delta.length()
 	if _drag_distance > 10.0:
 		_dragged = true
-	if _dragged:
+	if _dragged and _pointer_type == "mouse":
 		_scroll.scroll_vertical -= roundi(delta.y)
 
 func _finish_drag(route: String, within: bool) -> void:
@@ -721,21 +718,16 @@ func _finish_drag(route: String, within: bool) -> void:
 	_pointer_type = ""
 	_dragged = false
 	if open:
-		_navigate_to(route)
+		_navigate_to.call_deferred(route)
 
 func _card_input(event: InputEvent, card: PanelContainer, route: String) -> void:
 	if event is InputEventMouseButton:
 		var m: InputEventMouseButton = event
-		if m.button_index == MOUSE_BUTTON_WHEEL_DOWN or m.button_index == MOUSE_BUTTON_WHEEL_UP:
-			var unit: int = 75
-			_scroll.scroll_vertical += unit if m.button_index == MOUSE_BUTTON_WHEEL_DOWN else -unit
-			card.accept_event()
-			return
 		if Time.get_ticks_msec() < _ignore_mouse_until:
 			return
 		if m.button_index == MOUSE_BUTTON_LEFT:
 			if m.pressed:
-				_start_drag(route, m.position, "mouse")
+				_start_drag(route, "mouse")
 			elif _pointer_type == "mouse":
 				_finish_drag(route, Rect2(Vector2.ZERO, card.size).has_point(m.position))
 			card.accept_event()
@@ -744,51 +736,32 @@ func _card_input(event: InputEvent, card: PanelContainer, route: String) -> void
 		if _pointer_type == "mouse" and _drag_target == route and Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
 			_move_drag(move.relative)
 			card.accept_event()
-	elif event is InputEventScreenTouch:
-		var touch: InputEventScreenTouch = event
+	elif event is InputEventScreenTouch and event.device != InputEvent.DEVICE_ID_EMULATION:
+		var touch := event as InputEventScreenTouch
 		_ignore_mouse_until = Time.get_ticks_msec() + 300
 		if touch.pressed:
-			_start_drag(route, touch.position, "touch", touch.index)
+			if _pointer_type.is_empty():
+				_start_drag(route, "touch", touch.index)
 		elif _pointer_type == "touch" and _touch_id == touch.index:
-			_finish_drag(route, Rect2(Vector2.ZERO, card.size).has_point(touch.position))
-		card.accept_event()
-	elif event is InputEventScreenDrag:
-		var drag: InputEventScreenDrag = event
+			_finish_drag(route, not touch.canceled and Rect2(Vector2.ZERO, card.size).has_point(touch.position))
+	elif event is InputEventScreenDrag and event.device != InputEvent.DEVICE_ID_EMULATION:
+		var drag := event as InputEventScreenDrag
 		if _pointer_type == "touch" and _touch_id == drag.index and _drag_target == route:
 			_move_drag(drag.relative)
-			card.accept_event()
-	elif event is InputEventPanGesture:
-		var pan: InputEventPanGesture = event
-		_scroll.scroll_vertical += roundi(pan.delta.y * 65.0)
-		card.accept_event()
 
 func _on_scroll_blank_input(event: InputEvent) -> void:
-	# Same drag and wheel behavior when a gesture begins in the gap between cards.
-	if event is InputEventMouseButton:
-		var m: InputEventMouseButton = event
-		if m.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			_scroll.scroll_vertical += 75
-		elif m.button_index == MOUSE_BUTTON_WHEEL_UP:
-			_scroll.scroll_vertical -= 75
-		elif m.button_index == MOUSE_BUTTON_LEFT:
-			if m.pressed:
-				_start_drag("", m.position, "mouse")
-			elif _pointer_type == "mouse":
-				_finish_drag("", false)
-	elif event is InputEventMouseMotion:
-		var motion: InputEventMouseMotion = event
-		if _pointer_type == "mouse" and _drag_target.is_empty() and Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
-			_move_drag(motion.relative)
-	elif event is InputEventScreenTouch:
-		var touch: InputEventScreenTouch = event
-		if touch.pressed:
-			_start_drag("", touch.position, "touch", touch.index)
-		elif _pointer_type == "touch" and _touch_id == touch.index:
+	# Preserve desktop mouse dragging in blank space. ScrollContainer receives
+	# finger drags, wheel events and trackpad gestures through normal propagation.
+	if Time.get_ticks_msec() < _ignore_mouse_until:
+		return
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.pressed:
+			_start_drag("", "mouse")
+		elif _pointer_type == "mouse":
 			_finish_drag("", false)
-	elif event is InputEventScreenDrag:
-		var drag: InputEventScreenDrag = event
-		if _pointer_type == "touch" and _touch_id == drag.index and _drag_target.is_empty():
-			_move_drag(drag.relative)
+	elif event is InputEventMouseMotion:
+		if _pointer_type == "mouse" and _drag_target.is_empty() and Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
+			_move_drag(event.relative)
 
 func _unhandled_key_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_cancel"):

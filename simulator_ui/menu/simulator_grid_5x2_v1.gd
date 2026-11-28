@@ -142,6 +142,9 @@ func _input(event: InputEvent) -> void:
         if touch.pressed:
             _gesture_begin("touch", touch.index, touch.position)
         elif _pointer_kind == "touch" and _pointer_index == touch.index:
+            if touch.canceled:
+                _pointer_moved = true
+                _fling_speed = 0.0
             _gesture_end(touch.position)
     elif event is InputEventScreenDrag:
         var drag: InputEventScreenDrag = event

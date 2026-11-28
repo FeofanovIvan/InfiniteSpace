@@ -36,6 +36,8 @@ const ARCS_LABELS: Dictionary = {"ru": "Сюжетные арки", "en": "Story
 
 var _veil: ColorRect
 var _panel: Panel
+var _scroll: ScrollContainer
+var _content: Control
 var _title: Label
 var _subtitle: Label
 var _close: Button
@@ -72,12 +74,22 @@ func _ready() -> void:
 	_title.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_title.add_theme_color_override("font_color", Color("f3fbff"))
 	_panel.add_child(_title)
+	_scroll = preload("res://scripts/TouchScrollContainer.gd").new()
+	_scroll.name = "SettingsScroll"
+	_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_SHOW_NEVER if OS.has_feature("mobile") else ScrollContainer.SCROLL_MODE_AUTO
+	_scroll.scroll_deadzone = 10
+	_panel.add_child(_scroll)
+	_content = Control.new()
+	_content.name = "SettingsContent"
+	_content.mouse_filter = Control.MOUSE_FILTER_PASS
+	_scroll.add_child(_content)
 	_subtitle = Label.new()
 	_subtitle.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_subtitle.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	_subtitle.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_subtitle.add_theme_color_override("font_color", Color("74ceff"))
-	_panel.add_child(_subtitle)
+	_content.add_child(_subtitle)
 	_close = Button.new()
 	_close.text = ""
 	_close.focus_mode = Control.FOCUS_NONE
@@ -96,9 +108,10 @@ func _ready() -> void:
 		b.name = "Language_" + LOCALES[i]
 		b.text = NAMES[i]
 		b.focus_mode = Control.FOCUS_NONE
+		b.mouse_filter = Control.MOUSE_FILTER_PASS
 		b.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 		b.pressed.connect(_select_language.bind(LOCALES[i]))
-		_panel.add_child(b)
+		_content.add_child(b)
 		_buttons.append(b)
 	_v104_build_extras()
 	_story_browser = StoryArcBrowser.new() as Control
@@ -154,13 +167,17 @@ func _layout() -> void:
 	var safe: Rect2 = MobileLocale.safe_rect(view)
 	var w: float = minf(670.0, safe.size.x - 14.0)
 	var h: float = minf(650.0, safe.size.y - 14.0)
-	var s: float = clampf(minf(w / 670.0, h / 650.0), 0.35, 1.0)
+	var s: float = clampf(w / 670.0, 0.35, 1.0)
 	_panel.position = safe.position + (safe.size - Vector2(w, h)) * 0.5
 	_panel.size = Vector2(w, h)
 	_title.position = Vector2(33.0*s, 12.0*s)
 	_title.size = Vector2(w - 100.0*s, 46.0*s)
 	_title.add_theme_font_size_override("font_size", maxi(15, roundi(28.0*s)))
-	_subtitle.position = Vector2(24.0*s, 68.0*s)
+	var content_top: float = 62.0 * s
+	_scroll.position = Vector2(0.0, content_top)
+	_scroll.size = Vector2(w, maxf(1.0, h - content_top - 10.0 * s))
+	_content.custom_minimum_size.y = 578.0 * s
+	_subtitle.position = Vector2(24.0*s, 6.0*s)
 	_subtitle.size = Vector2(w - 48.0*s, 28.0*s)
 	_subtitle.add_theme_font_size_override("font_size", maxi(13, roundi(20.0*s)))
 	_close.position = Vector2(w - 56.0*s, 10.0*s)
@@ -170,24 +187,24 @@ func _layout() -> void:
 	var cell_w: float = (w - margin*2.0 - gap*2.0)/3.0
 	for i in range(_buttons.size()):
 		var b: Button = _buttons[i]
-		b.position = Vector2(margin + float(i%3)*(cell_w+gap), 108.0*s + float(i/3)*82.0*s)
+		b.position = Vector2(margin + float(i%3)*(cell_w+gap), 46.0*s + float(i/3)*82.0*s)
 		b.size = Vector2(cell_w, 68.0*s)
 		b.add_theme_font_size_override("font_size", maxi(11, roundi(18.0*s)))
-	_v104_mode_title.position = Vector2(margin, 287.0*s)
+	_v104_mode_title.position = Vector2(margin, 225.0*s)
 	_v104_mode_title.size = Vector2(w-margin*2.0, 35.0*s)
 	_v104_mode_title.add_theme_font_size_override("font_size", maxi(14,roundi(20.0*s)))
 	var mode_w: float = (w-margin*2.0-gap*2.0)/3.0
-	_v104_free.position = Vector2(margin, 326.0*s)
+	_v104_free.position = Vector2(margin, 264.0*s)
 	_v104_free.size = Vector2(mode_w, 70.0*s)
-	_v104_story.position = Vector2(margin+mode_w+gap, 326.0*s)
+	_v104_story.position = Vector2(margin+mode_w+gap, 264.0*s)
 	_v104_story.size = Vector2(mode_w, 70.0*s)
-	_v104_arcs.position = Vector2(margin+(mode_w+gap)*2.0, 326.0*s)
+	_v104_arcs.position = Vector2(margin+(mode_w+gap)*2.0, 264.0*s)
 	_v104_arcs.size = Vector2(mode_w, 70.0*s)
-	_v104_privacy.position = Vector2(margin, 418.0*s)
+	_v104_privacy.position = Vector2(margin, 356.0*s)
 	_v104_privacy.size = Vector2(w-margin*2.0, 62.0*s)
-	_v104_purchase.position = Vector2(margin, 494.0*s)
+	_v104_purchase.position = Vector2(margin, 432.0*s)
 	_v104_purchase.size = Vector2(w-margin*2.0, 62.0*s)
-	_v104_info.position = Vector2(margin, 572.0*s)
+	_v104_info.position = Vector2(margin, 510.0*s)
 	_v104_info.size = Vector2(w-margin*2.0, 60.0*s)
 	_v104_info.add_theme_font_size_override("font_size", maxi(11,roundi(15.0*s)))
 	for button in [_v104_free, _v104_story, _v104_arcs, _v104_privacy, _v104_purchase]:
@@ -202,14 +219,16 @@ func _v104_extra_button() -> Button:
 	b.add_theme_stylebox_override("pressed", _style(Color("216284"),Color("94e5fc"),16))
 	b.add_theme_stylebox_override("focus",StyleBoxEmpty.new())
 	b.add_theme_color_override("font_color",Color("f0faff"))
-	_panel.add_child(b)
+	b.mouse_filter = Control.MOUSE_FILTER_PASS
+	_content.add_child(b)
 	return b
 
 func _v104_build_extras() -> void:
 	_v104_mode_title = Label.new()
 	_v104_mode_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_v104_mode_title.add_theme_color_override("font_color",Color("96dcff"))
-	_panel.add_child(_v104_mode_title)
+	_v104_mode_title.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_content.add_child(_v104_mode_title)
 	_v104_free = _v104_extra_button()
 	_v104_free.pressed.connect(_v104_choose_free)
 	_v104_story = _v104_extra_button()
@@ -227,7 +246,8 @@ func _v104_build_extras() -> void:
 	_v104_info.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	_v104_info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_v104_info.add_theme_color_override("font_color",Color("f3cf82"))
-	_panel.add_child(_v104_info)
+	_v104_info.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_content.add_child(_v104_info)
 
 func _v104_refresh_extras() -> void:
 	if _v104_mode_title == null:
@@ -297,6 +317,7 @@ func _v104_show_subscription() -> void:
 	StorySubscriptionGate.show_notice(self, "station")
 
 func open_settings() -> void:
+	_scroll.scroll_vertical = 0
 	visible = true
 	_v104_refresh_extras()
 	_layout()

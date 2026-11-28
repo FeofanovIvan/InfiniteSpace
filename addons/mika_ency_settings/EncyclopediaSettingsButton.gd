@@ -153,7 +153,7 @@ func _duplicate_button(source: BaseButton, name_for_copy: String) -> BaseButton:
 	button.name = name_for_copy
 	button.set_meta("mika_ency_v4_proxy", true)
 	button.focus_mode = Control.FOCUS_ALL
-	button.mouse_filter = Control.MOUSE_FILTER_STOP
+	button.mouse_filter = Control.MOUSE_FILTER_PASS if source.get_parent() is Control and (source.get_parent() as Control).get_parent() is ScrollContainer else Control.MOUSE_FILTER_STOP
 	button.visible = true
 	button.modulate = source.modulate
 	button.set_script(null)

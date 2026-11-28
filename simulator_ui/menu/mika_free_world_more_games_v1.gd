@@ -172,21 +172,15 @@ func _reflow() -> void:
     _mika_more_button.move_to_front()
 
 
-func _input(event: InputEvent) -> void:
-    # Grid gestures are global _input events. Do not let a click on the
-    # floating button also open the last game card beneath it.
-    if _mika_more_ready and _mika_more_button.visible and not _playing:
-        var pointer: Vector2 = Vector2(-10000.0, -10000.0)
-        var has_position: bool = false
-        if event is InputEventMouse:
-            pointer = (event as InputEventMouse).position
-            has_position = true
-        elif event is InputEventScreenTouch:
-            pointer = (event as InputEventScreenTouch).position
-            has_position = true
-        elif event is InputEventScreenDrag:
-            pointer = (event as InputEventScreenDrag).position
-            has_position = true
-        if has_position and _mika_more_button.get_global_rect().has_point(pointer):
-            return
-    super._input(event)
+func _card_under_point(screen_point: Vector2) -> TextureButton:
+    if is_instance_valid(_mika_more_button) and _mika_more_button.visible:
+        if _mika_more_button.get_global_rect().has_point(screen_point):
+            return null
+    return super._card_under_point(screen_point)
+
+
+func _gesture_move(screen_point: Vector2) -> void:
+    var was_swipe: bool = _pointer_moved
+    super._gesture_move(screen_point)
+    if not was_swipe and _pointer_moved and is_instance_valid(_mika_more_button):
+        _mika_more_button.notification(Control.NOTIFICATION_SCROLL_BEGIN)
