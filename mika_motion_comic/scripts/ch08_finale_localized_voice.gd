@@ -21,6 +21,7 @@ var _panel: String = ""
 var _texture: Texture2D
 var _elapsed: float = 0.0
 var _started: bool = false
+var _voice_done: bool = false
 var _final: bool = false
 var _active: bool = false
 var _shot: Vector3 = Vector3(0.5, 0.5, 0.25)
@@ -41,6 +42,7 @@ func attach_player(player: Control) -> void:
     _audio.process_mode = Node.PROCESS_MODE_ALWAYS
     _audio.bus = "Voice"
     add_child(_audio)
+    _audio.finished.connect(_on_voice_finished)
 
 func handles(panel: String) -> bool:
     return not panel.is_empty() and (panel in _meta.get("panels", []) or panel == str(_meta.get("final_panel", "")))
@@ -98,6 +100,7 @@ func _p82_original_enter(panel: String, final: bool, smooth: bool) -> void:
     _active = true
     _elapsed = 0.0
     _started = false
+    _voice_done = false
     if _locale != _language() or _data.is_empty():
         _load()
     var c: Array = _data.get("camera", {}).get(panel, {}).get("camera", [0.5, 0.5, 0.25])
@@ -135,12 +138,11 @@ func tick_before_camera(delta: float) -> void:
     if _locale != _language():
         _enter(_panel, _final, false)
     _elapsed += delta
-    if _started and _audio.stream != null:
-        if _audio.playing and _cue_watchdog.expired("voice", delta, _audio):
-            push_warning("Finale voice timed out: " + str(_page().get("audio_path", "")))
-            _audio.stop()
-        if not _audio.playing:
-            _audio.stream = null
+    if _started and not _voice_done and _cue_watchdog.expired("voice", delta, _audio):
+        push_warning("Finale voice timed out: " + str(_page().get("audio_path", "")))
+        _audio.stop()
+        _voice_done = true
+        _audio.stream = null
     _shot = _shot.lerp(_target, clampf(delta * 5.0, 0.0, 1.0))
 
 func _speaks() -> bool:
@@ -167,7 +169,15 @@ func _p82_original_camera_committed(_delta: float) -> void:
         _audio.stream = stream
         _audio.play()
     else:
-        push_error("Missing finale MP3: " + path)
+        _voice_done = true
+        push_error("Missing finale audio: " + path)
+
+
+func _on_voice_finished() -> void:
+    _voice_done = true
+    _audio.stream = null
+    if OS.is_debug_build():
+        print("MIKA_FINALE_CUE ", _locale, " ", _panel, " AudioStreamPlayer.finished")
 
 func _p82_original_camera_state(_panel_id: String, _t: float, view: Vector2, _continuous: bool, _from: Vector3) -> Vector3:
     var ratio: float = 2480.0 / 3508.0
@@ -181,7 +191,7 @@ func frame_duration(_id: String, _fallback: float) -> float:
         return 1.0 # Stay on the blank page until player input.
     var done: bool = _elapsed >= (3.8 if _panel == "p82_new_space" else 2.4)
     if _speaks():
-        done = _started and not _audio.playing and _elapsed >= float(_page().get("duration", 0.0)) + 1.0
+        done = _started and _voice_done and _elapsed >= float(_page().get("duration", 0.0)) + 1.0
     if not done:
         return 1.0
     var panels: Array = _meta.get("panels", [])
@@ -194,7 +204,7 @@ func intercept_advance() -> bool:
     if not _active:
         return false
     if _final:
-        return not _started or _audio.playing
+        return not _started or not _voice_done
     var panels: Array = _meta.get("panels", [])
     if str(_meta.get("final_panel", "")).is_empty() and not panels.is_empty() and _panel == str(panels.back()):
         _enter(_panel, true, false)
