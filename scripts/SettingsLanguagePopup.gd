@@ -240,7 +240,13 @@ func _v104_build_extras() -> void:
 	_v104_privacy.name = "MikaSettingsPrivacyPolicy"
 	_v104_purchase.name = "MikaSettingsSubscriptionPurchase"
 	_v104_privacy.pressed.connect(_v104_unconfigured.bind("privacy_hint"))
-	_v104_purchase.pressed.connect(_v104_show_subscription)
+	if OS.has_feature("mika_free_test"):
+		# Keep the invisible geometry anchor for the encyclopedia adapter.
+		_v104_purchase.self_modulate.a = 0.0
+		_v104_purchase.disabled = true
+		_v104_purchase.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	else:
+		_v104_purchase.pressed.connect(_v104_show_subscription)
 	_v104_info = Label.new()
 	_v104_info.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_v104_info.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
