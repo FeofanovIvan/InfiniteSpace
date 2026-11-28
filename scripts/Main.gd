@@ -4656,8 +4656,7 @@ func _ch06_start_gate_comic() -> void:
 func _ch06_open_gate_rebus() -> void:
 	if StoryProgress.read_mode() != "story" or is_instance_valid(_ch06_rebus_layer):
 		return
-	# A direct instance of the SAME educational scene, no simulator or Station Hub.
-	var packed: PackedScene = load("res://planet_hub/games/space_rebus/scenes/SpaceRebusAdventures.tscn") as PackedScene
+	var packed: PackedScene = load("res://planet_hub/games/space_rebus/scenes/CrossroadsRebusTestV1.tscn") as PackedScene
 	var story_script: Script = load("res://planet_hub/games/space_rebus/scripts/MIKAStoryCrossroadsRebus.gd") as Script
 	if packed == null or story_script == null:
 		push_error("CH06: native Space Rebus is unavailable")

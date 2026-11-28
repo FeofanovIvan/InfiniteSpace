@@ -18,9 +18,20 @@ func _ready() -> void:
 
 func _relayout() -> void:
     super._relayout()
+    if not OS.is_debug_build():
+        _test_tabs.clear()
     if is_instance_valid(_toolbar_back):
         _toolbar_back.disabled = true
         _toolbar_back.hide()
+
+func _on_mobile_language_changed(_new_locale: String) -> void:
+    if _solved or _ch06_emitted:
+        return
+    var previous := _locale
+    _detect_locale()
+    var selected := _locale
+    _locale = previous
+    _test_switch_language(selected)
 
 func _on_back_pressed() -> void:
     pass
