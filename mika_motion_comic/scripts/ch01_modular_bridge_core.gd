@@ -28,7 +28,6 @@ var _voice: AudioStreamPlayer
 var _sfx: AudioStreamPlayer
 signal sync_event(event_name: String, line_id: String, details: String)
 var _camera_commits: int = 0
-var _debug_label: Label = null
 var _last_phase_reported: String = ""
 var _render_seen: bool = false
 var _visible_hold_s: float = 0.0
@@ -81,21 +80,7 @@ func _ready() -> void:
 
 func attach_player(owner: Control) -> void:
     _owner = owner
-    # Visible evidence that the actual running comic uses this code.
-    # Only debug builds show the small status text; releases remain clean.
-    if OS.has_feature("debug"):
-        _debug_label = Label.new()
-        _debug_label.name = "CH01_V22_Debug_P%02d" % _page_number()
-        _debug_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
-        _debug_label.add_theme_font_size_override("font_size", 16)
-        _debug_label.add_theme_color_override("font_color", Color(1.0, 0.92, 0.45))
-        _debug_label.add_theme_color_override("font_shadow_color", Color.BLACK)
-        _debug_label.add_theme_constant_override("shadow_offset_x", 2)
-        _debug_label.add_theme_constant_override("shadow_offset_y", 2)
-        _debug_label.position = Vector2(16, 92)
-        _debug_label.z_index = 100
-        _debug_label.visible = false
-        _owner.add_child(_debug_label)
+    # Synchronization diagnostics are logged, never drawn over the comic.
 
 func _emit_sync(event_name: String, details: String = "") -> void:
     var ident: String = str(_line().get("line_id", "none"))
@@ -111,9 +96,6 @@ func _emit_sync(event_name: String, details: String = "") -> void:
         log_file.store_line(text_line)
         log_file.close()
     sync_event.emit(event_name, ident, details)
-    if _debug_label != null:
-        _debug_label.text = "CAMERA-FIRST v2.2 | P%02d %s | %s | %s" % [_page_number(), _locale, ident, event_name]
-        _debug_label.visible = false
 
 func _camera_is_committed() -> bool:
     if _owner == null or not _owner.visible:
@@ -495,8 +477,6 @@ func stop_sequence() -> void:
     _active = false
     _panel_done = false
     _phase = "off"
-    if _debug_label != null:
-        _debug_label.visible = false
     _panel = ""
     _line_index = -1
     if _voice != null:
@@ -560,9 +540,6 @@ func _on_language_changed(_new_code: String) -> void:
 # RU V3.0: no legacy camera clock, no SFX, no automatic fallback.
 func _ru_on_event(event_name: String, detail: String) -> void:
     sync_event.emit(event_name, _ru_sequence.line_id, detail)
-    if is_instance_valid(_debug_label):
-        _debug_label.text = "CAMERA-FIRST RU v3.0 | %s | %s" % [_ru_sequence.line_id, event_name]
-        _debug_label.visible = false
 
 func is_ru_sequence(panel: String) -> bool:
     return _locale == "ru" and is_active_for(panel)
