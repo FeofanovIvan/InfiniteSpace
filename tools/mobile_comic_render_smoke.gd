@@ -98,4 +98,12 @@ func _hear_cue(comic: CanvasLayer, page: String) -> bool:
 			audio = candidate
 			audio.finished.connect(func() -> void: state["finished"] = true, CONNECT_ONE_SHOT)
 			break
+	var panels: Control = comic.get("_panels")
+	print("COMIC_TIMEOUT ", page, " mode=", comic.get("_mode"), " panel_sequence=", panels.get("_sequence"))
+	for child in panels.get_children():
+		if child.has_method("is_active_for") and child.get("_active"):
+			var voice: AudioStreamPlayer = child.get("_voice")
+			print("COMIC_TIMEOUT_ACTIVE ", child.name, " phase=", child.get("_phase"),
+				" playback=", voice.get_playback_position() if voice != null else -1.0,
+				" playing=", voice.playing if voice != null else false)
 	return false

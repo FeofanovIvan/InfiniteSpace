@@ -147,6 +147,7 @@ const CH07_PANELS: Array[String] = ["p71_ship", "p71_cabin", "p71_flight", "p71_
 var _ch07_choice_layer: CanvasLayer
 var _ch08_draw_layer: CanvasLayer
 var _ch08_completion_layer: CanvasLayer
+const CH08_DRAWING_PATH: String = "user://mika_story_ending2_drawing.png"
 const CH08_ENDING_TWO_PANELS: Array[String] = ["p82_approach", "p82_portal", "p82_entry", "p82_change", "p82_transformation", "p82_beyond", "p82_new_space"]
 const CH08_ENDING_ONE_PANELS: Array[String] = ["p81_palace", "p81_mika", "p81_bubble", "p81_friends", "p81_lizard", "p81_reply"]
 var _ch06_rebus_layer: CanvasLayer
@@ -4974,7 +4975,19 @@ func _ch08_drawing_started() -> void:
 func _ch08_drawing_finished(include_drawing: bool, drawing: Image) -> void:
 	if _story_phase != "crossroads_ending2_draw":
 		return
-	diagnostics.write("story_ch08_drawing_finished", {"include_drawing": include_drawing, "export_available": true})
+	var saved: bool = false
+	if include_drawing and drawing != null and not drawing.is_empty():
+		var temporary_path: String = CH08_DRAWING_PATH + ".tmp"
+		var error: Error = drawing.save_png(temporary_path)
+		if error == OK:
+			error = DirAccess.rename_absolute(temporary_path, CH08_DRAWING_PATH)
+		if error == OK:
+			saved = true
+		else:
+			push_warning("CH08: could not save the ending drawing: " + error_string(error))
+			if FileAccess.file_exists(temporary_path):
+				DirAccess.remove_absolute(temporary_path)
+	diagnostics.write("story_ch08_drawing_finished", {"include_drawing": include_drawing, "saved": saved, "export_available": true})
 	_ch08_close_draw()
 	call_deferred("_ch08_open_completion", drawing if include_drawing else null, true)
 

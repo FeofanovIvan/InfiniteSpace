@@ -60,6 +60,53 @@ func _run() -> void:
 		await create_timer(0.65).timeout
 		_check(main.get("_story_phase") == "m33_crossroads_arrived", "%s native docking reaches Crossroads" % language)
 		_check(STORY_PROGRESS.read_beat() == "m33_crossroads_arrived", "%s arrival checkpoint reads back" % language)
+	await _check_endings(main)
 	main.queue_free()
 	await process_frame
 	quit(int(_failures > 0))
+
+func _check_endings(main: Node) -> void:
+	main.call("_ch07_open_choice")
+	main.call("_ch07_ending_selected", "ending_1")
+	await process_frame
+	_check(main.get("_story_phase") == "crossroads_ending1_panels", "ending 1 chooses the reunion comic")
+	main.call("_story_on_panels_finished")
+	var completion := main.get("_ch08_completion_layer") as CanvasLayer
+	_check(is_instance_valid(completion), "ending 1 opens completion")
+	if not is_instance_valid(completion):
+		return
+	completion.get_child(0).emit_signal("continue_pressed")
+	await process_frame
+	_check(STORY_PROGRESS.completed_ending_beat() == "crossroads_ending1_returned", "ending 1 checkpoint saved")
+	_check(STORY_PROGRESS.read_mode() == "free_world" and STORY_PROGRESS.mika_onboard(), "ending 1 returns with Mika aboard")
+
+	STORY_PROGRESS.write_mode("story")
+	main.call("_ch06_enter_crossroads")
+	main.call("_ch07_open_choice")
+	main.call("_ch07_ending_selected", "ending_2")
+	await process_frame
+	_check(main.get("_story_phase") == "crossroads_ending2_panels", "ending 2 chooses the storm comic")
+	main.call("_story_on_panels_finished")
+	var drawing_layer := main.get("_ch08_draw_layer") as CanvasLayer
+	_check(is_instance_valid(drawing_layer), "ending 2 opens the white note and Draw It")
+	if not is_instance_valid(drawing_layer):
+		return
+	var draw := drawing_layer.get_child(0)
+	draw.call("_begin_drawing")
+	_check(main.get("_story_phase") == "crossroads_ending2_draw", "ending 2 advances from note to canvas")
+	var sample := Image.create(24, 24, false, Image.FORMAT_RGB8)
+	sample.fill(Color.DARK_ORCHID)
+	draw.set("_drawing_snapshot", sample)
+	draw.call("_finish", true)
+	await process_frame
+	_check(FileAccess.file_exists("user://mika_story_ending2_drawing.png"), "ending 2 retains the confirmed drawing")
+	var saved := Image.load_from_file("user://mika_story_ending2_drawing.png")
+	_check(saved != null and saved.get_size() == sample.get_size(), "saved drawing decodes as a PNG")
+	completion = main.get("_ch08_completion_layer") as CanvasLayer
+	_check(is_instance_valid(completion), "ending 2 opens completion")
+	if not is_instance_valid(completion):
+		return
+	completion.get_child(0).emit_signal("continue_pressed")
+	await process_frame
+	_check(STORY_PROGRESS.completed_ending_beat() == "crossroads_ending2_returned", "ending 2 checkpoint saved")
+	_check(STORY_PROGRESS.read_mode() == "free_world" and not STORY_PROGRESS.mika_onboard(), "ending 2 returns with the companions")
