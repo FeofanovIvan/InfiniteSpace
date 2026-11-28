@@ -31,6 +31,8 @@ func _ready() -> void:
 	pass
 
 func refresh() -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	last_error_message = ""
 	if android_client != null and android_client.is_ready():
 		android_client.query_product_details(
@@ -42,6 +44,8 @@ func refresh() -> void:
 		_refresh_ios_products()
 
 func retry_store_connection() -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	last_error_message = ""
 	if OS.get_name() == "iOS":
 		_ios_current_product = ""
@@ -53,6 +57,8 @@ func get_last_error_message() -> String:
 	return last_error_message
 
 func purchase_plan(plan_id: String, offer_id: String = "") -> bool:
+	if OS.has_feature("mika_free_test"):
+		return false
 	if OS.get_name() == "iOS":
 		if ios_store == null or not IOS_PRODUCTS.has(plan_id):
 			return false
@@ -79,12 +85,16 @@ func purchase_plan(plan_id: String, offer_id: String = "") -> bool:
 	return true
 
 func restore_purchases() -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	if android_client != null and android_client.is_ready():
 		android_client.query_purchases(BillingClient.ProductType.SUBS, true)
 	elif ios_store != null:
 		ios_store.call("sync")
 
 func open_subscription_management() -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	if android_client != null:
 		android_client.open_subscriptions_page(ANDROID_PRODUCT_ID)
 	elif OS.get_name() == "iOS":
@@ -150,6 +160,8 @@ func is_store_available() -> bool:
 	return android_client != null and android_client.is_ready()
 
 func _start_ios_billing() -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	if not ClassDB.class_exists("GodotStoreKit2"):
 		_report_error(-1, "StoreKit 2 plugin is unavailable in this build")
 		return
@@ -232,6 +244,8 @@ func _ios_plan_for_product(product_id: String) -> String:
 	return ""
 
 func _start_android_billing() -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	android_client = BillingClient.new()
 	add_child(android_client)
 	android_client.connected.connect(_on_android_connected)
