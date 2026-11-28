@@ -24,9 +24,10 @@ func _on_language_changed(_new_code: String) -> void:
     var saved_line: String = str(_line().get("line_id", ""))
     stop_sequence()
     _locale = ""
-    _load_locale()
     if not was_active or _owner == null:
+        release_texture()
         return
+    _load_locale()
     _panel = saved_panel
     _line_index = _find_line_for_panel(saved_panel)
     for i in range(_all_lines.size()):

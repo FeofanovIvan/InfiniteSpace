@@ -534,26 +534,23 @@ func camera_state(panel: String, _elapsed: float, view: Vector2, _continuous: bo
     return _panel_limited_camera(current, bounds, aspect)
 
 func _on_language_changed(_new_code: String) -> void:
-    _ru_sequence.reset()
-
     var saved_panel: String = _panel
     var was_active: bool = _active
-    if _voice != null:
-        _voice.stop()
-    if _sfx != null:
-        _sfx.stop()
+    stop_sequence()
     _locale = ""
+    if not was_active or not is_instance_valid(_owner):
+        release_texture()
+        return
     _load_locale()
-    if was_active and _owner != null:
-        # Switching locale restarts only the current frame, not the whole story.
-        _panel = saved_panel
-        _line_index = _find_line_for_panel(saved_panel)
-        _active = _line_index >= 0
-        if _active:
-            _camera_now = _camera_for_line(_line())
-            _start_line(false)
-            _owner.set("_page_%s_texture" % ("two" if _page_number() == 2 else "three" if _page_number() == 3 else "four"), _texture)
-            _owner.call("_update_camera")
+    # Switching locale restarts only the current panel.
+    _panel = saved_panel
+    _line_index = _find_line_for_panel(saved_panel)
+    _active = _line_index >= 0 and _texture != null
+    if _active:
+        _camera_now = _camera_for_line(_line())
+        _start_line(false)
+        _owner.set("_page_%s_texture" % ("two" if _page_number() == 2 else "three" if _page_number() == 3 else "four"), _texture)
+        _owner.call("_update_camera")
 
 
 # RU V3.0: no legacy camera clock, no SFX, no automatic fallback.
