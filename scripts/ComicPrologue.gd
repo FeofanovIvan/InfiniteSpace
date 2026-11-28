@@ -99,6 +99,7 @@ func finish() -> void:
 	_panels.end_sequence()
 	if _intro.has_method("stop"):
 		_intro.call("stop")
+	_intro.release_page_texture()
 	set_process_unhandled_input(false)
 
 func _request_skip() -> void:
@@ -123,6 +124,7 @@ func _on_intro_finished() -> void:
 		return
 	_mode = "space"
 	_intro.visible = false
+	_intro.release_page_texture()
 	comic_completed.emit()
 
 func _on_panels_finished() -> void:

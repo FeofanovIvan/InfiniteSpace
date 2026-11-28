@@ -1063,22 +1063,6 @@ func _ready() -> void:
 	add_child(_artwork)
 	_material = ShaderMaterial.new()
 	_material.shader = PAGE_SHADER
-	# The game can run directly from Terminal before Godot's editor has
-	# imported this added WebP. A preload() would fail script compilation.
-	# Decode the original sheet in memory in that case; exported builds may
-	# instead use the engine's already imported texture.
-	var page_texture: Texture2D = null
-	if FileAccess.file_exists(PAGE_FILE):
-		var sheet: Image = Image.new()
-		var source_bytes: PackedByteArray = FileAccess.get_file_as_bytes(PAGE_FILE)
-		if not source_bytes.is_empty() and sheet.load_webp_from_buffer(source_bytes) == OK:
-			page_texture = ImageTexture.create_from_image(sheet)
-	if page_texture == null:
-		page_texture = load(PAGE_FILE) as Texture2D
-	if page_texture == null:
-		push_error("MIKA Story: could not open page two image: " + PAGE_FILE)
-		return
-	_page_two_texture = page_texture
 	_ch01_p02_bridge = CH01_P02_BRIDGE.new() as Node
 	add_child(_ch01_p02_bridge)
 	_ch01_p02_bridge.call("attach_player", self)
@@ -1208,10 +1192,6 @@ func _ready() -> void:
 	add_child(_ch06_p01_bridge)
 	_ch06_p01_bridge.call("attach_player", self)
 	_ch06_p01_bridge.call("release_texture")
-	var localized_page: Texture2D = _ch01_p02_bridge.call("selected_texture") as Texture2D
-	if localized_page != null:
-		_page_two_texture = localized_page
-	_material.set_shader_parameter("artwork", _page_two_texture)
 	_material.set_shader_parameter("page_aspect", PAGE_SIZE.x / PAGE_SIZE.y)
 	_artwork.material = _material
 	resized.connect(_update_camera)
@@ -1583,6 +1563,11 @@ func _prepare_panel_artwork(panel_id: String) -> void:
 	if _ch06_is_panel(panel_id):
 		_ch06_prepare(panel_id)
 		return
+	if not panel_id.begins_with("p") or panel_id.begins_with("p02_"):
+		if _page_two_texture == null:
+			_page_two_texture = _ch01_p02_bridge.call("selected_texture") as Texture2D
+			if _page_two_texture == null:
+				_page_two_texture = load(PAGE_FILE) as Texture2D
 	# Decode at the PAGE boundary, not all PDFs at the start of a long story.
 	# A single A4 WebP is ~35 MB once decoded; mobile should hold only one.
 	if panel_id.begins_with("p03_"):
@@ -1946,8 +1931,10 @@ func end_sequence() -> void:
 	_elapsed = 0.0
 	_is_playing = false
 	_continuous_camera_active = false
-	if _material != null and _page_two_texture != null:
-		_material.set_shader_parameter("artwork", _page_two_texture)
+	if _material != null:
+		_material.set_shader_parameter("artwork", null)
+	_page_two_texture = null
+	_ch01_p02_bridge.call("release_texture")
 	_page_three_texture = null
 	_page_four_texture = null
 	_page_five_texture = null

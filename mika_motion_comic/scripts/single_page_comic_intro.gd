@@ -93,7 +93,6 @@ func _ready() -> void:
 	var mobile: Node = get_node_or_null("/root/MobileLocale")
 	if mobile != null and mobile.has_signal("language_changed"):
 		mobile.connect("language_changed", Callable(self, "_on_language_changed"))
-	_load_locale()
 	resized.connect(_fit_view)
 	_fit_view()
 	if autoplay:
@@ -299,7 +298,7 @@ func _finish_current() -> void:
 		finished.emit()
 
 func play() -> void:
-	if _lines.is_empty():
+	if _lines.is_empty() or _page_texture == null:
 		_load_locale()
 	if _lines.is_empty():
 		finished.emit.call_deferred()
@@ -351,9 +350,16 @@ func stop() -> void:
 		_camera_now = _vector(_lines[0].get("camera_target", []))
 	_render()
 
+func release_page_texture() -> void:
+	_page_texture = null
+	if page_material != null:
+		page_material.set_shader_parameter("artwork", null)
+
 func seek(seconds: float) -> void:
 	# Explicit debug seek: jump to the *start of a line* so it stays synchronized.
 	var offset: float = maxf(0.0, seconds)
+	if _page_texture == null:
+		_load_locale()
 	if _lines.is_empty():
 		return
 	if _voice != null:
@@ -385,6 +391,8 @@ func get_camera_state() -> Vector3:
 	return _director_last_render if playing and _director_last_valid else _camera_now
 
 func _on_language_changed(code: String) -> void:
+	if not playing and _page_texture == null:
+		return
 	if code != _locale:
 		_ru_sequence.reset()
 
