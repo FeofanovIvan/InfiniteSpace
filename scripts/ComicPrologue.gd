@@ -13,6 +13,23 @@ const MotionComicIntroScene: PackedScene = preload("res://mika_motion_comic/scen
 const StoryPageTwoPanelsScript: Script = preload("res://mika_motion_comic/scripts/story_page_two_panels.gd")
 const FORWARD_LABELS: Dictionary = {"ru": "Следующий кадр", "en": "Next scene", "fr": "Scène suivante", "de": "Nächste Szene", "es": "Escena siguiente", "pt_BR": "Próxima cena"}
 
+class ForwardGlyph extends Control:
+	func _ready() -> void:
+		mouse_filter = Control.MOUSE_FILTER_IGNORE
+		resized.connect(queue_redraw)
+
+	func _draw() -> void:
+		var side: float = minf(size.x, size.y)
+		if side <= 0.0:
+			return
+		var center: Vector2 = size * 0.5
+		var triangle := PackedVector2Array([
+			center + Vector2(-0.17, -0.23) * side,
+			center + Vector2(0.24, 0.0) * side,
+			center + Vector2(-0.17, 0.23) * side
+		])
+		draw_colored_polygon(triangle, Color(0.92, 0.97, 1.0))
+
 var _root: Control
 var _intro: Control
 var _panels: Control
@@ -42,7 +59,9 @@ func _ready() -> void:
 	_panels.sequence_completed.connect(_on_panels_finished)
 	_skip = Button.new()
 	_skip.name = "StoryForward"
-	_skip.text = "▶"
+	# A drawn symbol avoids missing Unicode glyphs in mobile fonts.
+	_skip.text = ""
+	_skip.z_index = 200
 	_skip.tooltip_text = str(FORWARD_LABELS.get(MobileLocale.language, FORWARD_LABELS["en"]))
 	_skip.add_theme_font_size_override("font_size", 40)
 	_skip.add_theme_color_override("font_color", Color(0.92, 0.97, 1.0))
@@ -58,6 +77,11 @@ func _ready() -> void:
 	_skip.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	_skip.pressed.connect(_request_forward)
 	_root.add_child(_skip)
+	var glyph: Control = ForwardGlyph.new()
+	glyph.name = "StoryForwardVectorGlyph"
+	glyph.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_skip.add_child(glyph)
+	glyph.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	get_viewport().size_changed.connect(_layout)
 	MobileLocale.language_changed.connect(_update_locale)
 	visible = false
@@ -83,6 +107,7 @@ func begin_space_sequence() -> void:
 	_intro.visible = false
 	_panels.end_sequence()
 	_skip.visible = true
+	_layout()
 
 func show_panels(panel_ids: Array) -> void:
 	MikaVoice.stop()
@@ -151,4 +176,7 @@ func _layout() -> void:
 	var button_side: float = clampf(_view_size.y * 0.105, 64.0, 84.0)
 	_skip.size = Vector2(button_side * 1.05, button_side)
 	var safe: Rect2 = MobileLocale.safe_rect(_view_size)
-	_skip.position = Vector2(safe.end.x - _skip.size.x - 12.0, safe.position.y + 12.0)
+	# Clamp against the actual viewport even if iOS reports a stale safe area.
+	var desired: Vector2 = Vector2(safe.end.x - _skip.size.x - 12.0, safe.position.y + 12.0)
+	var limit: Vector2 = (_view_size - _skip.size - Vector2(12.0, 12.0)).max(Vector2.ZERO)
+	_skip.position = desired.clamp(Vector2.ZERO, limit)
