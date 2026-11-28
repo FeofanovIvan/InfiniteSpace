@@ -112,9 +112,9 @@ func voice_started() -> void:
     phase = "voice"
     record("VOICE_START", "camera=" + str(target))
 
-func voice_finished() -> void:
+func voice_finished(detail: String = "AudioStreamPlayer.finished") -> void:
     if phase == "voice":
-        record("VOICE_END", "AudioStreamPlayer.finished")
+        record("VOICE_END", detail)
         phase = "done"
 
 func fail(reason: String) -> void:

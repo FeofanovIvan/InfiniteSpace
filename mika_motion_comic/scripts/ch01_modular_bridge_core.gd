@@ -14,6 +14,7 @@ const MIKA_PAGE_ASSEMBLER = preload("res://mika_motion_comic/scripts/comic_page_
 const COMIC_AUDIO = preload("res://mika_motion_comic/scripts/comic_audio.gd")
 const CUE_WATCHDOG = preload("res://mika_motion_comic/scripts/comic_cue_watchdog.gd")
 var _cue_watchdog = CUE_WATCHDOG.new()
+var _recovering_cue := false
 
 const RU_SEQUENCE = preload("res://mika_motion_comic/scripts/ch01_ru_camera_sequence.gd")
 var _ru_sequence = RU_SEQUENCE.new()
@@ -330,7 +331,9 @@ func _skip_cue(reason: String) -> void:
     _phase = "voice"
     if _locale == "ru":
         _ru_sequence.phase = "voice"
+    _recovering_cue = true
     _on_clip_finished()
+    _recovering_cue = false
 
 func tick_before_camera(delta: float) -> void:
     if _locale == "ru":
@@ -441,10 +444,11 @@ func _play_line() -> void:
 
 func _on_clip_finished() -> void:
     _cue_watchdog.reset()
+    var detail := "cue recovered" if _recovering_cue else "AudioStreamPlayer.finished"
     if _locale == "ru":
         if not _active or _ru_sequence.phase != "voice":
             return
-        _ru_sequence.voice_finished()
+        _ru_sequence.voice_finished(detail)
         _voice.stream = null
         var next_index: int = _line_index + 1
         if next_index < _all_lines.size() and str((_all_lines[next_index] as Dictionary).get("panel_id", "")) == _panel:
@@ -457,7 +461,7 @@ func _on_clip_finished() -> void:
 
     if not _active or _phase != "voice":
         return
-    _emit_sync("VOICE_END", "clip naturally finished")
+    _emit_sync("VOICE_END", detail)
     _voice.stop()
     _voice.stream = null
     var upcoming: int = _line_index + 1

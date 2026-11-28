@@ -257,13 +257,19 @@ func _skip_cue() -> void:
 	_phase = "voice"
 	if _locale == "ru":
 		_ru_sequence.phase = "voice"
-	_on_clip_finished()
+	_complete_cue(true)
 
 func _on_clip_finished() -> void:
+	_complete_cue(false)
+
+func _complete_cue(recovered: bool) -> void:
+	var detail := "cue recovered" if recovered else "AudioStreamPlayer.finished"
+	if playing and _phase == "voice" and OS.is_debug_build():
+		print("MIKA_COMIC_CUE ", _locale, " ", _line().get("line_id", ""), " ", detail)
 	if _locale == "ru":
 		if not playing or _ru_sequence.phase != "voice":
 			return
-		_ru_sequence.voice_finished()
+		_ru_sequence.voice_finished(detail)
 		_voice.stream = null
 		if _line_index + 1 < _lines.size():
 			_line_index += 1
