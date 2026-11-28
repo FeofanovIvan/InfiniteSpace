@@ -127,6 +127,12 @@ func _create_block(policy: BaseButton, purchase: BaseButton, host: Control) -> v
 	_action_block.add_child(_ency_button)
 	_action_block.add_child(_privacy_proxy)
 	_action_block.add_child(_purchase_proxy)
+	if OS.has_feature("mika_free_test"):
+		_purchase_proxy.hide()
+		_purchase_proxy.disabled = true
+		_purchase_proxy.focus_mode = Control.FOCUS_NONE
+		purchase.disabled = true
+		purchase.focus_mode = Control.FOCUS_NONE
 	_ency_button.pressed.connect(_open_encyclopedia)
 	# Emit the original signals, so existing Privacy Policy and Purchase actions are preserved.
 	_privacy_proxy.pressed.connect(_trigger_policy)
@@ -176,6 +182,8 @@ func _trigger_policy() -> void:
 		_source_policy.pressed.emit()
 
 func _trigger_purchase() -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	if is_instance_valid(_source_purchase):
 		_source_purchase.pressed.emit()
 
@@ -196,11 +204,12 @@ func _layout_block(policy: BaseButton, purchase: BaseButton, host: Control, butt
 	var width: float = maxf(a.size.x, b.size.x)
 	var inset: float = 9.0
 	width = minf(width, host_rect.size.x - 2.0 * inset)
-	height = minf(height, (host_rect.size.y - 2.0 * inset - gap * 2.0) / 3.0)
+	var action_count: float = 2.0 if OS.has_feature("mika_free_test") else 3.0
+	height = minf(height, (host_rect.size.y - 2.0 * inset - gap * (action_count - 1.0)) / action_count)
 	if width < 100.0 or height < 24.0:
 		_hide_block()
 		return
-	var block_h: float = height * 3.0 + gap * 2.0
+	var block_h: float = height * action_count + gap * (action_count - 1.0)
 	var center_x: float = footprint.get_center().x
 	var desired_left: float = center_x - width * 0.5
 	var left: float = clampf(desired_left, host_rect.position.x + inset, host_rect.end.x - width - inset)
