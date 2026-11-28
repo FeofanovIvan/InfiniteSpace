@@ -1,6 +1,6 @@
 extends SceneTree
 ## Run with the graphical Godot executable and the --script option.
-## Pass one locale after -- to verify that language in the real comic player.
+## Pass a locale or "all" after --. Optional page IDs limit the run.
 
 const PROLOGUE := "res://scripts/ComicPrologue.gd"
 const COMIC := "res://mika_motion_comic/"
@@ -23,35 +23,41 @@ func _run() -> void:
 		quit(2)
 		return
 	var args := OS.get_cmdline_user_args()
-	var language := args[0] if not args.is_empty() else "ru"
-	if language not in LANGUAGES:
-		push_error("Unknown comic locale: " + language)
+	var selection := args[0] if not args.is_empty() else "ru"
+	if selection != "all" and selection not in LANGUAGES:
+		push_error("Unknown comic locale: " + selection)
 		quit(2)
 		return
-	root.get_node("MobileLocale").call("set_language", language, false)
+	var languages: Array = LANGUAGES if selection == "all" else [selection]
+	var page_ids := args.slice(1)
+	var locale := root.get_node("MobileLocale")
 	var comic: CanvasLayer = (load(PROLOGUE) as Script).new()
 	root.add_child(comic)
 	RenderingServer.frame_post_draw.connect(func() -> void: _frames_drawn += 1)
 	paused = true
 	var failures := 0
-	for page: Dictionary in _json("data/comic_catalog.json")["pages"]:
-		var id: String = page["id"]
-		var started_at := Time.get_ticks_msec()
-		var prior_frames := _frames_drawn
-		if id == "ch01_p01":
-			comic.call("begin")
-		else:
-			comic.call("show_panels", _sample_panels(page, language))
-		var passed := await _hear_cue(comic, id)
-		passed = passed and _frames_drawn > prior_frames
-		print("COMIC_SMOKE %s %s %s probe_ms=%d frames=%d video_bytes=%d static_bytes=%d" % [
-			language, id, "PASS" if passed else "FAIL", Time.get_ticks_msec() - started_at,
-			_frames_drawn - prior_frames, int(Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED)),
-			int(Performance.get_monitor(Performance.MEMORY_STATIC)),
-		])
-		failures += int(not passed)
-		comic.call("finish")
-		await process_frame
+	for language: String in languages:
+		locale.call("set_language", language, false)
+		for page: Dictionary in _json("data/comic_catalog.json")["pages"]:
+			var id: String = page["id"]
+			if not page_ids.is_empty() and id not in page_ids:
+				continue
+			var started_at := Time.get_ticks_msec()
+			var prior_frames := _frames_drawn
+			if id == "ch01_p01":
+				comic.call("begin")
+			else:
+				comic.call("show_panels", _sample_panels(page, language))
+			var passed := await _hear_cue(comic, id)
+			passed = passed and _frames_drawn > prior_frames
+			print("COMIC_SMOKE %s %s %s probe_ms=%d frames=%d video_bytes=%d static_bytes=%d" % [
+				language, id, "PASS" if passed else "FAIL", Time.get_ticks_msec() - started_at,
+				_frames_drawn - prior_frames, int(Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED)),
+				int(Performance.get_monitor(Performance.MEMORY_STATIC)),
+			])
+			failures += int(not passed)
+			comic.call("finish")
+			await process_frame
 	comic.queue_free()
 	await process_frame
 	quit(int(failures > 0))
