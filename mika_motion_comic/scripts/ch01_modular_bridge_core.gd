@@ -11,6 +11,10 @@ const MIKA_PAGE_ASSEMBLER = preload("res://mika_motion_comic/scripts/comic_page_
 ## No global MP3 clock and no independently scheduled child _process.
 ## CH01_CAMERA_VOICE_INSTRUMENTED_V22: safe render gate plus event trace.
 
+const COMIC_AUDIO = preload("res://mika_motion_comic/scripts/comic_audio.gd")
+const CUE_WATCHDOG = preload("res://mika_motion_comic/scripts/comic_cue_watchdog.gd")
+var _cue_watchdog = CUE_WATCHDOG.new()
+
 const RU_SEQUENCE = preload("res://mika_motion_comic/scripts/ch01_ru_camera_sequence.gd")
 var _ru_sequence = RU_SEQUENCE.new()
 
@@ -309,14 +313,32 @@ func _start_line(animate: bool) -> void:
     if _transition_has_motion:
         _play_move_effect(line)
 
+func check_cue_timeout(delta: float) -> bool:
+    if not _active or _panel_done:
+        _cue_watchdog.reset()
+        return false
+    var cue_phase: String = _ru_sequence.phase if _locale == "ru" and _phase == "ru_sequence" else _phase
+    if not _cue_watchdog.expired(cue_phase, delta, _voice):
+        return false
+    _skip_cue("%s timed out" % cue_phase)
+    return true
+
+func _skip_cue(reason: String) -> void:
+    push_warning("Comic P%02d %s: %s (%s)" % [_page_number(), _line().get("line_id", ""), reason, _locale])
+    _voice.stop()
+    _voice.stream = null
+    _phase = "voice"
+    if _locale == "ru":
+        _ru_sequence.phase = "voice"
+    _on_clip_finished()
+
 func tick_before_camera(delta: float) -> void:
     if _locale == "ru":
         if _active:
             _ru_sequence.step(delta)
             _camera_now = _ru_sequence.current
             if _ru_sequence.phase == "voice" and not _ru_visible_shot_matches():
-                _voice.stop()
-                _ru_sequence.fail("camera or artwork changed during voice")
+                _skip_cue("camera or artwork changed during voice")
         return
 
     # Called explicitly from story_page_two_panels._process BEFORE _update_camera.
@@ -410,8 +432,7 @@ func _play_line() -> void:
     _phase = "voice"
     var stream: AudioStream = _ch01_export_audio(path)
     if stream == null:
-        push_error("CH01: missing or unreadable individual voice clip: " + path)
-        _phase = "error"
+        _skip_cue("missing or unreadable voice clip: " + path)
         return
     _voice.stop()
     _voice.stream = stream
@@ -419,6 +440,7 @@ func _play_line() -> void:
     _voice.play()
 
 func _on_clip_finished() -> void:
+    _cue_watchdog.reset()
     if _locale == "ru":
         if not _active or _ru_sequence.phase != "voice":
             return
@@ -461,6 +483,7 @@ func panel_advanced(previous_id: String, next_id: String, _manual: bool) -> void
     _start_line(true)
 
 func stop_sequence() -> void:
+    _cue_watchdog.reset()
     if _mika_adaptive != null:
         _mika_adaptive.clear()
     _ru_sequence.reset()
@@ -589,27 +612,16 @@ func _ru_play_line() -> void:
     if not _ru_sequence.can_start(_ru_actual_shot(), _ru_visible()):
         return
     var path: String = str(_line().get("audio_path", ""))
-    var clip: AudioStreamMP3 = AudioStreamMP3.load_from_buffer(FileAccess.get_file_as_bytes(path)) if FileAccess.file_exists(path) else null
+    var clip: AudioStream = _ch01_export_audio(path)
     if clip == null:
-        _ru_sequence.fail("missing or invalid clip: " + path)
+        _skip_cue("missing or invalid clip: " + path)
         return
     _voice.stream = clip
     _ru_sequence.voice_started()
     _voice.play()
 
-# CH01_EXPORT_AUDIO_RESOURCE_V1: imported audio in PCK, raw fallback for loose files.
 func _ch01_export_audio(path: String) -> AudioStream:
-    if path.is_empty():
-        return null
-    if ResourceLoader.exists(path):
-        var imported: AudioStream = ResourceLoader.load(path) as AudioStream
-        if imported != null:
-            return imported
-    if FileAccess.file_exists(path):
-        var encoded: PackedByteArray = FileAccess.get_file_as_bytes(path)
-        if not encoded.is_empty():
-            return AudioStreamMP3.load_from_buffer(encoded)
-    return null
+    return COMIC_AUDIO.load_stream(path)
 
 # MIKA_ADAPTIVE_FULL_V2
 func _adaptive_pid() -> String:

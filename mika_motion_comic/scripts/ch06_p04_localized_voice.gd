@@ -349,11 +349,7 @@ func _p64_silent_commit(delta: float) -> void:
 func _p64_play_voice() -> void:
     var stream: AudioStream = _ch01_export_audio(str(_line().get("audio_path", "")))
     if stream == null:
-        push_error("P64 missing voice clip: " + str(_line().get("line_id", "")))
-        if _locale == "ru":
-            _ru_sequence.fail("missing voice clip")
-        else:
-            _phase = "error"
+        _skip_cue("missing voice clip: " + str(_line().get("audio_path", "")))
         return
     _voice.stop()
     _voice.stream = stream

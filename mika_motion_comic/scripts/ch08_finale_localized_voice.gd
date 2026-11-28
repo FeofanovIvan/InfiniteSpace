@@ -1,5 +1,9 @@
 extends Node
 
+const COMIC_AUDIO = preload("res://mika_motion_comic/scripts/comic_audio.gd")
+const CUE_WATCHDOG = preload("res://mika_motion_comic/scripts/comic_cue_watchdog.gd")
+var _cue_watchdog = CUE_WATCHDOG.new()
+
 const MIKA_ADAPTIVE_ENDING = preload("res://mika_motion_comic/scripts/adaptive_layout.gd")
 var _mika_ending: MIKA_ADAPTIVE_ENDING
 
@@ -130,6 +134,12 @@ func tick_before_camera(delta: float) -> void:
     if _locale != _language():
         _enter(_panel, _final, false)
     _elapsed += delta
+    if _started and _audio.stream != null:
+        if _audio.playing and _cue_watchdog.expired("voice", delta, _audio):
+            push_warning("Finale voice timed out: " + str(_page().get("audio_path", "")))
+            _audio.stop()
+        if not _audio.playing:
+            _audio.stream = null
     _shot = _shot.lerp(_target, clampf(delta * 5.0, 0.0, 1.0))
 
 func _speaks() -> bool:
@@ -150,8 +160,9 @@ func _p82_original_camera_committed(_delta: float) -> void:
         return
     _started = true
     var path: String = str(_page().get("audio_path", ""))
-    var stream: AudioStream = ResourceLoader.load(path) as AudioStream if ResourceLoader.exists(path) else null
+    var stream: AudioStream = COMIC_AUDIO.load_stream(path)
     if stream != null:
+        _cue_watchdog.reset()
         _audio.stream = stream
         _audio.play()
     else:
@@ -194,6 +205,7 @@ func stop_sequence() -> void:
         _mika_ending.clear()
     if _audio != null:
         _audio.stop()
+        _audio.stream = null
     _active = false
     _panel = ""
     _final = false

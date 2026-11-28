@@ -2163,6 +2163,8 @@ func _process(delta: float) -> void:
 	if not _is_playing or not visible or _sequence.is_empty():
 		return
 	if _ch06_p01_bridge != null and bool(_ch06_p01_bridge.call("is_active_for", _sequence[_index])):
+		if bool(_ch06_p01_bridge.call("check_cue_timeout", delta)):
+			return
 		_ch06_p01_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		_ch06_p01_bridge.call("camera_committed", delta)
@@ -2172,6 +2174,8 @@ func _process(delta: float) -> void:
 			_ch01_p02_auto_advance = false
 		return
 	if _ch06_p02_bridge != null and bool(_ch06_p02_bridge.call("is_active_for", _sequence[_index])):
+		if bool(_ch06_p02_bridge.call("check_cue_timeout", delta)):
+			return
 		_ch06_p02_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		_ch06_p02_bridge.call("camera_committed", delta)
@@ -2181,6 +2185,8 @@ func _process(delta: float) -> void:
 			_ch01_p02_auto_advance = false
 		return
 	if _ch06_p03_bridge != null and bool(_ch06_p03_bridge.call("is_active_for", _sequence[_index])):
+		if bool(_ch06_p03_bridge.call("check_cue_timeout", delta)):
+			return
 		_ch06_p03_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		_ch06_p03_bridge.call("camera_committed", delta)
@@ -2190,6 +2196,8 @@ func _process(delta: float) -> void:
 			_ch01_p02_auto_advance = false
 		return
 	if _ch06_p04_bridge != null and bool(_ch06_p04_bridge.call("is_active_for", _sequence[_index])):
+		if bool(_ch06_p04_bridge.call("check_cue_timeout", delta)):
+			return
 		_ch06_p04_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		_ch06_p04_bridge.call("camera_committed", delta)
@@ -2199,6 +2207,8 @@ func _process(delta: float) -> void:
 			_ch01_p02_auto_advance = false
 		return
 	if _ch07_p01_bridge != null and bool(_ch07_p01_bridge.call("is_active_for", _sequence[_index])):
+		if bool(_ch07_p01_bridge.call("check_cue_timeout", delta)):
+			return
 		_ch07_p01_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		_ch07_p01_bridge.call("camera_committed", delta)
@@ -2208,6 +2218,8 @@ func _process(delta: float) -> void:
 			_ch01_p02_auto_advance = false
 		return
 	if _ch07_p02_bridge != null and bool(_ch07_p02_bridge.call("is_active_for", _sequence[_index])):
+		if bool(_ch07_p02_bridge.call("check_cue_timeout", delta)):
+			return
 		_ch07_p02_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		_ch07_p02_bridge.call("camera_committed", delta)
@@ -2217,6 +2229,8 @@ func _process(delta: float) -> void:
 			_ch01_p02_auto_advance = false
 		return
 	if _ch07_p04_bridge != null and bool(_ch07_p04_bridge.call("is_active_for", _sequence[_index])):
+		if bool(_ch07_p04_bridge.call("check_cue_timeout", delta)):
+			return
 		_ch07_p04_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		_ch07_p04_bridge.call("camera_committed", delta)
@@ -2226,6 +2240,8 @@ func _process(delta: float) -> void:
 			_ch01_p02_auto_advance = false
 		return
 	if _ch07_p03_bridge != null and bool(_ch07_p03_bridge.call("is_active_for", _sequence[_index])):
+		if bool(_ch07_p03_bridge.call("check_cue_timeout", delta)):
+			return
 		_ch07_p03_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		_ch07_p03_bridge.call("camera_committed", delta)
@@ -2235,6 +2251,8 @@ func _process(delta: float) -> void:
 			_ch01_p02_auto_advance = false
 		return
 	if _ch08_p01_bridge != null and bool(_ch08_p01_bridge.call("is_active_for", _sequence[_index])):
+		if bool(_ch08_p01_bridge.call("check_cue_timeout", delta)):
+			return
 		_ch08_p01_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		_ch08_p01_bridge.call("camera_committed", delta)
@@ -2262,6 +2280,8 @@ func _process(delta: float) -> void:
 		return
 	var ru_bridge: Node = _ru_active_bridge(_sequence[_index])
 	if ru_bridge != null:
+		if bool(ru_bridge.call("check_cue_timeout", delta)):
+			return
 		ru_bridge.call("tick_before_camera", delta)
 		_update_camera()
 		ru_bridge.call("camera_committed", delta)
@@ -2321,6 +2341,8 @@ func _process(delta: float) -> void:
 	elif _ch05_p04_bridge != null and bool(_ch05_p04_bridge.call("is_active_for", camera_first_panel)):
 		camera_first_bridge = _ch05_p04_bridge
 	if camera_first_bridge != null:
+		if bool(camera_first_bridge.call("check_cue_timeout", delta)):
+			return
 		camera_first_bridge.call("tick_before_camera", delta)
 	# P04 voice is authoritative for elapsed time in both separated comic beats.
 	if _ch01_p04_bridge != null:

@@ -30,6 +30,10 @@ signal finished
 @export var loop_playback: bool = false
 @export_range(0.1, 3.0, 0.05) var playback_speed: float = 1.0
 
+const COMIC_AUDIO = preload("res://mika_motion_comic/scripts/comic_audio.gd")
+const CUE_WATCHDOG = preload("res://mika_motion_comic/scripts/comic_cue_watchdog.gd")
+var _cue_watchdog = CUE_WATCHDOG.new()
+
 const RU_SEQUENCE = preload("res://mika_motion_comic/scripts/ch01_ru_camera_sequence.gd")
 var _ru_sequence = RU_SEQUENCE.new()
 
@@ -104,6 +108,7 @@ func _effective_locale() -> String:
 
 func _load_locale() -> void:
 	_locale = _effective_locale()
+	_lines = []
 	var path: String = "res://mika_motion_comic/ch01_timeline/%s/ch01_p01.json" % _locale
 	if not FileAccess.file_exists(path):
 		push_error("CH01 P01: missing modular manifest: " + path)
@@ -133,6 +138,7 @@ func _line() -> Dictionary:
 	return _lines[_line_index] as Dictionary if _line_index >= 0 and _line_index < _lines.size() else {}
 
 func _begin_line(animate: bool) -> void:
+	_cue_watchdog.reset()
 	if _locale == "ru":
 		_ru_begin_line(animate)
 		return
@@ -163,6 +169,14 @@ func _begin_line(animate: bool) -> void:
 
 func _process(delta: float) -> void:
 	if not playing:
+		return
+	var cue_phase: String = _ru_sequence.phase if _locale == "ru" else _phase
+	if _cue_watchdog.expired(cue_phase, delta, _sfx if cue_phase == "sfx" else _voice):
+		push_warning("CH01 P01: %s timed out for %s" % [cue_phase, _line().get("line_id", "")])
+		if cue_phase == "sfx":
+			_on_sfx_finished()
+		else:
+			_skip_cue()
 		return
 	var advance: float = delta * playback_speed
 	elapsed += advance
@@ -231,12 +245,20 @@ func _play_voice() -> void:
 	var stream: AudioStream = _ch01_export_audio(path)
 	if stream == null:
 		push_error("CH01 P01: missing or unreadable clip: " + path)
-		_phase = "error"
+		_skip_cue()
 		return
 	_voice.stream = stream
 	_voice.pitch_scale = playback_speed
 	_phase = "voice"
 	_voice.play()
+
+func _skip_cue() -> void:
+	_voice.stop()
+	_voice.stream = null
+	_phase = "voice"
+	if _locale == "ru":
+		_ru_sequence.phase = "voice"
+	_on_clip_finished()
 
 func _on_clip_finished() -> void:
 	if _locale == "ru":
@@ -280,6 +302,7 @@ func play() -> void:
 	if _lines.is_empty():
 		_load_locale()
 	if _lines.is_empty():
+		finished.emit.call_deferred()
 		return
 	if playing:
 		return
@@ -439,6 +462,7 @@ func _ru_actual_shot() -> Vector3:
 	return Vector3(f.x, f.y, float(page_material.get_shader_parameter("crop_height_a")))
 
 func _ru_begin_line(animate: bool) -> void:
+	_cue_watchdog.reset()
 	if _line().is_empty():
 		_finish_current()
 		return
@@ -462,8 +486,8 @@ func _ru_begin_line(animate: bool) -> void:
 func _ru_tick(delta: float) -> void:
 	if _ru_sequence.phase == "voice" and (not _ru_visible() or not _director_voice_frame_matches()):
 		_voice.stop()
-		_ru_sequence.fail("camera or artwork changed during voice")
-		_phase = "error"
+		push_warning("CH01 P01: camera or artwork changed during voice")
+		_skip_cue()
 		return
 	_ru_sequence.step(delta)
 	if _ru_sequence.phase == "moving":
@@ -475,10 +499,10 @@ func _ru_tick(delta: float) -> void:
 	if not _ru_sequence.can_start(_ru_actual_shot(), _ru_visible()):
 		return
 	var path: String = str(_line().get("audio_path", ""))
-	var clip: AudioStreamMP3 = AudioStreamMP3.load_from_buffer(FileAccess.get_file_as_bytes(path)) if FileAccess.file_exists(path) else null
+	var clip: AudioStream = _ch01_export_audio(path)
 	if clip == null:
-		_ru_sequence.fail("missing or invalid clip: " + path)
-		_phase = "error"
+		push_error("CH01 P01: missing or invalid clip: " + path)
+		_skip_cue()
 		return
 	_voice.stream = clip
 	_voice.pitch_scale = playback_speed
@@ -487,19 +511,8 @@ func _ru_tick(delta: float) -> void:
 	_phase = "voice"
 	_voice.play()
 
-# CH01_EXPORT_AUDIO_RESOURCE_V1: imported audio in PCK, raw fallback for loose files.
 func _ch01_export_audio(path: String) -> AudioStream:
-	if path.is_empty():
-		return null
-	if ResourceLoader.exists(path):
-		var imported: AudioStream = ResourceLoader.load(path) as AudioStream
-		if imported != null:
-			return imported
-	if FileAccess.file_exists(path):
-		var encoded: PackedByteArray = FileAccess.get_file_as_bytes(path)
-		if not encoded.is_empty():
-			return AudioStreamMP3.load_from_buffer(encoded)
-	return null
+	return COMIC_AUDIO.load_stream(path)
 
 # MIKA_DIRECTOR_P01_V1 — one shared visual score, independent of text language.
 # The original arrival coordinates are retained until the artwork is reviewed.

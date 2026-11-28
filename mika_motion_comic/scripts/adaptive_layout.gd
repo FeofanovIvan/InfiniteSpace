@@ -152,7 +152,7 @@ func _window(line_id: String) -> void:
 	var at: int = keys.find(line_id)
 	if at < 0:
 		return
-	for i in range(maxi(0, at - 1), mini(keys.size(), at + 3)):
+	for i in range(at, mini(keys.size(), at + 2)):
 		var row: Dictionary = _rows[keys[i]]
 		var path := str(row.get("texture", ""))
 		if not path.is_empty():
@@ -231,16 +231,15 @@ func update_line(line_id: String, shot: Vector3, moving: bool) -> void:
 	var texture: Texture2D = _textures.get(path) as Texture2D
 	if texture == null:
 		hide_bubble()
-		if Time.get_ticks_msec() - _wait_started > 2500:
-			if not _timed_out:
-				push_warning("MIKA adaptive: overlay unavailable; allowing existing audio: " + line_id)
-			_timed_out = true
+		if _failed_paths.has(path) or Time.get_ticks_msec() - _wait_started > 2500:
+			_allow_missing_overlay("unavailable texture " + path)
 		else:
 			_request(path)
 		return
 	var raw: Array = row.get("bounds", [])
-	if raw.size() != 4:
+	if raw.size() != 4 or texture.get_width() <= 0 or texture.get_height() <= 0:
 		hide_bubble()
+		_allow_missing_overlay("invalid bounds or texture for " + line_id)
 		return
 	var bounds := Rect2(float(raw[0]), float(raw[1]), float(raw[2]), float(raw[3]))
 	var crop_h := maxf(0.001, shot.z)
@@ -278,6 +277,11 @@ func update_line(line_id: String, shot: Vector3, moving: bool) -> void:
 
 # Display-only SVGs are not audio cues. Keep them in the current panel, as
 # separate screen-space textures. Never add, change or synthesize audio.
+func _allow_missing_overlay(reason: String) -> void:
+	if not _timed_out:
+		push_warning("MIKA adaptive %s/%s: %s" % [_page_key, _last_requested_line, reason])
+	_timed_out = true
+
 func _hide_extras() -> void:
 	for node in _extra_nodes:
 		if is_instance_valid(node):

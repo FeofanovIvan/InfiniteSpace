@@ -287,11 +287,7 @@ func _ru_visible() -> bool:
 func _p72_play_voice() -> void:
     var stream: AudioStream = _ch01_export_audio(str(_line().get("audio_path", "")))
     if stream == null:
-        push_error("P72 missing voice clip: " + str(_line().get("line_id", "")))
-        if _locale == "ru":
-            _ru_sequence.fail("missing voice clip")
-        else:
-            _phase = "error"
+        _skip_cue("missing voice clip: " + str(_line().get("audio_path", "")))
         return
     _voice.stop()
     _voice.stream = stream
