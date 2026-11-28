@@ -105,7 +105,6 @@ var _sfx: AudioStreamPlayer
 var _instruction_player: AudioStreamPlayer
 var _feedback: Node
 var _crystal_count: int = 0
-var _tts_active: bool = false
 var _correct_sorted: int = 0
 var _wrong_taps: int = 0
 var _last_wrong_tap_ms: int = -100000
@@ -233,22 +232,12 @@ func _speak_instruction() -> void:
     if _instruction_player == null or not is_inside_tree():
         return
     _instruction_player.stop()
-    if _tts_active:
-        DisplayServer.tts_stop()
-        _tts_active = false
-    # Use the platform's natural voice when its language is available.
-    # A packaged audio recording is the fallback for all six locales.
-    var language: String = "pt" if _locale == "pt" else _locale
-    var voices: PackedStringArray = DisplayServer.tts_get_voices_for_language(language)
-    if not voices.is_empty():
-        DisplayServer.tts_speak(str(SPOKEN.get(_locale, SPOKEN["en"])), voices[0], 80, 1.0, 0.96, 0, true)
-        _tts_active = true
-        return
-    var fallback: String = VOICE_BASE + "instruction_" + _locale + ".ogg"
-    var stream: AudioStream = load(fallback) as AudioStream
-    if stream != null:
-        _instruction_player.stream = stream
-        _instruction_player.play()
+    _instruction_player.stream = null
+    if _feedback != null:
+        _feedback.call("stop_feedback")
+    if not EduVoice.play_game_intro(self, "LMC_ECO_SORT"):
+        MikaVoice.speak_text(str(SPOKEN.get(_locale, SPOKEN["en"])), _locale, "fungal", "", self)
+
 
 func _set_crystal_count(value: int) -> void:
     _crystal_count = maxi(0, value)
@@ -711,9 +700,7 @@ func _find_host_back() -> void:
 func _exit_tree() -> void:
     if _feedback != null:
         _feedback.call("stop_feedback")
-    if _tts_active:
-        DisplayServer.tts_stop()
-        _tts_active = false
+    MikaVoice.stop_for(self)
     if is_instance_valid(_host_back):
         _host_back.show()
 

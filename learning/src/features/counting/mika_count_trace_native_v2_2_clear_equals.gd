@@ -66,3 +66,14 @@ func _ready() -> void:
 	super._ready()
 	set_meta("mika_write_number_version", "v2.2-two-digit-clear-equals")
 	print("[MIKA WRITE NUMBER v2.2] TWO-DIGIT EQUALS SPACING active: ", scene_file_path)
+
+
+func _play_number_voice(number: int) -> void:
+	var phrase := "W_NUMBER_%02d" % number
+	if EduVoice.has_phrase(phrase):
+		voice_player.stop()
+		voice_player.stream = null
+		if EduVoice.play_id(phrase, self):
+			return
+	MikaVoice.stop_for(self)
+	super._play_number_voice(number)

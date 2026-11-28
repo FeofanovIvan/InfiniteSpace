@@ -104,6 +104,7 @@ func _on_door_selected(door: MatchingDoor) -> void:
         if doors.size() == 2 and _m33_action_voice != null and not voice_player.playing:
             praised = _m33_action_voice.praise(_m33_locale())
         if not praised:
+            MikaVoice.stop_for(self)
             _play_shape_voice(first_door.symbol_kind)
         _mika_award_one_crystal()
         await get_tree().create_timer(0.28).timeout
@@ -130,6 +131,8 @@ func _on_door_selected(door: MatchingDoor) -> void:
     else:
         wrong_player.play()
         _m33_wrong_streak += 1
+        if _m33_wrong_streak == 1 and not voice_player.playing:
+            EduVoice.play_id("G_M33_MATCHING_PAIRS_REMEMBER_DOORS", self, "", false)
         if _m33_wrong_streak >= 2:
             _m33_wrong_streak = 0
             if _m33_action_voice != null and not voice_player.playing:

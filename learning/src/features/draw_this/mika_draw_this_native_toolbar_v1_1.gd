@@ -150,3 +150,15 @@ func _layout_palette() -> void:
         var pencil: TextureButton = pencil_buttons[i]
         pencil.position = Vector2(pad + float(i) * (pencil_w + pad), pad)
         pencil.size = Vector2(pencil_w, pencil_h)
+
+func _toggle_palette() -> void:
+    super._toggle_palette()
+    if palette_panel.visible and get_script().resource_path.ends_with("/mika_draw_this_native_toolbar_v1_1.gd"):
+        voice_player.stop()
+        EduVoice.play_id("G_SIM_05_CHOOSE_COLOR", self)
+
+
+func _play_voice(stream: AudioStream) -> void:
+    if stream != null:
+        MikaVoice.stop_for(self)
+    super._play_voice(stream)

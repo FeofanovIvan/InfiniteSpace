@@ -547,9 +547,13 @@ func _show_quantity_feedback(delta: int) -> void:
 func _play_quantity_voice(operation: String) -> void:
 	quantity_voice_sequence += 1
 	var sequence := quantity_voice_sequence
+	voice_player.stop()
+	quantity_voice_player.stop()
+	var cue := "G_MW_PRODUCT_COUNT_ADD_ONE" if operation == "plus" else "G_MW_PRODUCT_COUNT_REMOVE_ONE"
+	if EduVoice.play_id(cue, self):
+		return
 	var operation_stream := LanguageService.get_math_voice(operation)
 	var one_stream := LanguageService.get_number_voice(1)
-	quantity_voice_player.stop()
 	if operation_stream == null:
 		if one_stream != null:
 			quantity_voice_player.stream = one_stream

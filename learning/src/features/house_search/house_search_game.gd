@@ -836,6 +836,9 @@ func _show_next_target() -> void:
 func _play_target_voice() -> void:
 	if current_target == null or not is_instance_valid(current_target):
 		return
+	var fossil_key := str(current_target.item_data.get("key", ""))
+	if EduVoice.play_id("W_FOSSIL_" + fossil_key.to_upper(), self):
+		return
 	var voice := current_target.item_data.get("voice") as AudioStream
 	if voice:
 		SFX.play_voice_2d(voice, player.global_position, 1.0)
