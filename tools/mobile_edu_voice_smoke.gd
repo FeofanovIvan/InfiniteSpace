@@ -30,6 +30,20 @@ func _mount(path: String, router: Node) -> Node:
 	return game
 
 
+func _check_mixed_speech(voice: Node, owner: Node, title: String) -> void:
+	if DisplayServer.get_name() == "headless":
+		return
+	var player := voice.get_node("SharedRecordedSpeech") as AudioStreamPlayer
+	var bus := AudioServer.get_bus_index("Voice")
+	var deadline := Time.get_ticks_msec() + 1300
+	while Time.get_ticks_msec() < deadline and voice.call("has_recording_for", owner):
+		await process_frame
+		if bus >= 0 and player.get_playback_position() > 0.0 and AudioServer.get_bus_peak_volume_left_db(bus, 0) > -65.0:
+			_check(true, title + " speech reached the Voice bus")
+			return
+	_check(false, title + " speech reached the Voice bus")
+
+
 func _run() -> void:
 	if not ProjectSettings.globalize_path("user://").contains("MIKA-mobile-QA-"):
 		push_error("This test needs a disposable MIKA-mobile-QA-* user directory.")
@@ -49,6 +63,7 @@ func _run() -> void:
 		game.set("_expected", "water")
 		game.call("_speak_next_step")
 		_check(_saw("G_LMC_GROW_TREE_WATER", language, game), language + " Grow Tree current tool instruction")
+		await _check_mixed_speech(voice, game, language + " Grow Tree")
 		_check(voice.call("has_recording_for", game), language + " shared player owns the active cue")
 		root.remove_child(game)
 		_check(not bool(voice.call("is_reading")), language + " removing game stops its voice")
@@ -58,6 +73,7 @@ func _run() -> void:
 		await process_frame
 		lab.call("_speak_color", "mint", -1, true)
 		_check(_saw("G_SMC_SOLUTION_LAB_TARGET_MINT", language, lab), language + " Solution Lab target color")
+		await _check_mixed_speech(voice, lab, language + " Solution Lab")
 		mobile.call("set_language", language, false)
 		_check(not bool(voice.call("is_reading")), language + " language refresh stops previous recording")
 		lab.queue_free()
@@ -67,6 +83,7 @@ func _run() -> void:
 		await process_frame
 		sunbeam.call("_speak_intro_once")
 		_check(_saw("G_LMC_SUNBEAM_CATCHER_INTRO", language, sunbeam), language + " Sunbeam native intro")
+		await _check_mixed_speech(voice, sunbeam, language + " Sunbeam")
 		router.call("end_game")
 		_check(not bool(voice.call("is_reading")), language + " embedded-game return stops voice")
 		sunbeam.queue_free()

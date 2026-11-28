@@ -130,6 +130,22 @@ def main():
     print(f"Pages: {len(pages)}. Combinations: {len(pages) * len(LANGUAGES)}. Failures: {failures}.")
     for detail in details:
         print(detail)
+    router_path = "audio/education_voice/router.json"
+    if router_path in pack.entries:
+        router = pack.json(router_path)
+        speech_paths = [
+            entry["asset_path"]
+            for route in router["routes"].values()
+            for entry in route["files"].values()
+            if entry["status"] in ("new_ready", "original_reference")
+        ]
+        missing_speech = [path for path in speech_paths if not pack.has_resource(path)]
+        print()
+        print(f"Education routes: {len(router['games'])} games, {len(speech_paths)} recorded combinations.")
+        print(f"Education resources missing: {len(missing_speech)}.")
+        for path in sorted(set(missing_speech)):
+            print(f"missing education resource {path}")
+        failures += len(missing_speech) + int(len(speech_paths) != 2274)
     return bool(failures)
 
 
