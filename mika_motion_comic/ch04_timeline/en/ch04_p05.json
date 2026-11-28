@@ -176,7 +176,7 @@
       "kind": "dialogue",
       "spoken_text": "A pleasure to meet you, colleague!",
       "audio_path": "res://mika_motion_comic/ch04_clips/en/CH04_P05_L006_en.mp3",
-      "audio_duration_s": 2.194,
+      "audio_duration_s": 2.351,
       "camera_target": [
         0.188,
         0.379,
@@ -188,7 +188,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "f52764cfb4d1cff1e4c559d565de6f4b62aaf1f8a5208f01c05d5bdd34527897"
+      "sha256": "efe5c3cf78d4a172279ef73bde2b40c68d4c99abe28d51664bead1ebc9c7ce77"
     },
     {
       "line_id": "CH04_P05_L007",
@@ -276,7 +276,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "63907e7a2ff11175bca8bf990e9f13a0cdf422ada7e9fc43aa4e63b07adc4a0a"
+      "sha256": "a4307fd60489701810069d9f5216ef0371d3261cf3d91fbc6145ae2ed4a6c1cd"
     },
     {
       "line_id": "CH04_P05_L011",
@@ -286,7 +286,7 @@
       "kind": "dialogue",
       "spoken_text": "Perhaps their knowledge will help you solve the mystery of the storm, Mika.",
       "audio_path": "res://mika_motion_comic/ch04_clips/en/CH04_P05_L011_en.mp3",
-      "audio_duration_s": 4.362,
+      "audio_duration_s": 4.127,
       "camera_target": [
         0.766,
         0.84,
@@ -298,7 +298,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "9ab549a009632f9b605f682115a777d901dfb66320a4bd47e94a58ba009efe2d"
+      "sha256": "42e01fc32659fa6f57257e50d6e0c0953b43ed8312a2f3ba9695749ffe99ee34"
     },
     {
       "line_id": "CH04_P05_L012",

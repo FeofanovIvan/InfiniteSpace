@@ -1,0 +1,345 @@
+{
+  "schema_version": 3,
+  "page_id": "CH07_P04",
+  "locale": "de",
+  "sync_model": "finite_state_camera_first_then_individual_audio",
+  "image_path": "res://mika_motion_comic/assets/pages/ch07_p04_languages/ch07_p04_de.webp",
+  "native_scene_panels": [
+    "p74_planet_change",
+    "p74_mika_future",
+    "p74_routes",
+    "p74_gate",
+    "p74_living_world",
+    "p74_doors"
+  ],
+  "panel_bounds": {
+    "p74_planet_change": [
+      0.040365,
+      0.029297,
+      0.529948,
+      0.260742
+    ],
+    "p74_mika_future": [
+      0.604167,
+      0.029297,
+      0.354167,
+      0.260742
+    ],
+    "p74_routes": [
+      0.041667,
+      0.308594,
+      0.351562,
+      0.273438
+    ],
+    "p74_gate": [
+      0.427083,
+      0.308594,
+      0.235677,
+      0.272461
+    ],
+    "p74_living_world": [
+      0.699219,
+      0.308594,
+      0.257812,
+      0.273438
+    ],
+    "p74_doors": [
+      0.007,
+      0.598,
+      0.986,
+      0.397
+    ]
+  },
+  "lines": [
+    {
+      "line_id": "CH07_P04_L001",
+      "frame_id": "1",
+      "panel_id": "p74_planet_change",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Das Leben in deiner Heimatwelt hat sich stark verändert.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L001_de.mp3",
+      "audio_duration_s": 3.552653,
+      "audio_kind": "voice",
+      "sha256": "eb698370c3a90ee7d3123fc37b17aef805c30677916375dd5b37ca464161df99",
+      "camera_target": [
+        0.31,
+        0.16,
+        0.260742
+      ],
+      "visual_bounds": [
+        0.040365,
+        0.029297,
+        0.529948,
+        0.260742
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L002",
+      "frame_id": "2",
+      "panel_id": "p74_mika_future",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Die Lebensformen, die du kanntest, gibt es dort nicht mehr.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L002_de.mp3",
+      "audio_duration_s": 4.04898,
+      "audio_kind": "voice",
+      "sha256": "6bd80e117727e502a6d3fdebd6a50dfbfa3e1b99ba7ccd3ccc5bfeea58bde36b",
+      "camera_target": [
+        0.78,
+        0.16,
+        0.260742
+      ],
+      "visual_bounds": [
+        0.604167,
+        0.029297,
+        0.354167,
+        0.260742
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L003",
+      "frame_id": "3",
+      "panel_id": "p74_routes",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Aber du bist nicht der Einzige, der überlebt hat.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L003_de.mp3",
+      "audio_duration_s": 2.925714,
+      "audio_kind": "voice",
+      "sha256": "efbda5d5988e1508eae0b5db72da593e4c3edcdbe01d4646ca3477cbd9ed6ca5",
+      "camera_target": [
+        0.22,
+        0.44,
+        0.273438
+      ],
+      "visual_bounds": [
+        0.041667,
+        0.308594,
+        0.351562,
+        0.273438
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L004",
+      "frame_id": "4",
+      "panel_id": "p74_gate",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Ich unterliege denselben Naturgesetzen wie alle Wesen dieser Welt.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L004_de.mp3",
+      "audio_duration_s": 4.440816,
+      "audio_kind": "voice",
+      "sha256": "61b5d51626025b73f5a003c20572a50d7d1257faf03948fd529c4bc1dd20a169",
+      "camera_target": [
+        0.55,
+        0.44,
+        0.272461
+      ],
+      "visual_bounds": [
+        0.427083,
+        0.308594,
+        0.235677,
+        0.272461
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L005",
+      "frame_id": "5",
+      "panel_id": "p74_living_world",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Auch ich kenne nicht alle Geheimnisse des Universums. Diese natürliche Anomalie entstand mit mir. Ich weiß nicht mehr, wann oder wie.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L005_de.mp3",
+      "audio_duration_s": 8.986122,
+      "audio_kind": "voice",
+      "sha256": "6a9cdd3ed5f41ce798597cc6b41a54b2d233971793c607eda45226f2a1ce84e8",
+      "camera_target": [
+        0.83,
+        0.44,
+        0.273438
+      ],
+      "visual_bounds": [
+        0.699219,
+        0.308594,
+        0.257812,
+        0.273438
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L006",
+      "frame_id": "5",
+      "panel_id": "p74_living_world",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Wir können nicht in natürliche Abläufe eingreifen oder die Gesetze des Universums ändern.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L006_de.mp3",
+      "audio_duration_s": 5.32898,
+      "audio_kind": "voice",
+      "sha256": "d6adfd20c3518cd5d00efb27bfd7a01a53fcf1407115a019d183b87f5612b8d4",
+      "camera_target": [
+        0.83,
+        0.44,
+        0.273438
+      ],
+      "visual_bounds": [
+        0.699219,
+        0.308594,
+        0.257812,
+        0.273438
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L007",
+      "frame_id": "5",
+      "panel_id": "p74_living_world",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Darum kann ich dich nicht in die Vergangenheit schicken. Aber ich kann dir anders helfen.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L007_de.mp3",
+      "audio_duration_s": 5.146122,
+      "audio_kind": "voice",
+      "sha256": "f84d25f1c11ded72c6372ae42090ffe173732275d3b44c8cf612f11c53b8062c",
+      "camera_target": [
+        0.83,
+        0.44,
+        0.273438
+      ],
+      "visual_bounds": [
+        0.699219,
+        0.308594,
+        0.257812,
+        0.273438
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L008",
+      "frame_id": "6",
+      "panel_id": "p74_doors",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Du kannst zurückkehren und mit deinen neuen Freunden das Universum weiter erkunden. Vielleicht triffst du andere Überlebende oder lüftest neue Geheimnisse.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L008_de.mp3",
+      "audio_duration_s": 9.16898,
+      "audio_kind": "voice",
+      "sha256": "f8a3f520045294e99708d5bbcacbce8a1b0c2b95bfab435fdcd7dbdc24223fb5",
+      "camera_target": [
+        0.5,
+        0.785,
+        0.397
+      ],
+      "visual_bounds": [
+        0.007,
+        0.598,
+        0.986,
+        0.397
+      ],
+      "shot_type": "wide",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L009",
+      "frame_id": "6",
+      "panel_id": "p74_doors",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Oder du verwandelst dich und kehrst in die Welt deiner Geburt zurück, Millionen Jahre später — in ihre Gegenwart.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L009_de.mp3",
+      "audio_duration_s": 7.079184,
+      "audio_kind": "voice",
+      "sha256": "dacdaff0fe5ec56e0e6b93c5cffe9c46297ab042e5bacd32704e56086cdb06c2",
+      "camera_target": [
+        0.5,
+        0.785,
+        0.397
+      ],
+      "visual_bounds": [
+        0.007,
+        0.598,
+        0.986,
+        0.397
+      ],
+      "shot_type": "wide",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L010",
+      "frame_id": "6",
+      "panel_id": "p74_doors",
+      "speaker_id": "CHR_040",
+      "kind": "exclamation",
+      "spoken_text": "Du hast die Wahl!",
+      "audio_path": "res://mika_motion_comic/ch07_clips/de/CH07_P04_L010_de.mp3",
+      "audio_duration_s": 1.645714,
+      "audio_kind": "voice",
+      "sha256": "f1767c6d3f27d41e84e4df5b58445f63bacac73c46670a20a9512225f7a52719",
+      "camera_target": [
+        0.5,
+        0.785,
+        0.397
+      ],
+      "visual_bounds": [
+        0.007,
+        0.598,
+        0.986,
+        0.397
+      ],
+      "shot_type": "wide",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    }
+  ]
+}

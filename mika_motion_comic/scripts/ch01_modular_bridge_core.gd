@@ -1,4 +1,10 @@
 extends Node
+
+const MIKA_ADAPTIVE_PILOT = preload("res://mika_motion_comic/scripts/adaptive_layout.gd")
+var _mika_adaptive: MIKA_ADAPTIVE_PILOT
+
+
+const MIKA_PAGE_ASSEMBLER = preload("res://mika_motion_comic/scripts/comic_page_assembler.gd")
 ## MIKA CH01 pages 2-4: one spoken line = one MP3. Godot 4.7.1.
 ## Strict pipeline: camera movement -> visible render acknowledgements ->
 ## optional SFX while moving -> completed visual frame -> single independent voice clip.
@@ -70,7 +76,6 @@ func _ready() -> void:
 
 func attach_player(owner: Control) -> void:
     _owner = owner
-    _load_locale()
     # Visible evidence that the actual running comic uses this code.
     # Only debug builds show the small status text; releases remain clean.
     if OS.has_feature("debug"):
@@ -148,12 +153,7 @@ func _load_locale() -> void:
             _data = parsed
             _all_lines = parsed.get("lines", [])
     var pic: String = str(_data.get("image_path", ""))
-    if not pic.is_empty() and FileAccess.file_exists(pic):
-        var image: Image = Image.new()
-        if image.load_webp_from_buffer(FileAccess.get_file_as_bytes(pic)) == OK:
-            _texture = ImageTexture.create_from_image(image)
-    if _texture == null and not pic.is_empty() and ResourceLoader.exists(pic):
-        _texture = load(pic) as Texture2D
+    _texture = MIKA_ADAPTIVE_PILOT.base_from_legacy(pic)
     if _all_lines.is_empty() or _texture == null:
         push_error("CH01 P%02d: missing locale clip manifest or page image: %s" % [_page_number(), wanted])
 
@@ -182,6 +182,14 @@ static func _vec(raw: Variant) -> Vector3:
 
 
 func _camera_for_line(line: Dictionary) -> Vector3:
+    if _adaptive_enabled():
+        # MIKA_ADAPTIVE_P02_CAMERA_SYNC_V1: voice target must equal the panel-limited shader shot.
+        var adaptive_desired: Vector3 = _vec(line.get("camera_target", []))
+        if not is_instance_valid(_owner):
+            return adaptive_desired
+        var adaptive_bounds: Rect2 = _rect((_data.get("panel_bounds", {}) as Dictionary).get(str(line.get("panel_id", "")), [0.0, 0.0, 1.0, 1.0]))
+        var adaptive_aspect: float = maxf(0.3, _owner.size.x / maxf(1.0, _owner.size.y))
+        return _panel_limited_camera(adaptive_desired, adaptive_bounds, adaptive_aspect)
     # Scene-first direction: the authored frame is primary.
     # Bubble visibility is still respected, but only as a secondary assist.
     var desired: Vector3 = _vec(line.get("camera_target", []))
@@ -255,6 +263,11 @@ func begin_sequence(ids: Array) -> void:
     _active = not _all_lines.is_empty()
     if not _active:
         return
+    if _adaptive_enabled() and is_instance_valid(_owner):
+        if _mika_adaptive == null:
+            _mika_adaptive = MIKA_ADAPTIVE_PILOT.new()
+            _mika_adaptive.attach(_owner.get("_artwork") as Control)
+        _mika_adaptive.prepare(_adaptive_pid(), _locale)
     _panel = str(ids[0])
     _previous_panel = ""
     _line_index = _find_line_for_panel(_panel)
@@ -334,6 +347,19 @@ func _on_frame_post_draw() -> void:
         _render_seen = true
 
 func camera_committed(delta: float) -> void:
+    if _adaptive_enabled() and _active and is_instance_valid(_owner):
+        if _mika_adaptive == null:
+            _mika_adaptive = MIKA_ADAPTIVE_PILOT.new()
+            _mika_adaptive.attach(_owner.get("_artwork") as Control)
+        _mika_adaptive.prepare(_adaptive_pid(), _locale)
+        var moving: bool = _ru_sequence.phase == "moving" if _locale == "ru" else _phase == "transition"
+        var adaptive_mat: ShaderMaterial = _owner.get("_material") as ShaderMaterial
+        if adaptive_mat != null:
+            var focus: Vector2 = adaptive_mat.get_shader_parameter("focus") as Vector2
+            var shot := Vector3(focus.x, focus.y, float(adaptive_mat.get_shader_parameter("crop_height")))
+            _mika_adaptive.update_line(str(_line().get("line_id", "")), shot, moving)
+        if not moving and not _mika_adaptive.ready_for(str(_line().get("line_id", ""))):
+            return
     if _locale == "ru":
         if _active:
             _ru_sequence.commit(_ru_actual_shot(), _ru_visible(), delta)
@@ -435,6 +461,8 @@ func panel_advanced(previous_id: String, next_id: String, _manual: bool) -> void
     _start_line(true)
 
 func stop_sequence() -> void:
+    if _mika_adaptive != null:
+        _mika_adaptive.clear()
     _ru_sequence.reset()
 
     _active = false
@@ -529,6 +557,8 @@ func _ru_actual_shot() -> Vector3:
     return Vector3(f.x, f.y, float(mat.get_shader_parameter("crop_height")))
 
 func _ru_visible() -> bool:
+    if _adaptive_enabled() and _ru_sequence.phase == "framing" and _mika_adaptive != null and not _mika_adaptive.ready_for(str(_line().get("line_id", ""))):
+        return false
     var mat: ShaderMaterial = _ru_material()
     return is_instance_valid(_owner) and _owner.is_visible_in_tree() and mat != null and _texture != null and mat.get_shader_parameter("artwork") == _texture
 
@@ -547,6 +577,9 @@ func _ru_begin_line(animate: bool) -> void:
     var same_panel: bool = animate and _line_index > 0 and str((_all_lines[_line_index - 1] as Dictionary).get("panel_id", "")) == _panel
     var view: Vector2 = _owner.size if _owner.size.x > 1.0 and _owner.size.y > 1.0 else _owner.get_viewport_rect().size
     var target: Vector3 = RU_SEQUENCE.fit_page(_camera_for_line(line), view)
+    if _adaptive_enabled():
+        _camera_now = target
+        target = camera_state(_panel, 0.0, view, false, Vector3.ZERO)
     var origin: Vector3 = _ru_sequence.current if animate else target
     _ru_sequence.begin(str(line.get("line_id", "")), str(_owner.get_path()), origin, target, animate, same_panel, str(line.get("transition_style", "cut")), not animate and _line_index == 0)
     _camera_now = _ru_sequence.current
@@ -577,3 +610,11 @@ func _ch01_export_audio(path: String) -> AudioStream:
         if not encoded.is_empty():
             return AudioStreamMP3.load_from_buffer(encoded)
     return null
+
+# MIKA_ADAPTIVE_FULL_V2
+func _adaptive_pid() -> String:
+    var n: int = _page_number()
+    return "ch01_p%02d" % n if n < 10 else "ch%02d_p%02d" % [int(n / 10.0), n % 10]
+
+func _adaptive_enabled() -> bool:
+    return MIKA_ADAPTIVE_PILOT.page_enabled(_adaptive_pid())

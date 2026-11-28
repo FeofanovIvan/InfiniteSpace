@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="3508" viewBox="0 0 1447 2047" xml:lang="fr">
+  <title>MIKA CH01 P03 / NEBULA / Français / SVG</title>
+  <desc>Transparent editable A4 text overlay. Locale fr; actor IDs, bubble geometry and animation cues are stable.</desc>
+  <defs>
+    <filter id="bubbleShadow" x="-12%" y="-22%" width="130%" height="165%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.3" result="blur"/>
+      <feOffset in="blur" dx="2" dy="4" result="drop"/>
+      <feComponentTransfer in="drop" result="fade"><feFuncA type="linear" slope="0.34"/></feComponentTransfer>
+      <feMerge><feMergeNode in="fade"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="neonGlow" x="-40%" y="-70%" width="180%" height="240%">
+      <feGaussianBlur stdDeviation="4" result="halo"/>
+      <feMerge><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="mikaSpeech" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFCF2"/><stop offset="1" stop-color="#FFF1C8"/>
+    </linearGradient>
+    <linearGradient id="serviceSpeech" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#F0FDFF"/><stop offset="1" stop-color="#CAEFFB"/>
+    </linearGradient>
+    <linearGradient id="softThought" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7EEFF"/><stop offset="1" stop-color="#E0CFFF"/>
+    </linearGradient>
+    <linearGradient id="uiNavy" x1="0" y1="0.2" x2="1" y2="1">
+      <stop offset="0" stop-color="#214C78"/><stop offset="0.9" stop-color="#101B43"/>
+    </linearGradient>
+    <linearGradient id="caption" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF5"/><stop offset="1" stop-color="#F1FAFF"/>
+    </linearGradient>
+    <style>
+      .line{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:800;fill:#203457;letter-spacing:-0.25px}
+      .captionText{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:700;fill:#213254;letter-spacing:-0.22px}
+      .uiText{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:800;fill:#F4FCFF;letter-spacing:0.25px}
+      .accent{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;fill:#F29A11}
+    </style>
+  </defs>
+
+  <!-- F01: Mika's warm-yellow bubble; its tail visibly ends near Mika's head. -->
+  <g id="CH01_P03_L001" data-speaker-id="CHR_001" data-frame="1" data-kind="speech" filter="url(#bubbleShadow)">
+    <path d="M91 78 H463 Q491 78 491 103 V198 Q491 221 462 221 H335 L307 286 L284 221 H91 Q63 221 63 195 V103 Q63 78 91 78 Z" fill="url(#mikaSpeech)" stroke="#29395D" stroke-width="4.2" stroke-linejoin="round"/>
+    <path d="M89 92 H172" stroke="#FFAD27" stroke-width="5" stroke-linecap="round"/>
+    <path d="M436 93 l10 -9 l9 9 l-9 10 Z" fill="#FFA724"/>
+    <text id="TXT_CH01_P03_L001" class="line" font-size="20.2"><tspan x="89" y="123" fill="#B56705">Bonjour ! Excusez-moi…</tspan><tspan x="89" y="161">Pourriez-vous me dire</tspan><tspan x="89" y="199">où je suis ?</tspan></text>
+  </g>
+
+  <!-- F01: The receptionist replies from the right. Tail points right toward her. -->
+  <g id="CH01_P03_L002" data-speaker-id="CHR_011" data-frame="1" data-kind="speech" filter="url(#bubbleShadow)">
+    <path d="M761 119 H1072 Q1096 119 1096 143 V232 L1160 264 L1088 257 Q1080 273 1058 273 H760 Q734 273 734 246 V143 Q734 119 761 119 Z" fill="url(#serviceSpeech)" stroke="#193D68" stroke-width="4.1" stroke-linejoin="round"/>
+    <path d="M760 132 H848" stroke="#00CDE5" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1074" cy="138" r="5.2" fill="#20B7EE"/>
+    <text id="TXT_CH01_P03_L002" class="line" font-size="18.4"><tspan x="757" y="168">Bonjour ! Bienvenue !</tspan><tspan x="757" y="201">Vous êtes au spatioport</tspan><tspan x="757" y="234">de la Terre. Un souci ?</tspan></text>
+  </g>
+
+  <!-- F01: Mika's second answer is near his mouth (left-facing tail), with a hesitant beat. -->
+  <g id="CH01_P03_L003" data-speaker-id="CHR_001" data-frame="1" data-kind="speech" filter="url(#bubbleShadow)">
+    <path d="M470 313 H826 Q853 313 853 339 V445 Q853 472 826 472 H471 Q447 472 447 448 V421 L394 411 L447 381 V340 Q447 313 470 313 Z" fill="url(#mikaSpeech)" stroke="#283C60" stroke-width="4.1" stroke-linejoin="round"/>
+    <path d="M470 327 H554" stroke="#FFAD27" stroke-width="5" stroke-linecap="round"/>
+    <text id="TXT_CH01_P03_L003" class="line" font-size="19"><tspan x="469" y="357">Une tempête m’a emporté ici…</tspan><tspan x="469" y="389">Je ne sais même pas</tspan><tspan x="469" y="421">comment rentrer chez moi.</tspan></text>
+    <circle cx="826" cy="329" r="4.5" fill="#FFAA29"/>
+  </g>
+
+  <!-- F01: The receptionist's concrete plan, bright cyan with a tail pointing to her gesture. -->
+  <g id="CH01_P03_L004" data-speaker-id="CHR_011" data-frame="1" data-kind="speech" filter="url(#bubbleShadow)">
+    <path d="M763 455 H1059 L929 385 L1000 455 H1357 Q1384 455 1384 480 V626 Q1384 652 1357 652 H761 Q738 652 738 626 V480 Q738 455 763 455 Z" fill="url(#serviceSpeech)" stroke="#20395E" stroke-width="4.1" stroke-linejoin="round"/>
+    <path d="M760 468 H856" stroke="#05D8E9" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1322 639 H1351" stroke="#FFAB29" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1358" cy="472" r="4.7" fill="#10D3E5"/>
+    <text id="TXT_CH01_P03_L004" class="line" font-size="17.7"><tspan x="764" y="502" fill="#AE6706">Oh là là ! Quelle aventure !</tspan><tspan x="764" y="532">On va réparer votre vaisseau</tspan><tspan x="764" y="562" fill="#136C93">et faire le plein.</tspan><tspan x="764" y="592">Ensuite, filez sur Mars, au Centre de données.</tspan><tspan x="764" y="622">L’IA qui s’y trouve saura vous guider !</tspan></text>
+  </g>
+
+  <!-- F01: The place plaque is separate, dark and angular; it is not narrated. -->
+  <g id="CH01_P03_UI_LOCATION" data-frame="1" data-kind="location_label" data-audio="none" filter="url(#bubbleShadow)">
+    <path d="M438 584 H697 L717 601 V652 L698 670 H438 L416 652 V606 Z" fill="url(#uiNavy)" stroke="#2FE7F1" stroke-width="2.9" stroke-linejoin="round"/>
+    <path d="M434 600 H524" stroke="#FFC04A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M655 657 H696" stroke="#FF9F29" stroke-width="4" stroke-linecap="round"/>
+    <text class="uiText" text-anchor="middle" font-size="16"><tspan x="565" y="622">SPATIOPORT TERRESTRE</tspan></text>
+    <text class="uiText" text-anchor="middle" font-size="13.2"><tspan x="565" y="648">BUREAU D’ACCUEIL</tspan></text>
+  </g>
+
+  <!-- F02: Mika's inward sigh and fear. Organic lilac thought cloud; no character-speech tail. -->
+  <g id="CH01_P03_L005" data-speaker-id="CHR_001" data-frame="2" data-kind="thought" data-voice-mode="optional" filter="url(#bubbleShadow)">
+    <path d="M103 745 C73 745 62 766 73 789 C54 799 57 825 76 836 C71 859 87 875 113 871 H422 C450 874 462 854 453 836 C475 820 468 794 448 791 C454 767 439 747 410 745 Z" fill="url(#softThought)" stroke="#4D3C83" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M98 763 H165" stroke="#9D76F7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M401 758 l5 -8 l5 8 l8 5 l-8 5 l-5 8 l-5 -8 l-8 -5 Z" fill="#F7B946"/>
+    <text id="TXT_CH01_P03_L005" class="line" font-size="22" text-anchor="middle"><tspan x="260" y="787">Oh…</tspan><tspan x="260" y="822">Et si je ne rentrais</tspan><tspan x="260" y="857">jamais chez moi ?</tspan></text>
+    <circle cx="270" cy="905" r="13" fill="#E7D7FF" stroke="#4D3C83" stroke-width="3.1"/>
+    <circle cx="273" cy="935" r="8" fill="#E7D7FF" stroke="#4D3C83" stroke-width="2.8"/>
+    <circle cx="274" cy="959" r="4.8" fill="#E7D7FF" stroke="#4D3C83" stroke-width="2.3"/>
+  </g>
+
+  <!-- F03: Rectangular author narration, visually distinct from rounded character speech. -->
+  <g id="CH01_P03_L006" data-speaker-id="CHR_004" data-frame="3" data-kind="narration" filter="url(#bubbleShadow)">
+    <path d="M1005 715 H1377 Q1397 715 1397 734 V861 Q1397 882 1375 882 H1005 Q983 882 983 861 V734 Q983 715 1005 715 Z" fill="url(#caption)" stroke="#253A5E" stroke-width="3.5"/>
+    <path d="M984 733 V868" stroke="#8A64DE" stroke-width="11" stroke-linecap="round"/>
+    <rect x="1014" y="726" width="122" height="6" rx="3" fill="#1ED7E6"/>
+    <rect x="1340" y="860" width="27" height="5" rx="2.5" fill="#FFAB27"/>
+    <text id="TXT_CH01_P03_L006" class="captionText" font-size="17.3"><tspan x="1012" y="761">Les Terriens se sont mis au travail :</tspan><tspan x="1012" y="790">ils ont réparé les dégâts de la tempête,</tspan><tspan x="1012" y="819">vérifié tous les systèmes</tspan><tspan x="1012" y="848">et rempli les réservoirs à ras bord !</tspan></text>
+  </g>
+
+  <!-- F03: tiny unvoiced service progress stickers reinforce the repair action. -->
+  <g id="CH01_P03_UI_REPAIR" data-frame="3" data-kind="status" data-audio="none" filter="url(#bubbleShadow)">
+    <path d="M604 1270 H803 Q817 1270 817 1286 V1336 Q817 1352 801 1352 H605 Q590 1352 590 1337 V1287 Q590 1270 604 1270 Z" fill="url(#uiNavy)" stroke="#31EBEF" stroke-width="2.9"/>
+    <circle cx="618" cy="1294" r="8" fill="#55F5AA"/>
+    <path d="m613 1293 4 4 7 -9" fill="none" stroke="#0E3750" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="618" cy="1325" r="8" fill="#55F5AA"/>
+    <path d="m613 1324 4 4 7 -9" fill="none" stroke="#0E3750" stroke-width="2.4" stroke-linecap="round"/>
+    <text class="uiText" font-size="13.4"><tspan x="636" y="1300">RÉPARATIONS : OK</tspan><tspan x="636" y="1331">CARBURANT : 100%</tspan></text>
+  </g>
+
+  <!-- F04: Author's narrative panel is a rectangular book-caption with an orange energy stripe. -->
+  <g id="CH01_P03_L007" data-speaker-id="CHR_004" data-frame="4" data-kind="narration" filter="url(#bubbleShadow)">
+    <path d="M83 1854 H511 Q527 1854 527 1871 V1964 Q527 1980 511 1980 H82 Q64 1980 64 1963 V1872 Q64 1854 83 1854 Z" fill="url(#caption)" stroke="#253A5E" stroke-width="3.6"/>
+    <path d="M66 1870 V1968" stroke="#FFAE2C" stroke-width="9" stroke-linecap="round"/>
+    <path d="M88 1864 H206" stroke="#19D2E9" stroke-width="4.4" stroke-linecap="round"/>
+    <rect x="488" y="1965" width="23" height="4" rx="2" fill="#9C6CE3"/>
+    <text id="TXT_CH01_P03_L007" class="captionText" font-size="19"><tspan x="88" y="1893">Enfin, le vaisseau était prêt !</tspan><tspan x="88" y="1925">Mika remercia les Terriens,</tspan><tspan x="88" y="1957">alluma les moteurs… et décolla !</tspan></text>
+  </g>
+
+  <!-- F05: Active, directional navigation UI instead of a silent static Mars image. -->
+  <g id="CH01_P03_L008" data-speaker-id="CHR_008" data-frame="5" data-kind="ship_system_hud" filter="url(#bubbleShadow)">
+    <path d="M1046 1598 H1194 L1210 1615 V1722 L1192 1736 H1046 L1028 1719 V1617 Z" fill="url(#uiNavy)" fill-opacity="0.96" stroke="#33DDF3" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M1042 1618 H1092" stroke="#F5BB4A" stroke-width="4.7" stroke-linecap="round"/>
+    <text class="uiText" font-size="14.5"><tspan x="1044" y="1647">NAVIGATION</tspan></text>
+    <text id="TXT_CH01_P03_L008" class="uiText" font-size="19"><tspan x="1044" y="1678">CAP :</tspan><tspan x="1044" y="1709" fill="#FFBE3C" font-size="27">MARS !</tspan></text>
+    <path d="M1211 1678 Q1231 1664 1252 1658" fill="none" stroke="#FFBC3D" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+    <path d="m1246 1650 11 6 -11 7" fill="none" stroke="#FFBC3D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1192" cy="1615" r="4.5" fill="#56FFB0"/>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="361" height="193" viewBox="902.05815279 650.04503991 210.65193843 112.62001140" xml:lang="es" version="1.1" id="svg69" preserveAspectRatio="none">
+  <title id="title1">MIKA CH01 P06 / NEBULA / Español latinoamericano / transparent SVG</title>
+  <desc id="desc1">Editable transparent comic overlay; character geometry and stable dialogue IDs are shared between six literary localizations.</desc>
+  <defs id="defs12">
+    
+    <linearGradient id="ai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2F53" stop-opacity="0.96" id="stop2"/>
+      <stop offset="1" stop-color="#241042" stop-opacity="0.97" id="stop3"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFEF6" id="stop4"/>
+      <stop offset="1" stop-color="#FFE9B2" id="stop5"/>
+    </linearGradient>
+    <linearGradient id="narrator" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFDF5" id="stop6"/>
+      <stop offset="1" stop-color="#E8F7FF" id="stop7"/>
+    </linearGradient>
+    <linearGradient id="beeps" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFF5BB" id="stop8"/>
+      <stop offset="1" stop-color="#FFCAE7" id="stop9"/>
+    </linearGradient>
+    <linearGradient id="destination" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#41216F" stop-opacity="0.97" id="stop10"/>
+      <stop offset="0.58" stop-color="#1D3364" stop-opacity="0.96" id="stop11"/>
+      <stop offset="1" stop-color="#062F4A" stop-opacity="0.96" id="stop12"/>
+    </linearGradient>
+    <style id="style12"><![CDATA[
+      .ai-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:750;fill:#EDFDFD;letter-spacing:-0.1px}
+      .mika-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:760;fill:#273456;letter-spacing:-0.12px}
+      .author-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:740;fill:#243854;letter-spacing:-0.12px}
+      .sound-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;fill:#AD276C;letter-spacing:0.4px}
+      .title-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;fill:#FFFDF6;letter-spacing:0.8px}
+    ]]></style>
+  </defs>
+  <!-- F01: a theory, deliberately provisional. The pink planet remains visible below. -->
+  
+  <!-- F02: the core AI admits its observational limit. -->
+  
+  <!-- F03: local observation, not a false claim about the entire Universe. -->
+  
+  <!-- F03, beat 2: next destination, placed alongside the two holographic galaxies. -->
+  
+  <!-- F04: the AI announces only a gift, and Mika's warm bubble turns toward him. -->
+  
+  <g id="CH01_P06_L006" data-frame="4" data-speaker-id="CHR_001" data-kind="speech">
+    <path d="M933 690 H1054 L1106 657 L1086 729 Q1083 756 1057 756 H932 Q909 756 909 733 V714 Q909 690 933 690 Z" fill="url(#paper)" stroke="#344067" stroke-width="3.7" stroke-linejoin="round" id="path37"/>
+    <path d="M932 702 H986" stroke="#FFB23A" stroke-width="4.1" stroke-linecap="round" id="path38"/>
+    <path style="font-weight:760;font-size:26px;font-family:'Noto Sans', 'DejaVu Sans', sans-serif;letter-spacing:-0.12px;fill:#a65a9f" d="m 957.43848,722.44824 h -5.12891 v -3.35156 h 5.12891 z m 2.72949,14.84082 q -0.8125,0.34278 -2.50098,0.71094 -1.68847,0.38086 -3.42773,0.38086 -3.13574,0 -4.97656,-1.38379 -1.84083,-1.38379 -1.84083,-3.61816 0,-1.28223 0.36817,-2.25977 0.38086,-0.99023 1.06641,-1.71387 0.68554,-0.72363 1.63769,-1.29492 0.96484,-0.57129 2.1709,-1.04101 v -2.89454 h 4.46875 v 4.27832 q -0.90137,0.24122 -1.6377,0.49512 -0.72363,0.25391 -1.52343,0.8252 -0.73633,0.52051 -1.16797,1.19336 -0.43164,0.66015 -0.43164,1.51074 0,1.26953 0.8125,1.81543 0.82519,0.5332 2.31054,0.5332 0.91407,0 2.05664,-0.39355 1.15528,-0.39356 2.10743,-1.01563 h 0.50781 z M 977.99914,738 h -13.67285 v -18.90332 h 13.67285 v 3.65625 h -8.82324 v 3.26269 h 8.18848 v 3.65625 h -8.18848 v 4.67188 h 8.82324 z m 18.0343,0 h -4.59571 v -7.07129 q 0,-0.86328 -0.0889,-1.71387 -0.0889,-0.86328 -0.30469,-1.26953 -0.25391,-0.46972 -0.74903,-0.68554 -0.48242,-0.21582 -1.35839,-0.21582 -0.62207,0 -1.26954,0.20312 -0.63476,0.20313 -1.38378,0.64746 V 738 h -4.57032 v -14.25684 h 4.57032 v 1.57422 q 1.21875,-0.95215 2.33593,-1.45996 1.12989,-0.50781 2.50098,-0.50781 2.31055,0 3.60547,1.3457 1.30762,1.34571 1.30762,4.02442 z m 25.23946,-4.51953 q 0,2.20898 -1.9804,3.56738 -1.9805,1.3457 -5.4209,1.3457 -1.9043,0 -3.4532,-0.35546 -1.5488,-0.35547 -2.4882,-0.78711 v -3.75782 h 0.4189 q 0.3428,0.24121 0.7871,0.53321 0.457,0.27929 1.2822,0.60937 0.711,0.29199 1.6123,0.50781 0.9014,0.20313 1.9297,0.20313 1.3457,0 1.9932,-0.29199 0.6475,-0.30469 0.6475,-0.88867 0,-0.52051 -0.3809,-0.74903 -0.3809,-0.24121 -1.4473,-0.45703 -0.5078,-0.11426 -1.3838,-0.24121 -0.8632,-0.13965 -1.5742,-0.33008 -1.9424,-0.50781 -2.8818,-1.57422 -0.9395,-1.0791 -0.9395,-2.67871 0,-2.05664 1.9424,-3.41504 1.9551,-1.37109 5.332,-1.37109 1.5997,0 3.0596,0.33008 1.4727,0.31738 2.2979,0.68554 v 3.60547 h -0.3936 q -1.0156,-0.69824 -2.3232,-1.12988 -1.2949,-0.44434 -2.628,-0.44434 -1.1044,0 -1.8662,0.30469 -0.749,0.30469 -0.749,0.86328 0,0.50782 0.3428,0.77442 0.3428,0.2666 1.6123,0.5332 0.6982,0.13965 1.498,0.2793 0.8125,0.12695 1.625,0.33008 1.8028,0.46972 2.666,1.48535 0.8633,1.00293 0.8633,2.51367 z m 16.9552,-1.76465 h -10.4609 q 0.1016,1.67578 1.2695,2.56445 1.1807,0.88868 3.4658,0.88868 1.4473,0 2.8057,-0.52051 1.3584,-0.52051 2.1455,-1.11719 h 0.5078 v 3.66895 q -1.5488,0.62207 -2.9199,0.90136 -1.3711,0.2793 -3.0342,0.2793 -4.291,0 -6.5761,-1.92969 -2.2852,-1.92969 -2.2852,-5.49707 0,-3.5293 2.1582,-5.58594 2.1709,-2.06933 5.9414,-2.06933 3.4785,0 5.2305,1.76465 1.7519,1.75195 1.7519,5.05273 z m -4.5449,-2.67871 q -0.038,-1.43457 -0.7109,-2.1582 -0.6729,-0.72364 -2.0948,-0.72364 -1.3203,0 -2.1709,0.68555 -0.8505,0.68555 -0.9521,2.19629 z m 17.9835,-0.93945 h -0.4062 q -0.292,-0.10157 -0.9395,-0.15235 -0.6474,-0.0508 -1.0791,-0.0508 -0.9775,0 -1.7265,0.12695 -0.7491,0.12696 -1.6124,0.43164 V 738 h -4.5703 v -14.25684 h 4.5703 v 2.09473 q 1.5108,-1.29492 2.628,-1.71387 1.1172,-0.43164 2.0566,-0.43164 0.2412,0 0.5459,0.0127 0.3047,0.0127 0.5332,0.0381 z M 1058.7069,738 h -4.5703 v -14.25684 h 4.5703 z m 0.1269,-16.28809 h -4.8242 v -3.46582 h 4.8242 z m 18.6437,9.16602 q 0,3.5166 -2.0566,5.54785 -2.044,2.01856 -5.751,2.01856 -3.707,0 -5.7637,-2.01856 -2.0439,-2.03125 -2.0439,-5.54785 0,-3.54199 2.0566,-5.56055 2.0693,-2.01855 5.751,-2.01855 3.7324,0 5.7637,2.03125 2.0439,2.03125 2.0439,5.54785 z m -5.624,3.46582 q 0.4443,-0.5459 0.6601,-1.30762 0.2285,-0.77441 0.2285,-2.13281 0,-1.25684 -0.2285,-2.10742 -0.2285,-0.85059 -0.6347,-1.3584 -0.4063,-0.52051 -0.9776,-0.73633 -0.5713,-0.21582 -1.2314,-0.21582 -0.6602,0 -1.1807,0.17774 -0.5078,0.17773 -0.9775,0.71093 -0.419,0.49512 -0.6729,1.3584 -0.2412,0.86328 -0.2412,2.1709 0,1.16797 0.2158,2.03125 0.2159,0.85059 0.6348,1.37109 0.4063,0.49512 0.9648,0.72364 0.5713,0.22851 1.295,0.22851 0.622,0 1.1806,-0.20312 0.5713,-0.21582 0.9649,-0.71094 z m 21.2335,-10.62598 q 0,1.28223 -0.3809,2.27246 -0.3681,0.97754 -1.0537,1.70118 -0.6855,0.72363 -1.6504,1.29492 -0.9521,0.57129 -2.1582,1.04101 v 2.89453 h -4.4687 v -4.27832 q 0.9013,-0.24121 1.625,-0.49511 0.7363,-0.25391 1.5361,-0.8252 0.749,-0.50781 1.168,-1.18066 0.4316,-0.67285 0.4316,-1.52344 0,-1.26953 -0.8252,-1.80273 -0.8125,-0.5459 -2.2978,-0.5459 -0.9141,0 -2.0694,0.39355 -1.1425,0.39356 -2.0947,1.01563 h -0.5078 v -3.87207 q 0.8125,-0.34278 2.501,-0.71094 1.6884,-0.38086 3.4277,-0.38086 3.1357,0 4.9766,1.38379 1.8408,1.38379 1.8408,3.61816 z M 1088.1993,738 h -5.1289 v -3.35156 h 5.1289 z m 14.0734,-18.90332 -0.584,13.45703 h -4.1387 l -0.584,-13.45703 z M 1102.1838,738 h -5.1289 v -3.35156 h 5.1289 z" id="TXT_CH01_P06_L006" class="mika-text" aria-label="¿En serio?!"/>
+  </g>
+  <!-- F05: the mysterious helper audibly appears off-camera. Leave the globe open. -->
+  
+  
+  <!-- F06: narrator typography is distinct; Bubble and Mika remain visible in elevator. -->
+  
+  <!-- F07: it was not mischief but a biological gas release. Mika escapes the elevator. -->
+  
+  
+  
+  <!-- F08: the journey resumes; show both engines and the pilot's route. -->
+  
+  <!-- F09: cinematic station vista. The orbital shipyard remains uncovered at center. -->
+  
+  
+</svg>

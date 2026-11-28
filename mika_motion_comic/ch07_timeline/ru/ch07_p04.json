@@ -1,0 +1,345 @@
+{
+  "schema_version": 3,
+  "page_id": "CH07_P04",
+  "locale": "ru",
+  "sync_model": "finite_state_camera_first_then_individual_audio",
+  "image_path": "res://mika_motion_comic/assets/pages/ch07_p04_languages/ch07_p04_ru.webp",
+  "native_scene_panels": [
+    "p74_planet_change",
+    "p74_mika_future",
+    "p74_routes",
+    "p74_gate",
+    "p74_living_world",
+    "p74_doors"
+  ],
+  "panel_bounds": {
+    "p74_planet_change": [
+      0.040365,
+      0.029297,
+      0.529948,
+      0.260742
+    ],
+    "p74_mika_future": [
+      0.604167,
+      0.029297,
+      0.354167,
+      0.260742
+    ],
+    "p74_routes": [
+      0.041667,
+      0.308594,
+      0.351562,
+      0.273438
+    ],
+    "p74_gate": [
+      0.427083,
+      0.308594,
+      0.235677,
+      0.272461
+    ],
+    "p74_living_world": [
+      0.699219,
+      0.308594,
+      0.257812,
+      0.273438
+    ],
+    "p74_doors": [
+      0.007,
+      0.598,
+      0.986,
+      0.397
+    ]
+  },
+  "lines": [
+    {
+      "line_id": "CH07_P04_L001",
+      "frame_id": "1",
+      "panel_id": "p74_planet_change",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Жизнь в твоём родном мире сильно изменилась.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L001_ru.mp3",
+      "audio_duration_s": 3.395918,
+      "audio_kind": "voice",
+      "sha256": "fc93f7a806fdff949f5d0e7fd90b1bc2219e78267aeeb30f98bbf50369700662",
+      "camera_target": [
+        0.31,
+        0.16,
+        0.260742
+      ],
+      "visual_bounds": [
+        0.040365,
+        0.029297,
+        0.529948,
+        0.260742
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L002",
+      "frame_id": "2",
+      "panel_id": "p74_mika_future",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Тех форм жизни, к которым ты привык, больше там нет.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L002_ru.mp3",
+      "audio_duration_s": 4.04898,
+      "audio_kind": "voice",
+      "sha256": "bbad68c8b4a2fd7865097c4a58b668c66f755e66924637ad94b8cfbd7e886a20",
+      "camera_target": [
+        0.78,
+        0.16,
+        0.260742
+      ],
+      "visual_bounds": [
+        0.604167,
+        0.029297,
+        0.354167,
+        0.260742
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L003",
+      "frame_id": "3",
+      "panel_id": "p74_routes",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Но ты спасся не один.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L003_ru.mp3",
+      "audio_duration_s": 2.35102,
+      "audio_kind": "voice",
+      "sha256": "90708e66cab1cb5a4706d757a3376582dd8945334d279f7d5027cba078b901a2",
+      "camera_target": [
+        0.22,
+        0.44,
+        0.273438
+      ],
+      "visual_bounds": [
+        0.041667,
+        0.308594,
+        0.351562,
+        0.273438
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L004",
+      "frame_id": "4",
+      "panel_id": "p74_gate",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Я подчиняюсь тем же законам природы, как и все, кто живут в этом мире.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L004_ru.mp3",
+      "audio_duration_s": 4.989388,
+      "audio_kind": "voice",
+      "sha256": "e7d9776b82aa36eb5c29b2ac400b3bcaf29e7dbf729fb4031826b47a6b0fe482",
+      "camera_target": [
+        0.55,
+        0.44,
+        0.272461
+      ],
+      "visual_bounds": [
+        0.427083,
+        0.308594,
+        0.235677,
+        0.272461
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L005",
+      "frame_id": "5",
+      "panel_id": "p74_living_world",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Я и сам не знаю всех тайн мироздания. Эта природная аномалия возникла вместе со мной. И я уже сам не помню, когда и как.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L005_ru.mp3",
+      "audio_duration_s": 9.090612,
+      "audio_kind": "voice",
+      "sha256": "c2fc673c4b9c31d63f6780c8e58a3973b1ff76751b51d15c7e60f139d8ea62a5",
+      "camera_target": [
+        0.83,
+        0.44,
+        0.273438
+      ],
+      "visual_bounds": [
+        0.699219,
+        0.308594,
+        0.257812,
+        0.273438
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L006",
+      "frame_id": "5",
+      "panel_id": "p74_living_world",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Мы не можем вмешиваться в природные процессы и менять законы Вселенной.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L006_ru.mp3",
+      "audio_duration_s": 4.989388,
+      "audio_kind": "voice",
+      "sha256": "28b9f46099e9f51c91d7347078a9f6344a13b12cfbe57883aeb8abd270def3d9",
+      "camera_target": [
+        0.83,
+        0.44,
+        0.273438
+      ],
+      "visual_bounds": [
+        0.699219,
+        0.308594,
+        0.257812,
+        0.273438
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L007",
+      "frame_id": "5",
+      "panel_id": "p74_living_world",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Поэтому я не могу отправить тебя в прошлое, но могу помочь тебе в другом.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L007_ru.mp3",
+      "audio_duration_s": 5.32898,
+      "audio_kind": "voice",
+      "sha256": "07a4872cc03b254c1016908120e3bd51e5422ac145ab82e710ec2ecfcae3a438",
+      "camera_target": [
+        0.83,
+        0.44,
+        0.273438
+      ],
+      "visual_bounds": [
+        0.699219,
+        0.308594,
+        0.257812,
+        0.273438
+      ],
+      "shot_type": "scene",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L008",
+      "frame_id": "6",
+      "panel_id": "p74_doors",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Ты можешь вернуться и продолжить путешествовать по Вселенной со своими новыми друзьями, возможно встретив других спасшихся существ или раскрыв новые тайны.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L008_ru.mp3",
+      "audio_duration_s": 10.187755,
+      "audio_kind": "voice",
+      "sha256": "aff75120e0e533157e635bea7ae177551c1aaa306d378fb9ab7092a3e420d6cb",
+      "camera_target": [
+        0.5,
+        0.785,
+        0.397
+      ],
+      "visual_bounds": [
+        0.007,
+        0.598,
+        0.986,
+        0.397
+      ],
+      "shot_type": "wide",
+      "transition_before_s": 0.4,
+      "transition_style": "pan",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L009",
+      "frame_id": "6",
+      "panel_id": "p74_doors",
+      "speaker_id": "CHR_040",
+      "kind": "dialogue_offscreen",
+      "spoken_text": "Или преобразиться и вернуться в мир, где ты родился, но уже спустя миллионы лет — в его настоящее.",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L009_ru.mp3",
+      "audio_duration_s": 7.392653,
+      "audio_kind": "voice",
+      "sha256": "0c2d56b61daa70fd0c053e4e77869e6a843dceb5c126b7e831478645121f7abb",
+      "camera_target": [
+        0.5,
+        0.785,
+        0.397
+      ],
+      "visual_bounds": [
+        0.007,
+        0.598,
+        0.986,
+        0.397
+      ],
+      "shot_type": "wide",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    },
+    {
+      "line_id": "CH07_P04_L010",
+      "frame_id": "6",
+      "panel_id": "p74_doors",
+      "speaker_id": "CHR_040",
+      "kind": "exclamation",
+      "spoken_text": "Выбирай!",
+      "audio_path": "res://mika_motion_comic/ch07_clips/ru/CH07_P04_L010_ru.mp3",
+      "audio_duration_s": 1.149388,
+      "audio_kind": "voice",
+      "sha256": "47a5dbe519f5a753ef8bf5eb03517fe9bc39069e6e020d20234034bb26d5d8f6",
+      "camera_target": [
+        0.5,
+        0.785,
+        0.397
+      ],
+      "visual_bounds": [
+        0.007,
+        0.598,
+        0.986,
+        0.397
+      ],
+      "shot_type": "wide",
+      "transition_before_s": 0.0,
+      "transition_style": "cut",
+      "camera_visible_lead_s": 0.12,
+      "transition_sfx_path": "",
+      "voice_start_rule": "after_camera_presented_and_sfx_finished"
+    }
+  ]
+}

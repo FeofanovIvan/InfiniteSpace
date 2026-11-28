@@ -176,7 +176,7 @@
       "kind": "dialogue",
       "spoken_text": "Prazer em conhecê-lo, colega!",
       "audio_path": "res://mika_motion_comic/ch04_clips/pt_BR/CH04_P05_L006_pt_BR.mp3",
-      "audio_duration_s": 2.194,
+      "audio_duration_s": 2.273,
       "camera_target": [
         0.188,
         0.379,
@@ -188,7 +188,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "60c278dc23766eda28a9d128b0a24fecd6ecda7e15cf97543518beea74a1c0d0"
+      "sha256": "44ea19f12abefa598609fabf8c6a28d17c786b265e5cdf175578970d81848f3b"
     },
     {
       "line_id": "CH04_P05_L007",
@@ -276,7 +276,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "f40a8fbb3b8c7ddb263998ffd07bcd81f82e11dc92e9d0195ec7ad5375e55da4"
+      "sha256": "00de317bc9eb702cf9fe3a43902951e89755adc31fb0d7d306d18417114b8535"
     },
     {
       "line_id": "CH04_P05_L011",
@@ -286,7 +286,7 @@
       "kind": "dialogue",
       "spoken_text": "Talvez o conhecimento desse povo ajude você a desvendar o mistério da tempestade, Mika.",
       "audio_path": "res://mika_motion_comic/ch04_clips/pt_BR/CH04_P05_L011_pt_BR.mp3",
-      "audio_duration_s": 5.721,
+      "audio_duration_s": 5.329,
       "camera_target": [
         0.766,
         0.84,
@@ -298,7 +298,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "21dcdfcea3798e9d9bcea56b73b3d16f78e320538171db12a00d498195398429"
+      "sha256": "d3ba7c815c47057e00bf7482a646bc4a9ebfadae2aadf4a1f080210be3e129b6"
     },
     {
       "line_id": "CH04_P05_L012",

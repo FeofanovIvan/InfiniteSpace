@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="3508" viewBox="0 0 1024 1448">
+<title>MIKA CH03 P01 - NEBULA RU v5 - bottom council and one-line final caption</title>
+<desc>All bubbles and text are editable vectors, without embedded artwork. Overlay aligns exactly to original PDF 3-1(1).pdf.</desc>
+<g id="CH03_P01_L001" data-panel="01_top_left" data-actor="CHR_004" data-type="author">
+<rect x="46.3" y="123.6" width="209" height="89" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="45" y="121" width="209" height="89" rx="12" fill="#FFF9F0" stroke="#8460BC" stroke-width="2.8"/>
+<rect x="58" y="127" width="30" height="3.5" rx="1.5" fill="#FFAD49"/>
+<clipPath id="CH03_P01_L001_innerclip"><rect x="58" y="130" width="183" height="71"/></clipPath>
+<g clip-path="url(#CH03_P01_L001_innerclip)">
+<text x="59" y="145.33" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#292345" text-anchor="start">Где-то между</text>
+<text x="59" y="161.57" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#292345" text-anchor="start">Большим и Малым</text>
+<text x="59" y="177.81" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#292345" text-anchor="start">Магеллановыми</text>
+<text x="59" y="194.06" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#292345" text-anchor="start">Облаками…</text>
+</g></g>
+<g id="CH03_P01_L002" data-panel="02_top_right" data-actor="PROFESSOR" data-type="prof_shout">
+<polygon points="873.5,80.0 899.6,84.9 927.8,84.4 944.9,92.5 967.5,96.5 971.0,105.5 982.0,113.0 971.0,120.5 967.5,129.5 944.9,133.5 927.8,141.6 899.6,141.1 873.5,146.0 847.4,141.1 819.2,141.6 802.1,133.5 779.5,129.5 776.0,120.5 765.0,113.0 776.0,105.5 779.5,96.5 802.1,92.5 819.2,84.4 847.4,84.9" fill="#FFD972" stroke="#EE8C35" stroke-width="2.7" stroke-linejoin="round"/>
+<clipPath id="CH03_P01_L002_innerclip"><rect x="778" y="89" width="191" height="48"/></clipPath>
+<g clip-path="url(#CH03_P01_L002_innerclip)">
+<text x="779" y="108.53" font-family="DejaVu Sans, sans-serif" font-size="14.90" font-weight="700" fill="#4D2F3D" text-anchor="start">Я знаю! Это ты съел</text>
+<text x="779" y="127.01" font-family="DejaVu Sans, sans-serif" font-size="14.90" font-weight="700" fill="#4D2F3D" text-anchor="start">мой бургер!</text>
+</g></g>
+<g id="CH03_P01_L003" data-panel="02_top_right" data-actor="FUNGAL_COMPANION" data-type="fungal">
+<polygon points="523,140 533,168 543,140" fill="#F3E4FE" stroke="#AD75DB" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="460.3" y="94.6" width="157" height="53" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="459" y="92" width="157" height="53" rx="12" fill="#F3E4FE" stroke="#AD75DB" stroke-width="2.8"/>
+<clipPath id="CH03_P01_L003_innerclip"><rect x="471" y="101" width="133" height="35"/></clipPath>
+<g clip-path="url(#CH03_P01_L003_innerclip)">
+<text x="472" y="123.36" font-family="DejaVu Sans, sans-serif" font-size="15.20" font-weight="700" fill="#46285B" text-anchor="start">Это не я!</text>
+</g></g>
+<g id="CH03_P01_L004" data-panel="02_top_right" data-actor="UI_NAV" data-type="system">
+<rect x="643.3" y="329.6" width="229" height="56" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="642" y="327" width="229" height="56" rx="12" fill="#142D52" stroke="#19CEE9" stroke-width="2.8"/>
+<rect x="655" y="333" width="30" height="3.5" rx="1.5" fill="#FCA94F"/>
+<path d="M 841 337 h 13 M 846 341 h 9" fill="none" stroke="#19CEE9" stroke-width="1.8" opacity=".75"/>
+<clipPath id="CH03_P01_L004_innerclip"><rect x="655" y="334" width="203" height="42"/></clipPath>
+<g clip-path="url(#CH03_P01_L004_innerclip)">
+<text x="656" y="350.77" font-family="DejaVu Sans, sans-serif" font-size="14.10" font-weight="700" fill="#FCFEFF" text-anchor="start">КУРС НА ПЛАНЕТУ</text>
+<text x="656" y="368.25" font-family="DejaVu Sans, sans-serif" font-size="14.10" font-weight="700" fill="#FCFEFF" text-anchor="start">ОКЕЯ</text>
+</g></g>
+<g id="CH03_P01_L005" data-panel="03_city" data-actor="CHR_004" data-type="author">
+<rect x="43.3" y="446.6" width="386" height="72" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="42" y="444" width="386" height="72" rx="12" fill="#FFF9F0" stroke="#8460BC" stroke-width="2.8"/>
+<rect x="55" y="450" width="30" height="3.5" rx="1.5" fill="#FFAD49"/>
+<clipPath id="CH03_P01_L005_innerclip"><rect x="55" y="453" width="360" height="54"/></clipPath>
+<g clip-path="url(#CH03_P01_L005_innerclip)">
+<text x="56" y="475.59" font-family="DejaVu Sans, sans-serif" font-size="14.70" font-weight="700" fill="#292345" text-anchor="start">Окея сияла изящными городами,</text>
+<text x="56" y="493.82" font-family="DejaVu Sans, sans-serif" font-size="14.70" font-weight="700" fill="#292345" text-anchor="start">полными удивительных форм жизни.</text>
+</g></g>
+<g id="CH03_P01_L006" data-panel="04_meeting" data-actor="UI_SIMULATOR" data-type="system">
+<rect x="723.3" y="441.6" width="256" height="56" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="722" y="439" width="256" height="56" rx="12" fill="#142D52" stroke="#19CEE9" stroke-width="2.8"/>
+<rect x="735" y="445" width="30" height="3.5" rx="1.5" fill="#FCA94F"/>
+<path d="M 948 449 h 13 M 953 453 h 9" fill="none" stroke="#19CEE9" stroke-width="1.8" opacity=".75"/>
+<clipPath id="CH03_P01_L006_innerclip"><rect x="735" y="446" width="230" height="42"/></clipPath>
+<g clip-path="url(#CH03_P01_L006_innerclip)">
+<text x="736" y="462.86" font-family="DejaVu Sans, sans-serif" font-size="13.80" font-weight="700" fill="#FCFEFF" text-anchor="start">СИМУЛЯТОР</text>
+<text x="736" y="479.97" font-family="DejaVu Sans, sans-serif" font-size="13.80" font-weight="700" fill="#FCFEFF" text-anchor="start">НОВАЯ ФОРМА ЖИЗНИ</text>
+</g></g>
+<g id="CH03_P01_L007" data-panel="04_meeting" data-actor="CHR_001" data-type="mika">
+<polygon points="673,701 683,672 693,701" fill="#FFFDFC" stroke="#5C497C" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="515.3" y="697.6" width="217" height="67" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="514" y="695" width="217" height="67" rx="12" fill="#FFFDFC" stroke="#5C497C" stroke-width="2.8"/>
+<clipPath id="CH03_P01_L007_innerclip"><rect x="527" y="704" width="191" height="49"/></clipPath>
+<g clip-path="url(#CH03_P01_L007_innerclip)">
+<text x="528" y="724.24" font-family="DejaVu Sans, sans-serif" font-size="14.20" font-weight="700" fill="#292542" text-anchor="start">Какой удивительный</text>
+<text x="528" y="741.85" font-family="DejaVu Sans, sans-serif" font-size="14.20" font-weight="700" fill="#292542" text-anchor="start">у вас мир!</text>
+</g></g>
+<g id="CH03_P01_L008" data-panel="04_meeting" data-actor="PHASE_RESIDENT" data-type="phase">
+<polygon points="890,696 900,667 910,696" fill="#F5FFFF" stroke="#3BBFCB" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="751.3" y="692.6" width="234" height="74" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="750" y="690" width="234" height="74" rx="12" fill="#F5FFFF" stroke="#3BBFCB" stroke-width="2.8"/>
+<clipPath id="CH03_P01_L008_innerclip"><rect x="763" y="699" width="208" height="56"/></clipPath>
+<g clip-path="url(#CH03_P01_L008_innerclip)">
+<text x="764" y="722.80" font-family="DejaVu Sans, sans-serif" font-size="14.00" font-weight="700" fill="#264458" text-anchor="start">Хочешь, покажу, как</text>
+<text x="764" y="740.16" font-family="DejaVu Sans, sans-serif" font-size="14.00" font-weight="700" fill="#264458" text-anchor="start">здесь всё устроено?</text>
+</g></g>
+<g id="CH03_P01_L009" data-panel="05_council" data-actor="CHR_004" data-type="author"><rect x="43.3" y="996.6" width="265" height="118" rx="12" fill="#1C1737" opacity=".23"/><rect x="42" y="994.0" width="265" height="118" rx="12" fill="#FFF9F0" stroke="#8460BC" stroke-width="2.8"/><rect x="55" y="1001.0" width="30" height="3.5" rx="1.5" fill="#FFAD49"/><text x="57" y="1024.0" font-family="DejaVu Sans, sans-serif" font-size="13.95" font-weight="700" fill="#292345" text-anchor="start">Мика обратился за</text><text x="57" y="1042.5" font-family="DejaVu Sans, sans-serif" font-size="13.95" font-weight="700" fill="#292345" text-anchor="start">помощью к старейшинам</text><text x="57" y="1061.0" font-family="DejaVu Sans, sans-serif" font-size="13.95" font-weight="700" fill="#292345" text-anchor="start">Океи. Но они не смогли</text><text x="57" y="1079.5" font-family="DejaVu Sans, sans-serif" font-size="13.95" font-weight="700" fill="#292345" text-anchor="start">— или не захотели —</text><text x="57" y="1098.0" font-family="DejaVu Sans, sans-serif" font-size="13.95" font-weight="700" fill="#292345" text-anchor="start">ему помочь.</text></g><g id="CH03_P01_L011" data-panel="06_sad" data-actor="CHR_001" data-type="thought">
+<circle cx="518" cy="1029" r="3" fill="#F1E2FB" stroke="#B77CCF" stroke-width="1.2"/>
+<circle cx="524" cy="1019" r="4.5" fill="#F1E2FB" stroke="#B77CCF" stroke-width="1.5"/>
+<rect x="339.3" y="958.6" width="167" height="83" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="338" y="956" width="167" height="83" rx="12" fill="#F1E2FB" stroke="#B77CCF" stroke-width="2.8"/>
+<clipPath id="CH03_P01_L011_innerclip"><rect x="350" y="965" width="143" height="65"/></clipPath>
+<g clip-path="url(#CH03_P01_L011_innerclip)">
+<text x="351" y="993.36" font-family="DejaVu Sans, sans-serif" font-size="13.80" font-weight="700" fill="#53336C" text-anchor="start">Что же мне</text>
+<text x="351" y="1010.47" font-family="DejaVu Sans, sans-serif" font-size="13.80" font-weight="700" fill="#53336C" text-anchor="start">теперь делать?..</text>
+</g></g>
+<g id="CH03_P01_L012" data-panel="06_sad" data-actor="LIZARD_VISITOR" data-type="lizard">
+<polygon points="398,1063 408,1034 418,1063" fill="#FFF8EA" stroke="#D28C46" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="339.3" y="1059.6" width="243" height="57" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="338" y="1057" width="243" height="57" rx="12" fill="#FFF8EA" stroke="#D28C46" stroke-width="2.8"/>
+<clipPath id="CH03_P01_L012_innerclip"><rect x="351" y="1066" width="217" height="39"/></clipPath>
+<g clip-path="url(#CH03_P01_L012_innerclip)">
+<text x="352" y="1081.39" font-family="DejaVu Sans, sans-serif" font-size="13.70" font-weight="700" fill="#43313E" text-anchor="start">Слышал, тебе нужна</text>
+<text x="352" y="1098.38" font-family="DejaVu Sans, sans-serif" font-size="13.70" font-weight="700" fill="#43313E" text-anchor="start">помощь.</text>
+</g></g>
+<g id="CH03_P01_L013" data-panel="07_lizard" data-actor="CHR_001" data-type="mika">
+<polygon points="670,1060 680,1031 690,1060" fill="#FFFDFC" stroke="#5C497C" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="612.3" y="1056.6" width="154" height="57" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="611" y="1054" width="154" height="57" rx="12" fill="#FFFDFC" stroke="#5C497C" stroke-width="2.8"/>
+<clipPath id="CH03_P01_L013_innerclip"><rect x="623" y="1063" width="130" height="39"/></clipPath>
+<g clip-path="url(#CH03_P01_L013_innerclip)">
+<text x="624" y="1087.08" font-family="DejaVu Sans, sans-serif" font-size="14.30" font-weight="700" fill="#292542" text-anchor="start">Да! Конечно!</text>
+</g></g>
+<g id="CH03_P01_L014" data-panel="07_lizard" data-actor="LIZARD_VISITOR" data-type="lizard">
+<polygon points="872,1038 882,1009 892,1038" fill="#FFF8EA" stroke="#D28C46" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="778.3" y="1034.6" width="210" height="84" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="777" y="1032" width="210" height="84" rx="12" fill="#FFF8EA" stroke="#D28C46" stroke-width="2.8"/>
+<clipPath id="CH03_P01_L014_innerclip"><rect x="790" y="1041" width="184" height="66"/></clipPath>
+<g clip-path="url(#CH03_P01_L014_innerclip)">
+<text x="791" y="1053.83" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#43313E" text-anchor="start">На Целе хранят</text>
+<text x="791" y="1070.07" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#43313E" text-anchor="start">древние знания.</text>
+<text x="791" y="1086.31" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#43313E" text-anchor="start">Возможно, они</text>
+<text x="791" y="1102.56" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#43313E" text-anchor="start">помогут!</text>
+</g></g>
+<g id="CH03_P01_L015" data-panel="08_space" data-actor="CHR_004" data-type="author"><rect x="43.3" y="1336.6" width="940" height="44" rx="12" fill="#1C1737" opacity=".23"/><rect x="42" y="1334" width="940" height="44" rx="12" fill="#FFF9F0" stroke="#8460BC" stroke-width="2.8"/><rect x="55" y="1340" width="30" height="3.5" rx="1.5" fill="#FFAD49"/><text x="512" y="1365.8" font-family="DejaVu Sans, sans-serif" font-size="21.5" font-weight="700" fill="#292345" text-anchor="middle">Друзья взяли курс на Целу — за следующей подсказкой о прошлом.</text></g></svg>

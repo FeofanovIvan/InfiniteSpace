@@ -1,4 +1,6 @@
 extends Control
+
+const MIKA_PAGE_ASSEMBLER = preload("res://mika_motion_comic/scripts/comic_page_assembler.gd")
 ## One clean PDF-derived page. Frames advance on a timer without screen taps;
 ## the only manual advance is the dedicated top-right Forward control.
 
@@ -1017,6 +1019,9 @@ var _ch08_finale_bridge: Node
 const CH08_P01_BRIDGE: Script = preload("res://mika_motion_comic/scripts/ch08_p01_localized_voice.gd")
 var _ch08_p01_bridge: Node
 # CH07_P03_NATIVE_BRIDGE_V1
+# MIKA_ADAPTIVE_CH07_P04_V1
+const CH07_P04_BRIDGE: Script = preload("res://mika_motion_comic/scripts/ch07_p04_localized_voice.gd")
+var _ch07_p04_bridge: Node
 const CH07_P03_BRIDGE: Script = preload("res://mika_motion_comic/scripts/ch07_p03_localized_voice.gd")
 var _ch07_p03_bridge: Node
 # CH07_P02_NATIVE_BRIDGE_V1
@@ -1171,6 +1176,10 @@ func _ready() -> void:
 	add_child(_ch08_p01_bridge)
 	_ch08_p01_bridge.call("attach_player", self)
 	_ch08_p01_bridge.call("release_texture")
+	_ch07_p04_bridge = CH07_P04_BRIDGE.new() as Node
+	add_child(_ch07_p04_bridge)
+	_ch07_p04_bridge.call("attach_player", self)
+	_ch07_p04_bridge.call("release_texture")
 	_ch07_p03_bridge = CH07_P03_BRIDGE.new() as Node
 	add_child(_ch07_p03_bridge)
 	_ch07_p03_bridge.call("attach_player", self)
@@ -1555,6 +1564,8 @@ func _prepare_panel_artwork(panel_id: String) -> void:
 		return # localized whole page is owned by the shared bridge
 	if panel_id.begins_with("p81_") and _ch08_p01_bridge != null:
 		return # localized whole page is owned by the shared bridge
+	if panel_id.begins_with("p74_") and _ch07_p04_bridge != null:
+		return # localized whole page is owned by the shared bridge
 	if panel_id.begins_with("p73_") and _ch07_p03_bridge != null:
 		return # localized whole page is owned by the shared bridge
 	if panel_id.begins_with("p72_") and _ch07_p02_bridge != null:
@@ -1627,6 +1638,9 @@ func _release_previous_page(previous_id: String, current_id: String) -> void:
 	if previous_id.begins_with("p81_") and not current_id.begins_with("p81_") and _ch08_p01_bridge != null:
 		_ch08_p01_bridge.call("stop_sequence")
 		_ch08_p01_bridge.call("release_texture")
+	if previous_id.begins_with("p74_") and not current_id.begins_with("p74_") and _ch07_p04_bridge != null:
+		_ch07_p04_bridge.call("stop_sequence")
+		_ch07_p04_bridge.call("release_texture")
 	if previous_id.begins_with("p73_") and not current_id.begins_with("p73_") and _ch07_p03_bridge != null:
 		_ch07_p03_bridge.call("stop_sequence")
 		_ch07_p03_bridge.call("release_texture")
@@ -1805,6 +1819,8 @@ func begin_sequence(panels: Array) -> void:
 		_ch08_finale_bridge.call("begin_sequence", _sequence)
 	if _ch08_p01_bridge != null:
 		_ch08_p01_bridge.call("begin_sequence", _sequence)
+	if _ch07_p04_bridge != null:
+		_ch07_p04_bridge.call("begin_sequence", _sequence)
 	if _ch07_p03_bridge != null:
 		_ch07_p03_bridge.call("begin_sequence", _sequence)
 	if _ch07_p02_bridge != null:
@@ -1830,6 +1846,9 @@ func end_sequence() -> void:
 	if _ch08_p01_bridge != null:
 		_ch08_p01_bridge.call("stop_sequence")
 		_ch08_p01_bridge.call("release_texture")
+	if _ch07_p04_bridge != null:
+		_ch07_p04_bridge.call("stop_sequence")
+		_ch07_p04_bridge.call("release_texture")
 	if _ch07_p03_bridge != null:
 		_ch07_p03_bridge.call("stop_sequence")
 		_ch07_p03_bridge.call("release_texture")
@@ -2094,6 +2113,11 @@ func advance_panel() -> void:
 				_ch08_p01_bridge.call("begin_sequence", [next_id])
 			elif previous_id.begins_with("p81_"):
 				_ch08_p01_bridge.call("panel_advanced", previous_id, next_id, not _ch01_p02_auto_advance)
+		if _ch07_p04_bridge != null:
+			if next_id.begins_with("p74_") and not previous_id.begins_with("p74_"):
+				_ch07_p04_bridge.call("begin_sequence", [next_id])
+			elif previous_id.begins_with("p74_"):
+				_ch07_p04_bridge.call("panel_advanced", previous_id, next_id, not _ch01_p02_auto_advance)
 		if _ch07_p03_bridge != null:
 			if next_id.begins_with("p73_") and not previous_id.begins_with("p73_"):
 				_ch07_p03_bridge.call("begin_sequence", [next_id])
@@ -2188,6 +2212,15 @@ func _process(delta: float) -> void:
 		_update_camera()
 		_ch07_p02_bridge.call("camera_committed", delta)
 		if float(_ch07_p02_bridge.call("frame_duration", _sequence[_index], 1.0)) <= 0.0:
+			_ch01_p02_auto_advance = true
+			advance_panel()
+			_ch01_p02_auto_advance = false
+		return
+	if _ch07_p04_bridge != null and bool(_ch07_p04_bridge.call("is_active_for", _sequence[_index])):
+		_ch07_p04_bridge.call("tick_before_camera", delta)
+		_update_camera()
+		_ch07_p04_bridge.call("camera_committed", delta)
+		if float(_ch07_p04_bridge.call("frame_duration", _sequence[_index], 1.0)) <= 0.0:
 			_ch01_p02_auto_advance = true
 			advance_panel()
 			_ch01_p02_auto_advance = false
@@ -2458,6 +2491,14 @@ func _update_camera() -> void:
 			_material.set_shader_parameter("artwork", p72_texture)
 			_material.set_shader_parameter("focus", Vector2(p72_shot.x, p72_shot.y))
 			_material.set_shader_parameter("crop_height", p72_shot.z)
+			return
+	if _ch07_p04_bridge != null and bool(_ch07_p04_bridge.call("is_active_for", panel_id)):
+		var p74_texture: Texture2D = _ch07_p04_bridge.call("selected_texture") as Texture2D
+		var p74_shot: Vector3 = _ch07_p04_bridge.call("camera_state", panel_id, _elapsed, size, false, Vector3.ZERO)
+		if p74_texture != null:
+			_material.set_shader_parameter("artwork", p74_texture)
+			_material.set_shader_parameter("focus", Vector2(p74_shot.x, p74_shot.y))
+			_material.set_shader_parameter("crop_height", p74_shot.z)
 			return
 	if _ch07_p03_bridge != null and bool(_ch07_p03_bridge.call("is_active_for", panel_id)):
 		var p73_texture: Texture2D = _ch07_p03_bridge.call("selected_texture") as Texture2D
@@ -2786,12 +2827,7 @@ func _ch06_prepare(panel_id: String) -> void:
 	_ch06_texture = null
 	_ch06_page = page
 	var path: String = "res://mika_motion_comic/assets/pages/ch0%s_p0%s_story.webp" % [page.substr(0, 1), page.substr(1, 1)]
-	if FileAccess.file_exists(path):
-		var image: Image = Image.new()
-		if image.load_webp_from_buffer(FileAccess.get_file_as_bytes(path)) == OK:
-			_ch06_texture = ImageTexture.create_from_image(image)
-	if _ch06_texture == null and ResourceLoader.exists(path):
-		_ch06_texture = ResourceLoader.load(path) as Texture2D
+	_ch06_texture = MIKA_PAGE_ASSEMBLER.from_legacy(path, str(MobileLocale.language))
 	if _ch06_texture == null:
 		push_error("CH06 page missing: " + path)
 

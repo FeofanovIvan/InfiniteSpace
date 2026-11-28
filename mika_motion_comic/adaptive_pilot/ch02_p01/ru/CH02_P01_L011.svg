@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="310" height="189" viewBox="1047.35547320 1766.32525656 180.89224629 110.28591790" xml:lang="ru" version="1.1" id="svg38" preserveAspectRatio="none">
+  <title id="title1">MIKA CH02 P01 — NEBULA — русский макет на утверждение</title>
+  <desc id="desc1">Прозрачный векторный слой над исходной страницей, с технологическим ИИ-инфоокном Баббла и эмоциональными репликами.</desc>
+  <defs id="defs12">
+    
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFF5" id="stop2"/>
+      <stop offset="1" stop-color="#FFF0C8" id="stop3"/>
+    </linearGradient>
+    <linearGradient id="author" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFB" stop-opacity=".97" id="stop4"/>
+      <stop offset="1" stop-color="#E3F9FF" stop-opacity=".97" id="stop5"/>
+    </linearGradient>
+    <linearGradient id="ai" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#082B50" stop-opacity=".94" id="stop6"/>
+      <stop offset=".54" stop-color="#132647" stop-opacity=".93" id="stop7"/>
+      <stop offset="1" stop-color="#251B53" stop-opacity=".95" id="stop8"/>
+    </linearGradient>
+    <linearGradient id="fungus" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF6F6" stop-opacity=".98" id="stop9"/>
+      <stop offset="1" stop-color="#F4DFFF" stop-opacity=".98" id="stop10"/>
+    </linearGradient>
+    <linearGradient id="hello" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E7FFF9" stop-opacity=".98" id="stop11"/>
+      <stop offset="1" stop-color="#FFF4CC" stop-opacity=".98" id="stop12"/>
+    </linearGradient>
+    <style id="style12"><![CDATA[
+    .txt{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:750;letter-spacing:-.23px;fill:#263354}
+    .caption{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:760;fill:#2C3B54;letter-spacing:-.17px}
+    .hud{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:700;fill:#E6FFFC;letter-spacing:-.05px}
+    .hudlabel{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:760;fill:#FFCD7E;letter-spacing:.36px}
+    .sound{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;letter-spacing:2px}
+  ]]></style>
+  </defs>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <g id="CH02_P01_L011" data-frame="CH02_P01_F05" data-speaker-id="CHR_022" data-kind="alien_hissing_sfx">
+    <ellipse cx="1138" cy="1801.5" rx="84" ry="28.5" fill="url(#fungus)" stroke="#5EBEBF" stroke-width="3" stroke-dasharray="7 5" id="ellipse35"/>
+    <circle cx="1158" cy="1847" r="8" fill="url(#fungus)" stroke="#5EBEBF" stroke-width="2.5" id="circle35"/>
+    <circle cx="1158" cy="1866" r="4.8" fill="url(#fungus)" stroke="#5EBEBF" stroke-width="2" id="circle36"/>
+    <path style="font-weight:750;font-size:18px;font-family:'Noto Sans', 'DejaVu Sans', sans-serif;letter-spacing:-0.23px;fill:#8959a0" d="m 1100.2744,1809.5 h -17.6045 v -13.0869 h 3.3662 v 10.5996 h 3.753 v -10.5996 h 3.3662 v 10.5996 h 3.7529 v -10.5996 h 3.3662 z m 9.1128,-4.5527 h -6.7061 v -2.5313 h 6.7061 z m 17.2866,4.5527 h -15.0557 v -9.8701 h 3.1553 v 7.6992 h 2.7949 v -7.6992 h 3.1553 v 7.6992 h 2.7949 v -7.6992 h 3.1553 z m 5.9487,0 h -3.0762 v -3.4541 h 3.0762 z m 6.293,0 h -3.0762 v -3.4541 h 3.0762 z m 6.2929,0 h -3.0761 v -3.4541 h 3.0761 z" id="TXT_CH02_P01_L011" class="txt" aria-label="Ш-ш…"/>
+  </g>
+  
+  
+</svg>

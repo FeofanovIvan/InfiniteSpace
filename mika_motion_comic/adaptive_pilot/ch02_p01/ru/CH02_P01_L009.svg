@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="515" height="204" viewBox="1074.78107184 1467.56128848 300.51453820 119.03876853" xml:lang="ru" version="1.1" id="svg38" preserveAspectRatio="none">
+  <title id="title1">MIKA CH02 P01 — NEBULA — русский макет на утверждение</title>
+  <desc id="desc1">Прозрачный векторный слой над исходной страницей, с технологическим ИИ-инфоокном Баббла и эмоциональными репликами.</desc>
+  <defs id="defs12">
+    
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFF5" id="stop2"/>
+      <stop offset="1" stop-color="#FFF0C8" id="stop3"/>
+    </linearGradient>
+    <linearGradient id="author" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFB" stop-opacity=".97" id="stop4"/>
+      <stop offset="1" stop-color="#E3F9FF" stop-opacity=".97" id="stop5"/>
+    </linearGradient>
+    <linearGradient id="ai" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#082B50" stop-opacity=".94" id="stop6"/>
+      <stop offset=".54" stop-color="#132647" stop-opacity=".93" id="stop7"/>
+      <stop offset="1" stop-color="#251B53" stop-opacity=".95" id="stop8"/>
+    </linearGradient>
+    <linearGradient id="fungus" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF6F6" stop-opacity=".98" id="stop9"/>
+      <stop offset="1" stop-color="#F4DFFF" stop-opacity=".98" id="stop10"/>
+    </linearGradient>
+    <linearGradient id="hello" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E7FFF9" stop-opacity=".98" id="stop11"/>
+      <stop offset="1" stop-color="#FFF4CC" stop-opacity=".98" id="stop12"/>
+    </linearGradient>
+    <style id="style12"><![CDATA[
+    .txt{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:750;letter-spacing:-.23px;fill:#263354}
+    .caption{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:760;fill:#2C3B54;letter-spacing:-.17px}
+    .hud{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:700;fill:#E6FFFC;letter-spacing:-.05px}
+    .hudlabel{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:760;fill:#FFCD7E;letter-spacing:.36px}
+    .sound{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;letter-spacing:2px}
+  ]]></style>
+  </defs>
+  
+  
+  
+  
+  
+  
+  
+  
+  <g id="CH02_P01_L009" data-frame="CH02_P01_F05" data-speaker-id="CHR_022" data-kind="alien_hissing_sfx">
+    <ellipse cx="1225" cy="1507" rx="144" ry="33" fill="url(#fungus)" stroke="#C47BCE" stroke-width="3" stroke-dasharray="7 5" id="ellipse32"/>
+    <circle cx="1160" cy="1557" r="8" fill="url(#fungus)" stroke="#C47BCE" stroke-width="2.5" id="circle32"/>
+    <circle cx="1160" cy="1576" r="4.8" fill="url(#fungus)" stroke="#C47BCE" stroke-width="2" id="circle33"/>
+    <path style="font-weight:750;font-size:21px;font-family:'Noto Sans', 'DejaVu Sans', sans-serif;letter-spacing:-0.23px;fill:#8959a0" d="m 1124.791,1515 h -4.5527 l -3.2915,-5.0244 -3.353,5.0244 h -4.3477 l 5.4141,-7.6904 -5.3013,-7.5777 h 4.5425 l 3.1787,4.7578 3.271,-4.7578 h 4.3579 l -5.332,7.4239 z m 13.7769,-5.9165 q 0,1.4253 -0.441,2.5942 -0.4306,1.169 -1.1381,1.9278 -0.7383,0.7998 -1.6714,1.2099 -0.9331,0.4102 -1.9995,0.4102 -0.9844,0 -1.6714,-0.2153 -0.687,-0.2051 -1.4048,-0.5845 v 4.7988 h -3.6914 v -15.7397 h 3.6914 v 1.1997 q 0.8511,-0.6768 1.7329,-1.0972 0.8921,-0.4204 2.0508,-0.4204 2.1533,0 3.3427,1.5791 1.1998,1.5791 1.1998,4.3374 z m -3.8042,0.072 q 0,-1.6817 -0.5743,-2.4405 -0.5742,-0.7587 -1.8149,-0.7587 -0.523,0 -1.0767,0.164 -0.5537,0.1538 -1.0561,0.4512 v 5.7934 q 0.3691,0.1436 0.7895,0.1846 0.4204,0.041 0.8306,0.041 1.4663,0 2.1841,-0.851 0.7178,-0.8614 0.7178,-2.584 z m 13.4487,0.5332 h -7.8238 v -2.9531 h 7.8238 z m 14.6586,-0.605 q 0,1.4253 -0.4409,2.5942 -0.4306,1.169 -1.1382,1.9278 -0.7382,0.7998 -1.6714,1.2099 -0.9331,0.4102 -1.9995,0.4102 -0.9843,0 -1.6714,-0.2153 -0.687,-0.2051 -1.4047,-0.5845 v 4.7988 h -3.6914 v -15.7397 h 3.6914 v 1.1997 q 0.851,-0.6768 1.7329,-1.0972 0.8921,-0.4204 2.0508,-0.4204 2.1533,0 3.3427,1.5791 1.1997,1.5791 1.1997,4.3374 z m -3.8042,0.072 q 0,-1.6817 -0.5742,-2.4405 -0.5742,-0.7587 -1.8149,-0.7587 -0.523,0 -1.0767,0.164 -0.5537,0.1538 -1.0561,0.4512 v 5.7934 q 0.3691,0.1436 0.7895,0.1846 0.4204,0.041 0.8306,0.041 1.4663,0 2.1841,-0.851 0.7177,-0.8614 0.7177,-2.584 z m 13.4487,0.5332 h -7.8237 v -2.9531 h 7.8237 z m 20.2061,5.3115 h -17.565 v -11.5151 h 3.6812 v 8.9824 h 3.2607 v -8.9824 h 3.6812 v 8.9824 h 3.2607 v -8.9824 h 3.6812 z m 10.4648,-5.3115 h -7.8237 v -2.9531 h 7.8237 z m 20.206,5.3115 h -17.5649 v -11.5151 h 3.6812 v 8.9824 h 3.2607 v -8.9824 h 3.6811 v 8.9824 h 3.2608 v -8.9824 h 3.6811 z m 6.9785,0 h -3.5888 v -4.0298 h 3.5888 z m 7.3418,0 h -3.5888 v -4.0298 h 3.5888 z m 7.3418,0 h -3.5888 v -4.0298 h 3.5888 z" id="TXT_CH02_P01_L009" class="txt" aria-label="Хр-р-ш-ш…"/>
+  </g>
+  
+  
+  
+  
+</svg>

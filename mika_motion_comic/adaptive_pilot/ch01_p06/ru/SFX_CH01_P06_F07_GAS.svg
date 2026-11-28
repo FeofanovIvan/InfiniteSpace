@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="165" height="128" viewBox="303.36316990 1369.52936146 96.28135690 74.69099202" xml:lang="ru" version="1.1" id="svg68" preserveAspectRatio="none">
+  <title id="title1">MIKA / InfiniteSpace — CH01 P06 — NEBULA Russian lettering</title>
+  <desc id="desc1">Transparent, editable lettering. AI: dark cyan panels; Mika: warm speech bubbles; narrator: pale cream rectangles; Bubble: playful sonic effect. Stable line IDs for ElevenLabs and Godot. First Russian draft.</desc>
+  <defs id="defs12">
+    
+    <linearGradient id="ai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2F53" stop-opacity="0.96" id="stop2"/>
+      <stop offset="1" stop-color="#241042" stop-opacity="0.97" id="stop3"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFEF6" id="stop4"/>
+      <stop offset="1" stop-color="#FFE9B2" id="stop5"/>
+    </linearGradient>
+    <linearGradient id="narrator" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFDF5" id="stop6"/>
+      <stop offset="1" stop-color="#E8F7FF" id="stop7"/>
+    </linearGradient>
+    <linearGradient id="beeps" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFF5BB" id="stop8"/>
+      <stop offset="1" stop-color="#FFCAE7" id="stop9"/>
+    </linearGradient>
+    <linearGradient id="destination" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#41216F" stop-opacity="0.97" id="stop10"/>
+      <stop offset="0.58" stop-color="#1D3364" stop-opacity="0.96" id="stop11"/>
+      <stop offset="1" stop-color="#062F4A" stop-opacity="0.96" id="stop12"/>
+    </linearGradient>
+    <style id="style12"><![CDATA[
+      .ai-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:750;fill:#EDFDFD;letter-spacing:-0.1px}
+      .mika-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:760;fill:#273456;letter-spacing:-0.12px}
+      .author-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:740;fill:#243854;letter-spacing:-0.12px}
+      .sound-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;fill:#AD276C;letter-spacing:0.4px}
+      .title-text{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;fill:#FFFDF6;letter-spacing:0.8px}
+    ]]></style>
+  </defs>
+  <!-- F01: a theory, deliberately provisional. The pink planet remains visible below. -->
+  
+  <!-- F02: the core AI admits its observational limit. -->
+  
+  <!-- F03: local observation, not a false claim about the entire Universe. -->
+  
+  <!-- F03, beat 2: next destination, placed alongside the two holographic galaxies. -->
+  
+  <!-- F04: the AI announces only a gift, and Mika's warm bubble turns toward him. -->
+  
+  
+  <!-- F05: the mysterious helper audibly appears off-camera. Leave the globe open. -->
+  
+  
+  <!-- F06: narrator typography is distinct; Bubble and Mika remain visible in elevator. -->
+  
+  <!-- F07: it was not mischief but a biological gas release. Mika escapes the elevator. -->
+  
+  <g id="SFX_CH01_P06_F07_GAS" data-frame="7" data-speaker-id="CHR_014" data-kind="bubble_gas_release_sfx">
+    <path d="m 329.12646,1438 h -4.3125 v -13.4878 h -6.36767 V 1438 h -4.3125 v -16.7222 h 14.99267 z m 21.3336,-13.3306 q 0.98828,0.8311 1.51611,2.0552 0.53906,1.2129 0.53906,2.7852 0,1.5498 -0.55029,2.7739 -0.55029,1.2241 -1.5835,2.0889 -1.05566,0.8647 -2.43701,1.3476 -1.37011,0.4829 -3.18945,0.6065 v 1.8305 h -4.29004 v -1.8305 q -1.76318,-0.1236 -3.18945,-0.6065 -1.42627,-0.4941 -2.44824,-1.3589 -1.02198,-0.8647 -1.57227,-2.0776 -0.55029,-1.2129 -0.55029,-2.7739 0,-1.5723 0.52783,-2.7515 0.52783,-1.1792 1.52734,-2.0327 0.97705,-0.8198 2.44825,-1.3027 1.47119,-0.4942 3.25683,-0.629 v -1.707 h 4.29004 v 1.707 q 1.85303,0.1011 3.26807,0.5728 1.42627,0.4604 2.43701,1.3027 z m -2.40332,4.773 q 0,-1.6172 -0.85352,-2.6279 -0.85351,-1.0108 -2.44824,-1.2242 v 7.9512 q 1.85303,-0.3257 2.57178,-1.314 0.72998,-0.9995 0.72998,-2.7851 z m -7.5918,4.0991 v -7.9512 q -1.63965,0.2471 -2.4707,1.2129 -0.83106,0.9546 -0.83106,2.6392 0,1.7632 0.74121,2.7739 0.75245,0.9995 2.56055,1.3252 z m 23.29893,-1.3589 h -8.56885 v -3.2344 h 8.56885 z m 20.43515,-7.5132 q 0.98829,0.8311 1.51612,2.0552 0.53906,1.2129 0.53906,2.7852 0,1.5498 -0.55029,2.7739 -0.5503,1.2241 -1.5835,2.0889 -1.05566,0.8647 -2.43701,1.3476 -1.37012,0.4829 -3.18945,0.6065 v 1.8305 h -4.29004 v -1.8305 q -1.76319,-0.1236 -3.18946,-0.6065 -1.42627,-0.4941 -2.44824,-1.3589 -1.02197,-0.8647 -1.57226,-2.0776 -0.5503,-1.2129 -0.5503,-2.7739 0,-1.5723 0.52784,-2.7515 0.52783,-1.1792 1.52734,-2.0327 0.97705,-0.8198 2.44824,-1.3027 1.47119,-0.4942 3.25684,-0.629 v -1.707 h 4.29004 v 1.707 q 1.85302,0.1011 3.26806,0.5728 1.42627,0.4604 2.43701,1.3027 z m -2.40332,4.773 q 0,-1.6172 -0.85351,-2.6279 -0.85352,-1.0108 -2.44824,-1.2242 v 7.9512 q 1.85302,-0.3257 2.57177,-1.314 0.72998,-0.9995 0.72998,-2.7851 z m -7.59179,4.0991 v -7.9512 q -1.63965,0.2471 -2.47071,1.2129 -0.83105,0.9546 -0.83105,2.6392 0,1.7632 0.74121,2.7739 0.75244,0.9995 2.56055,1.3252 z m 20.46884,-12.2637 -0.5166,11.9043 h -3.66113 l -0.5166,-11.9043 z M 394.59414,1438 h -4.53711 v -2.9648 h 4.53711 z" id="text50" style="font-weight:900;font-size:23px;font-family:'Noto Sans', 'DejaVu Sans', sans-serif;letter-spacing:0.4px;fill:#f4ffac;stroke:#245a4d;stroke-width:3;paint-order:stroke fill;filter:none" class="sound-text" transform="rotate(-11,312,1438)" aria-label="ПФ-Ф!"/>
+    <path d="M311 1409 Q327 1391 326 1377 M350 1408 Q366 1392 367 1378" fill="none" stroke="#B1FA72" stroke-width="5" stroke-linecap="round" opacity="0.9" id="path51"/>
+  </g>
+  
+  <!-- F08: the journey resumes; show both engines and the pilot's route. -->
+  
+  <!-- F09: cinematic station vista. The orbital shipyard remains uncovered at center. -->
+  
+  
+</svg>

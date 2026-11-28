@@ -176,7 +176,7 @@
       "kind": "dialogue",
       "spoken_text": "Ravi de vous rencontrer, cher collègue !",
       "audio_path": "res://mika_motion_comic/ch04_clips/fr/CH04_P05_L006_fr.mp3",
-      "audio_duration_s": 2.351,
+      "audio_duration_s": 2.847,
       "camera_target": [
         0.188,
         0.379,
@@ -188,7 +188,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "1857e9591fc35f4612b4742f074f65a443d9db8ab7c37e7adc6483a899ae7038"
+      "sha256": "988a1e3e8d8659631a097e0a70cd8676e84fe6a02d7247ba0a21f53ece2d076a"
     },
     {
       "line_id": "CH04_P05_L007",
@@ -264,7 +264,7 @@
       "kind": "dialogue",
       "spoken_text": "Nos fouilles ont révélé les traces d’un peuple ancien. Il aurait su maîtriser la gravité !",
       "audio_path": "res://mika_motion_comic/ch04_clips/fr/CH04_P05_L010_fr.mp3",
-      "audio_duration_s": 5.564,
+      "audio_duration_s": 5.407,
       "camera_target": [
         0.79,
         0.804,
@@ -276,7 +276,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "01543aae832e72bd9e1203c31aa7bbc635d7e9442c2aca3faeeda628b9c743c9"
+      "sha256": "a61499c32129fa5ee43e7063f42d2d0db0c50404c4ce5425a18b65c1b2bb1ae5"
     },
     {
       "line_id": "CH04_P05_L011",
@@ -298,7 +298,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "6c5652a908c48b7e47fd4d386ca013bafc7eef0d8c6cf51c5b4482bffc990632"
+      "sha256": "b7d8a4fa58198eddc29ebb855d72d3af104424a0d902da7b7508b9aae9372f15"
     },
     {
       "line_id": "CH04_P05_L012",

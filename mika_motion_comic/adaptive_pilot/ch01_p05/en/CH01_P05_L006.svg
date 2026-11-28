@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="373" height="231" viewBox="317.36773090 1192.13825542 217.65421893 134.79389966" xml:lang="en" version="1.1" id="svg46" preserveAspectRatio="none">
+  <title id="title1">MIKA CH01 P05 / NEBULA / English / transparent SVG</title>
+  <desc id="desc1">Editable six-language comic overlay. Russian character geometry is fixed; speaker and dialogue IDs remain stable.</desc>
+  <defs id="defs9">
+    
+    <linearGradient id="aiNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102D56" stop-opacity="0.96" id="stop2"/>
+      <stop offset="1" stop-color="#160D3A" stop-opacity="0.97" id="stop3"/>
+    </linearGradient>
+    <linearGradient id="mikaPaper" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFEF9" id="stop4"/>
+      <stop offset="1" stop-color="#FFF1C7" id="stop5"/>
+    </linearGradient>
+    <linearGradient id="authorPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFEF8" id="stop6"/>
+      <stop offset="1" stop-color="#EAF8FF" id="stop7"/>
+    </linearGradient>
+    <linearGradient id="stormPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7DC" id="stop8"/>
+      <stop offset="1" stop-color="#FFE5BF" id="stop9"/>
+    </linearGradient>
+    <style id="style9">
+      .author{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:750;fill:#233454;letter-spacing:-0.2px}
+      .speech{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:790;fill:#223454;letter-spacing:-0.2px}
+      .hud{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:780;fill:#E8FFFF;letter-spacing:0.05px}
+      .impact{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;fill:#B6425D;letter-spacing:0.22px}
+    </style>
+  </defs>
+  <!-- F01, beat 1: the AI lands the paperwork gag and is clearly nonhuman. -->
+  
+  <!-- F01, beat 2: Mika's bubble lives left of his face, tail to his mouth. -->
+  
+  <!-- F01, beat 3: the AI invites the story without being threatening. -->
+  
+  <!-- F02, pink homeworld: Mika's spoken recollection points across the memory gutter. -->
+  
+  <!-- F02: the narrator is moved into the lower-right of the left frame,
+       beside Mika closing his eyes. The pink city frame remains unobstructed. -->
+  
+  <!-- F03, Mika sees the recollection break: short breath-catching line. -->
+  <g id="CH01_P05_L006" data-frame="3" data-speaker-id="CHR_001" data-kind="speech">
+    <path d="M364 1199 H500 Q528 1199 528 1224 V1269 Q528 1292 502 1292 H399 L324 1320 L354 1266 V1225 Q354 1199 364 1199 Z" fill="url(#mikaPaper)" stroke="#293D5F" stroke-width="3.7" stroke-linejoin="round" id="path30"/>
+    <path d="M367 1211 H420" stroke="#FFC344" stroke-width="4" stroke-linecap="round" id="path31"/>
+    <path d="m 389.29922,1253.6117 q 0,1.2762 -0.51992,2.2806 -0.50811,1.0044 -1.40615,1.6661 -1.03985,0.7799 -2.29239,1.1107 -1.24072,0.3309 -3.15498,0.3309 h -7.68066 v -17.5946 h 6.82988 q 2.12695,0 3.10772,0.1418 0.99257,0.1418 1.96152,0.6262 1.00439,0.5081 1.48887,1.3707 0.49629,0.8508 0.49629,1.9497 0,1.2762 -0.67354,2.257 -0.67354,0.9689 -1.90244,1.5125 v 0.094 q 1.72519,0.3427 2.72959,1.418 1.01621,1.0753 1.01621,2.8359 z m -5.81367,-7.2316 q 0,-0.4372 -0.22451,-0.8744 -0.2127,-0.4372 -0.76807,-0.6499 -0.49629,-0.1891 -1.24072,-0.2009 -0.73262,-0.024 -2.06787,-0.024 h -0.4254 v 3.7222 h 0.70899 q 1.07529,0 1.83154,-0.035 0.75625,-0.035 1.19346,-0.2364 0.61445,-0.2717 0.80351,-0.6971 0.18907,-0.4372 0.18907,-1.0044 z m 1.11074,7.1607 q 0,-0.8389 -0.33086,-1.288 -0.31904,-0.4608 -1.09893,-0.6853 -0.53173,-0.1536 -1.46523,-0.1654 -0.9335,-0.012 -1.94971,-0.012 h -0.99258 v 4.3839 h 0.33086 q 1.91426,0 2.74141,-0.012 0.82715,-0.012 1.52432,-0.3072 0.70898,-0.2954 0.96894,-0.7799 0.27178,-0.4963 0.27178,-1.1344 z M 405.46494,1259 h -4.25391 v -1.4652 q -1.18164,0.898 -2.1624,1.3707 -0.98076,0.4608 -2.33965,0.4608 -2.19785,0 -3.3913,-1.2643 -1.18165,-1.2644 -1.18165,-3.734 v -8.6378 h 4.27754 v 6.5817 q 0,1.0044 0.0591,1.6779 0.0709,0.6618 0.30722,1.099 0.22451,0.4372 0.67354,0.6381 0.46084,0.2008 1.27617,0.2008 0.54355,0 1.20527,-0.2008 0.66172,-0.2009 1.27617,-0.5909 v -9.4058 h 4.25391 z m 12.30176,-0.1182 q -0.68535,0.1773 -1.45342,0.2718 -0.76806,0.1064 -1.87881,0.1064 -2.48144,0 -3.69853,-1.0044 -1.20528,-1.0044 -1.20528,-3.4386 v -6.2036 h -1.74882 v -2.8832 h 1.74882 v -3.7931 h 4.25391 v 3.7931 h 3.98213 v 2.8832 h -3.98213 v 4.7029 q 0,0.6972 0.0118,1.2171 0.0118,0.5199 0.18906,0.9335 0.16543,0.4136 0.579,0.6617 0.42539,0.2363 1.22891,0.2363 0.33086,0 0.8626,-0.1418 0.54355,-0.1418 0.75625,-0.2599 h 0.35449 z m 18.89619,0 q -0.68535,0.1773 -1.45342,0.2718 -0.76806,0.1064 -1.87881,0.1064 -2.48144,0 -3.69853,-1.0044 -1.20527,-1.0044 -1.20527,-3.4386 v -6.2036 h -1.74883 v -2.8832 h 1.74883 v -3.7931 h 4.2539 v 3.7931 h 3.98213 v 2.8832 h -3.98213 v 4.7029 q 0,0.6972 0.0118,1.2171 0.0118,0.5199 0.18906,0.9335 0.16543,0.4136 0.579,0.6617 0.4254,0.2363 1.22891,0.2363 0.33086,0 0.8626,-0.1418 0.54355,-0.1418 0.75625,-0.2599 h 0.35449 z M 452.33232,1259 h -4.27753 v -6.5817 q 0,-0.8036 -0.0827,-1.5953 -0.0827,-0.8035 -0.28359,-1.1816 -0.23633,-0.4372 -0.69717,-0.6381 -0.44902,-0.2009 -1.26436,-0.2009 -0.579,0 -1.18164,0.1891 -0.59082,0.1891 -1.28799,0.6026 V 1259 h -4.2539 v -18.3863 h 4.2539 v 6.5817 q 1.13438,-0.8862 2.17422,-1.3589 1.05166,-0.4726 2.32784,-0.4726 2.15058,0 3.35585,1.2525 1.21709,1.2525 1.21709,3.7458 z m 16.78018,-5.8491 h -9.73672 q 0.0945,1.5597 1.18164,2.3869 1.09893,0.8271 3.22588,0.8271 1.34707,0 2.61143,-0.4844 1.26435,-0.4845 1.99697,-1.0399 h 0.47266 v 3.415 q -1.4416,0.579 -2.71778,0.8389 -1.27617,0.26 -2.82412,0.26 -3.99394,0 -6.1209,-1.7961 -2.12695,-1.7961 -2.12695,-5.1165 0,-3.285 2.00879,-5.1992 2.02061,-1.9261 5.53008,-1.9261 3.23769,0 4.86836,1.6425 1.63066,1.6306 1.63066,4.7029 z m -4.23027,-2.4933 q -0.0354,-1.3352 -0.66172,-2.0088 -0.62627,-0.6735 -1.94971,-0.6735 -1.2289,0 -2.0206,0.6381 -0.7917,0.6381 -0.88623,2.0442 z M 485.24278,1259 h -4.27754 v -6.5817 q 0,-0.8036 -0.0827,-1.5953 -0.0827,-0.8035 -0.28359,-1.1816 -0.23633,-0.4372 -0.69717,-0.6381 -0.44902,-0.2009 -1.26435,-0.2009 -0.57901,0 -1.18164,0.1891 -0.59082,0.1891 -1.28799,0.6026 V 1259 h -4.25391 v -13.2698 h 4.25391 v 1.4652 q 1.13437,-0.8862 2.17422,-1.3589 1.05166,-0.4726 2.32783,-0.4726 2.15059,0 3.35586,1.2525 1.21709,1.2525 1.21709,3.7458 z m 8.00059,0 h -4.13575 v -4.6438 h 4.13575 z m 8.46054,0 h -4.13574 v -4.6438 h 4.13574 z m 8.46055,0 h -4.13574 v -4.6438 h 4.13574 z" id="TXT_CH01_P05_L006" class="speech" style="font-weight:790;font-size:24.2px;font-family:'Noto Sans', 'DejaVu Sans', sans-serif;letter-spacing:-0.2px;fill:#223454" aria-label="But then…"/>
+  </g>
+  <!-- F04, energetic author impact: clear genre shift from warm memory to storm. -->
+  
+  <!-- F05, city bends and the evacuation begins. Mika's terrified face stays clear. -->
+  
+  <!-- F06, Mika is sad. An amber speech bubble with subtle violet trim, not a thought balloon. -->
+  
+  <!-- F07, emotional question: preserve the protagonist's eyes and outstretched hands. -->
+  
+</svg>

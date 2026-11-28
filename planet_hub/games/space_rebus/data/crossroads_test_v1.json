@@ -1,0 +1,577 @@
+{
+  "ru": {
+    "answer": "ПЕРЕКРЁСТОК МИРОВ",
+    "hint": "Как называется место, где соединяются миры?",
+    "required": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pieces": [
+      {
+        "type": "object",
+        "label": "ПЕРЕЦ",
+        "value": "ПЕРЕЦ",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/pepper.svg",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−Ц",
+        "value": "Ц",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "object",
+        "label": "КРЕСТ",
+        "value": "КРЕСТ",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/cross.svg",
+        "op": "add"
+      },
+      {
+        "type": "replace",
+        "label": "Е → Ё",
+        "value": "Ё",
+        "from": "Е",
+        "where": "last",
+        "asset": "",
+        "op": "replace"
+      },
+      {
+        "type": "object",
+        "label": "ОКНО",
+        "value": "ОКНО",
+        "asset": "res://learning/assets/learning_objects/window.webp",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−НО",
+        "value": "НО",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "object",
+        "label": "МИР",
+        "value": " МИР",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/earth.svg",
+        "op": "add"
+      },
+      {
+        "type": "add",
+        "label": "+ОВ",
+        "value": "ОВ",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "ЛУНА",
+        "value": "ЛУНА",
+        "asset": "res://learning/assets/learning_objects/moon.webp",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−Р",
+        "value": "Р",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "object",
+        "label": "КОТ",
+        "value": "КОТ",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/cat.svg",
+        "op": "add"
+      }
+    ],
+    "id": "crossroads_test_ru"
+  },
+  "en": {
+    "answer": "CROSSROADS OF WORLDS",
+    "hint": "What is the place where worlds meet called?",
+    "required": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pieces": [
+      {
+        "type": "object",
+        "label": "CROSS",
+        "value": "CROSS",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/cross.svg",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "TOAD",
+        "value": "TOAD",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/toad.svg",
+        "op": "add"
+      },
+      {
+        "type": "replace",
+        "label": "T → R",
+        "value": "R",
+        "from": "T",
+        "where": "last",
+        "asset": "",
+        "op": "replace"
+      },
+      {
+        "type": "add",
+        "label": "+S",
+        "value": "S",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "OFF",
+        "value": " OFF",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/off.svg",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−F",
+        "value": "F",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "object",
+        "label": "WORLD",
+        "value": " WORLD",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/earth.svg",
+        "op": "add"
+      },
+      {
+        "type": "add",
+        "label": "+S",
+        "value": "S",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "MOON",
+        "value": "MOON",
+        "asset": "res://learning/assets/learning_objects/moon.webp",
+        "op": "add"
+      },
+      {
+        "type": "replace",
+        "label": "O → A",
+        "value": "A",
+        "from": "O",
+        "where": "last",
+        "asset": "",
+        "op": "replace"
+      },
+      {
+        "type": "object",
+        "label": "STAR",
+        "value": "STAR",
+        "asset": "res://learning/assets/learning_objects/star.webp",
+        "op": "add"
+      }
+    ],
+    "id": "crossroads_test_en"
+  },
+  "pt": {
+    "answer": "ENCRUZILHADA DE MUNDOS",
+    "hint": "Como se chama o lugar onde os mundos se encontram?",
+    "required": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pieces": [
+      {
+        "type": "text",
+        "label": "EN",
+        "value": "EN",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "CRUZ",
+        "value": "CRUZ",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/cross.svg",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "ILHA",
+        "value": "ILHA",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/island.svg",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "DADO",
+        "value": "DADO",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/dice.svg",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−DO",
+        "value": "DO",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "text",
+        "label": "DE",
+        "value": " DE",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "MUNDO",
+        "value": " MUNDO",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/earth.svg",
+        "op": "add"
+      },
+      {
+        "type": "add",
+        "label": "+S",
+        "value": "S",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "LUA",
+        "value": "LUA",
+        "asset": "res://learning/assets/learning_objects/moon.webp",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−A",
+        "value": "A",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "object",
+        "label": "SOL",
+        "value": "SOL",
+        "asset": "res://learning/assets/learning_objects/sun.webp",
+        "op": "add"
+      }
+    ],
+    "id": "crossroads_test_pt"
+  },
+  "es": {
+    "answer": "CRUCE DE MUNDOS",
+    "hint": "¿Cómo se llama el lugar donde se encuentran los mundos?",
+    "required": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "pieces": [
+      {
+        "type": "object",
+        "label": "CRUZ",
+        "value": "CRUZ",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/cross.svg",
+        "op": "add"
+      },
+      {
+        "type": "replace",
+        "label": "Z → C",
+        "value": "C",
+        "from": "Z",
+        "where": "last",
+        "asset": "",
+        "op": "replace"
+      },
+      {
+        "type": "add",
+        "label": "+E",
+        "value": "E",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "DEDO",
+        "value": " DEDO",
+        "asset": "res://learning/assets/learning_objects/finger.webp",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−DO",
+        "value": "DO",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "object",
+        "label": "MUNDO",
+        "value": " MUNDO",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/earth.svg",
+        "op": "add"
+      },
+      {
+        "type": "add",
+        "label": "+S",
+        "value": "S",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "LUNA",
+        "value": "LUNA",
+        "asset": "res://learning/assets/learning_objects/moon.webp",
+        "op": "add"
+      },
+      {
+        "type": "add",
+        "label": "+A",
+        "value": "A",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "SOL",
+        "value": "SOL",
+        "asset": "res://learning/assets/learning_objects/sun.webp",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−Z",
+        "value": "Z",
+        "asset": "",
+        "op": "remove"
+      }
+    ],
+    "id": "crossroads_test_es"
+  },
+  "fr": {
+    "answer": "CARREFOUR DES MONDES",
+    "hint": "Comment s'appelle le lieu où les mondes se rencontrent ?",
+    "required": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pieces": [
+      {
+        "type": "object",
+        "label": "CAR",
+        "value": "CAR",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/coach.svg",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "REINE",
+        "value": "REINE",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/queen.svg",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−INE",
+        "value": "INE",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "object",
+        "label": "FOUR",
+        "value": "FOUR",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/oven.svg",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "DÉS",
+        "value": " DÉS",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/dice.svg",
+        "op": "add"
+      },
+      {
+        "type": "replace",
+        "label": "É → E",
+        "value": "E",
+        "from": "É",
+        "where": "last",
+        "asset": "",
+        "op": "replace"
+      },
+      {
+        "type": "object",
+        "label": "MONDE",
+        "value": " MONDE",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/earth.svg",
+        "op": "add"
+      },
+      {
+        "type": "add",
+        "label": "+S",
+        "value": "S",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "LUNE",
+        "value": "LUNE",
+        "asset": "res://learning/assets/learning_objects/moon.webp",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−RE",
+        "value": "RE",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "object",
+        "label": "CHAT",
+        "value": "CHAT",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/cat.svg",
+        "op": "add"
+      }
+    ],
+    "id": "crossroads_test_fr"
+  },
+  "de": {
+    "answer": "KREUZUNG DER WELTEN",
+    "hint": "Wie heißt der Ort, an dem die Welten zusammentreffen?",
+    "required": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pieces": [
+      {
+        "type": "object",
+        "label": "KREUZ",
+        "value": "KREUZ",
+        "asset": "res://planet_hub/games/space_rebus/assets/crossroads_test/cross.svg",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "JUNGE",
+        "value": "JUNGE",
+        "asset": "res://learning/assets/characters/boy/boy_down_1.png",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−E",
+        "value": "E",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "replace",
+        "label": "J → ∅",
+        "value": "",
+        "from": "J",
+        "where": "last",
+        "asset": "",
+        "op": "replace"
+      },
+      {
+        "type": "text",
+        "label": "DER",
+        "value": " DER",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "WELT",
+        "value": " WELT",
+        "asset": "res://planet_hub/games/space_rebus/assets/icons/earth.svg",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "ENTE",
+        "value": "ENTE",
+        "asset": "res://learning/assets/animal_habitat/animals/farm_duck.webp",
+        "op": "add"
+      },
+      {
+        "type": "remove",
+        "label": "−TE",
+        "value": "TE",
+        "asset": "",
+        "op": "remove"
+      },
+      {
+        "type": "object",
+        "label": "MOND",
+        "value": "MOND",
+        "asset": "res://learning/assets/learning_objects/moon.webp",
+        "op": "add"
+      },
+      {
+        "type": "add",
+        "label": "+ER",
+        "value": "ER",
+        "asset": "",
+        "op": "add"
+      },
+      {
+        "type": "object",
+        "label": "STERN",
+        "value": "STERN",
+        "asset": "res://learning/assets/learning_objects/star.webp",
+        "op": "add"
+      }
+    ],
+    "id": "crossroads_test_de"
+  }
+}

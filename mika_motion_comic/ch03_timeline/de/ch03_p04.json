@@ -22,13 +22,13 @@
     "p34_liquid_phase": [
       0.029,
       0.257,
-      0.942,
+      0.465,
       0.184
     ],
     "p34_crystal_phase": [
-      0.029,
+      0.506,
       0.257,
-      0.942,
+      0.465,
       0.184
     ],
     "p34_phase_cavern": [
@@ -128,10 +128,10 @@
       "audio_duration_s": 7.967,
       "camera_target": [
         0.255,
-        0.347,
-        0.165
+        0.348,
+        0.18
       ],
-      "transition_before_s": 0.4,
+      "transition_before_s": 0.42,
       "transition_style": "cut",
       "camera_visible_lead_s": 0.12,
       "transition_sfx_path": "",
@@ -142,19 +142,19 @@
     {
       "line_id": "CH03_P04_L005",
       "frame_id": "CH03_P04_F03",
-      "panel_id": "p34_crystal_phase",
+      "panel_id": "p34_liquid_phase",
       "speaker_id": "CHR_028",
       "kind": "dialogue",
       "spoken_text": "Im Laufe der Zeit werden wir dichter und nehmen eine flüssige oder geleeartige Form an. Und am Ende des Lebens kristallisieren wir aus.",
       "audio_path": "res://mika_motion_comic/ch03_clips/de/CH03_P04_L005_de.mp3",
       "audio_duration_s": 8.908,
       "camera_target": [
-        0.735,
+        0.255,
         0.348,
-        0.165
+        0.18
       ],
-      "transition_before_s": 0.4,
-      "transition_style": "cut",
+      "transition_before_s": 0.0,
+      "transition_style": "hold",
       "camera_visible_lead_s": 0.12,
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
@@ -164,18 +164,18 @@
     {
       "line_id": "CH03_P04_L006",
       "frame_id": "CH03_P04_F04",
-      "panel_id": "p34_phase_cavern",
+      "panel_id": "p34_crystal_phase",
       "speaker_id": "CHR_028",
       "kind": "dialogue",
       "spoken_text": "Einer unserer Theorien zufolge stammen wir von uralten kosmischen Kristallen ab, die man sogar auf Asteroiden findet.",
       "audio_path": "res://mika_motion_comic/ch03_clips/de/CH03_P04_L006_de.mp3",
       "audio_duration_s": 7.236,
       "camera_target": [
-        0.49,
-        0.545,
+        0.735,
+        0.348,
         0.18
       ],
-      "transition_before_s": 0.4,
+      "transition_before_s": 0.42,
       "transition_style": "cut",
       "camera_visible_lead_s": 0.12,
       "transition_sfx_path": "",
@@ -193,12 +193,12 @@
       "audio_path": "res://mika_motion_comic/ch03_clips/de/CH03_P04_L007_de.mp3",
       "audio_duration_s": 10.371,
       "camera_target": [
-        0.5,
-        0.545,
+        0.495,
+        0.55,
         0.18
       ],
-      "transition_before_s": 0.25,
-      "transition_style": "pan",
+      "transition_before_s": 0.42,
+      "transition_style": "cut",
       "camera_visible_lead_s": 0.12,
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
@@ -215,12 +215,12 @@
       "audio_path": "res://mika_motion_comic/ch03_clips/de/CH03_P04_L008_de.mp3",
       "audio_duration_s": 3.866,
       "camera_target": [
-        0.5,
-        0.535,
+        0.495,
+        0.55,
         0.18
       ],
-      "transition_before_s": 0.25,
-      "transition_style": "pan",
+      "transition_before_s": 0.0,
+      "transition_style": "hold",
       "camera_visible_lead_s": 0.12,
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",

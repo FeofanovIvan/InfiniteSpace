@@ -1,4 +1,5 @@
 extends "res://mika_motion_comic/scripts/ch01_modular_bridge_core.gd"
+
 ## CH07 P03: reuse the shared camera-first / independent MP3 sequencer.
 ## Whole-page camera, no panel masking, no parallel timing clock.
 func _page_number() -> int:
@@ -19,12 +20,7 @@ func _load_locale() -> void:
             _data = parsed
             _all_lines = parsed.get("lines", [])
     var pic: String = str(_data.get("image_path", ""))
-    if not pic.is_empty() and ResourceLoader.exists(pic):
-        _texture = ResourceLoader.load(pic) as Texture2D
-    if _texture == null and not pic.is_empty() and FileAccess.file_exists(pic):
-        var image: Image = Image.new()
-        if image.load_webp_from_buffer(FileAccess.get_file_as_bytes(pic)) == OK:
-            _texture = ImageTexture.create_from_image(image)
+    _texture = MIKA_ADAPTIVE_PILOT.base_from_legacy(pic)
     if _all_lines.is_empty() or _texture == null:
         push_error("CH07 P03: missing locale resources: " + wanted)
         _all_lines.clear()

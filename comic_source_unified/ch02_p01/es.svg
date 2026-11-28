@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="3508" viewBox="0 0 1447 2047" xml:lang="es">
+<title>MIKA CH02 P01 · NEBULA · Español</title>
+<desc>Прозрачный векторный слой над исходной страницей, с технологическим ИИ-инфоокном Баббла и эмоциональными репликами.</desc>
+<defs>
+  <filter id="shadow" x="-20%" y="-25%" width="150%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="b"/><feOffset in="b" dx="2.8" dy="4.2" result="o"/><feComponentTransfer in="o" result="a"><feFuncA type="linear" slope=".49"/></feComponentTransfer><feMerge><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFF5"/><stop offset="1" stop-color="#FFF0C8"/></linearGradient>
+  <linearGradient id="author" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFB" stop-opacity=".97"/><stop offset="1" stop-color="#E3F9FF" stop-opacity=".97"/></linearGradient>
+  <linearGradient id="ai" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#082B50" stop-opacity=".94"/><stop offset=".54" stop-color="#132647" stop-opacity=".93"/><stop offset="1" stop-color="#251B53" stop-opacity=".95"/></linearGradient>
+  <linearGradient id="fungus" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF6F6" stop-opacity=".98"/><stop offset="1" stop-color="#F4DFFF" stop-opacity=".98"/></linearGradient>
+  <linearGradient id="hello" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E7FFF9" stop-opacity=".98"/><stop offset="1" stop-color="#FFF4CC" stop-opacity=".98"/></linearGradient>
+  <style><![CDATA[
+    .txt{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:750;letter-spacing:-.23px;fill:#263354}
+    .caption{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:760;fill:#2C3B54;letter-spacing:-.17px}
+    .hud{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:700;fill:#E6FFFC;letter-spacing:-.05px}
+    .hudlabel{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:760;fill:#FFCD7E;letter-spacing:.36px}
+    .sound{font-family:'Noto Sans','DejaVu Sans',sans-serif;font-weight:900;letter-spacing:2px}
+  ]]></style>
+</defs>
+<g id="CH02_P01_L001" data-frame="CH02_P01_F01" data-speaker-id="CHR_014" data-kind="connected_ai_information" filter="url(#shadow)">
+  <rect x="343" y="41" width="479" height="309" rx="22" fill="url(#ai)" stroke="#70E6F2" stroke-width="3.7"/>
+  <path d="M365 80 h75 M760 80 h40 M365 332 h54 M771 332 h28" stroke="#FCAD52" stroke-width="5" stroke-linecap="round"/>
+  <path d="M371 89 H798" stroke="#5FD5E9" stroke-opacity=".4" stroke-width="1.8"/>
+  <path d="M359 124 h14 v16 h-14 M808 124 h-14 v16 h14" fill="none" stroke="#69D9EE" stroke-width="2.5"/>
+  <circle cx="788" cy="65" r="8" fill="#68F0E4"/><circle cx="768" cy="65" r="5" fill="#FFB75E"/>
+  <text id="TXT_CH02_P01_L001_HEAD" x="369" y="72" class="hudlabel" font-size="16.7">BUBBLE · INFORME DE IA</text>
+  <text id="TXT_CH02_P01_L001_GALAXY_LABEL" x="369" y="114" class="hudlabel" font-size="14.4">GALAXIA</text>
+  <text id="TXT_CH02_P01_L001_GALAXY_1" x="369" y="141" class="hud" font-size="21.3" font-weight="850" fill="#98F5FF">GRAN NUBE</text>
+  <text id="TXT_CH02_P01_L001_GALAXY_2" x="369" y="165" class="hud" font-size="21.3" font-weight="850" fill="#98F5FF">DE MAGALLANES</text>
+  <text id="TXT_CH02_P01_L001_LIFE_LABEL" x="369" y="190" class="hudlabel" font-size="14.1">VIDA INTELIGENTE DOMINANTE</text>
+  <text id="TXT_CH02_P01_L001_LIFE" x="369" y="215" class="hud" font-size="18.5">COLONIAS DE HONGOS</text>
+  <text id="TXT_CH02_P01_L001_WORLD_LABEL" x="369" y="240" class="hudlabel" font-size="14.1">MUNDO CENTRAL</text>
+  <text id="TXT_CH02_P01_L001_WORLD" x="625" y="240" class="hud" font-size="19.0" fill="#8AF3E5">TALOSE</text>
+  <text id="TXT_CH02_P01_L001_POP_LABEL" x="369" y="265" class="hudlabel" font-size="14.1">POBLACIÓN</text>
+  <text id="TXT_CH02_P01_L001_POP" x="515" y="265" class="hud" font-size="18.5">≈ 28.400 COLONIAS</text>
+  <path d="M369 278 H794" stroke="#78DCEC" stroke-width="1.7" stroke-opacity=".64"/>
+  <text id="TXT_CH02_P01_L001_NOTE_1" x="369" y="300" class="hud" font-size="14.8" fill="#BEEAF6">1 colonia = 1 conciencia;</text>
+  <text id="TXT_CH02_P01_L001_NOTE_2" x="369" y="321" class="hud" font-size="14.8" fill="#BEEAF6">no se cuentan los cuerpos.</text>
+  <path d="M343 311 Q295 352 287 400" fill="none" stroke="#75DBED" stroke-width="3" stroke-dasharray="9 7" opacity=".75"/>
+  <circle cx="288" cy="401" r="6" fill="#FFBE64"/>
+</g>
+<g id="CH02_P01_L002" data-frame="CH02_P01_F01" data-speaker-id="CHR_001" data-kind="speech" filter="url(#shadow)"><path d="M269 448 L254 376 L309 448 Z" fill="url(#paper)" stroke="#455171" stroke-width="3.6" stroke-linejoin="round"/>
+    <rect x="60" y="448" width="394" height="116" rx="24" fill="url(#paper)" stroke="#455171" stroke-width="3.5"/>
+    <path d="M90 463 h76" stroke="#E99D43" stroke-width="4" stroke-linecap="round"/><text id="TXT_CH02_P01_L002" class="txt" font-size="20.5"><tspan x="89" y="488">¡Creo que deberíamos</tspan><tspan x="89" y="520.4" fill="#9658A4">echar un vistazo!</tspan></text></g>
+<g id="CH02_P01_L003" data-frame="CH02_P01_F02" data-speaker-id="CHR_015" data-kind="speech" filter="url(#shadow)"><path d="M1213 405 L1273 345 L1253 405 Z" fill="url(#paper)" stroke="#7C598B" stroke-width="3.6" stroke-linejoin="round"/>
+    <rect x="1074" y="405" width="328" height="177" rx="24" fill="url(#paper)" stroke="#7C598B" stroke-width="3.5"/>
+    <path d="M1104 420 h76" stroke="#DE79BA" stroke-width="4" stroke-linecap="round"/><text id="TXT_CH02_P01_L003" class="txt" font-size="16.4"><tspan x="1103" y="446">¿Yo? Me quedo</tspan><tspan x="1103" y="479.2">en la nave, ¡gracias!</tspan><tspan x="1103" y="512.4">¡Ni loco pongo un pie</tspan><tspan x="1103" y="545.6" fill="#A54D87">en ese hongo gigante!</tspan></text></g>
+<g id="CH02_P01_L004" data-frame="CH02_P01_F03" data-speaker-id="CHR_004" data-kind="narration" filter="url(#shadow)"><rect x="57" y="648" width="729" height="119" rx="19" fill="url(#author)" stroke="#3D5375" stroke-width="3.2"/><path d="M64 665 V750" stroke="#EEA64C" stroke-width="8" stroke-linecap="round"/><path d="M88 661 h93" stroke="#39C5DF" stroke-width="4.2" stroke-linecap="round"/><text id="TXT_CH02_P01_L004" class="caption" font-size="18.6"><tspan x="90" y="691" fill="#9557AB">TALOSE · CIUDAD CENTRAL</tspan><tspan x="90" y="722.5">Aquí las calles y casas no se construyen: crecen.</tspan><tspan x="90" y="754" fill="#356A83">Toda la ciudad parece un ser vivo.</tspan></text></g>
+<g id="CH02_P01_L005" data-frame="CH02_P01_F04" data-speaker-id="CHR_004" data-kind="narration" filter="url(#shadow)"><rect x="1040" y="643" width="355" height="141" rx="19" fill="url(#author)" stroke="#3D5375" stroke-width="3.2"/><path d="M1047 660 V767" stroke="#BA7BD5" stroke-width="8" stroke-linecap="round"/><path d="M1071 656 h93" stroke="#39C5DF" stroke-width="4.2" stroke-linecap="round"/><text id="TXT_CH02_P01_L005" class="caption" font-size="16.9"><tspan x="1073" y="682">Mika recorrió las calles</tspan><tspan x="1073" y="708">vivas sin encontrar a nadie…</tspan><tspan x="1073" y="734">Y entonces oyó</tspan><tspan x="1073" y="760" fill="#A0549A">un ruido muy extraño.</tspan></text></g>
+<g id="SFX_CH02_P01_F04_HISS" data-kind="environment_sfx" filter="url(#shadow)"><path d="M1045 812 Q1170 782 1367 822 L1345 857 Q1173 829 1048 867 Z" fill="#3A174E" fill-opacity=".77" stroke="#E1A0FA" stroke-width="3" stroke-dasharray="8 5"/><text id="TXT_SFX_CH02_P01_F04_HISS" x="1080" y="846" class="sound" font-size="21.5" fill="#FCE5FF" transform="rotate(-2 1080 846)">SH-SH-SH…</text></g>
+<g id="CH02_P01_L006" data-frame="CH02_P01_F05" data-speaker-id="CHR_022" data-kind="alien_hissing_sfx" filter="url(#shadow)">
+  <ellipse cx="940" cy="1362" rx="148" ry="34" fill="url(#fungus)" stroke="#9B69C3" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="1043" cy="1413" r="8" fill="url(#fungus)" stroke="#9B69C3" stroke-width="2.5"/>
+  <circle cx="1043" cy="1432" r="4.8" fill="url(#fungus)" stroke="#9B69C3" stroke-width="2"/>
+  <text id="TXT_CH02_P01_L006" class="txt" font-size="22"><tspan x="838" y="1370" fill="#8959A0">Shhh…</tspan></text></g>
+<g id="CH02_P01_L007" data-frame="CH02_P01_F05" data-speaker-id="CHR_001" data-kind="speech" filter="url(#shadow)"><path d="M510 1506 L440 1661 L550 1506 Z" fill="url(#paper)" stroke="#455171" stroke-width="3.6" stroke-linejoin="round"/>
+    <rect x="435" y="1423" width="285" height="83" rx="24" fill="url(#paper)" stroke="#455171" stroke-width="3.5"/>
+    <path d="M465 1438 h76" stroke="#EAAA46" stroke-width="4" stroke-linecap="round"/><text id="TXT_CH02_P01_L007" class="txt" font-size="22"><tspan x="464" y="1476">¿Quién eres?</tspan></text></g>
+<g id="CH02_P01_L009" data-frame="CH02_P01_F05" data-speaker-id="CHR_022" data-kind="alien_hissing_sfx" filter="url(#shadow)">
+  <ellipse cx="1225" cy="1507" rx="144" ry="33" fill="url(#fungus)" stroke="#C47BCE" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="1160" cy="1557" r="8" fill="url(#fungus)" stroke="#C47BCE" stroke-width="2.5"/>
+  <circle cx="1160" cy="1576" r="4.8" fill="url(#fungus)" stroke="#C47BCE" stroke-width="2"/>
+  <text id="TXT_CH02_P01_L009" class="txt" font-size="18.9"><tspan x="1109" y="1515" fill="#8959A0">Jrrr-shhh…</tspan></text></g>
+<g id="CH02_P01_L010" data-frame="CH02_P01_F05" data-speaker-id="CHR_001" data-kind="speech" filter="url(#shadow)"><path d="M522 1661 L470 1726 L562 1661 Z" fill="url(#paper)" stroke="#455171" stroke-width="3.6" stroke-linejoin="round"/>
+    <rect x="460" y="1551" width="448" height="110" rx="24" fill="url(#paper)" stroke="#455171" stroke-width="3.5"/>
+    <path d="M490 1566 h76" stroke="#F3A23D" stroke-width="4" stroke-linecap="round"/><text id="TXT_CH02_P01_L010" class="txt" font-size="20.6"><tspan x="489" y="1595">¡Espera! Voy a ajustar</tspan><tspan x="489" y="1627.7" fill="#7A5CB0">el simulador.</tspan></text></g>
+<g id="CH02_P01_L011" data-frame="CH02_P01_F05" data-speaker-id="CHR_022" data-kind="alien_hissing_sfx" filter="url(#shadow)">
+  <ellipse cx="1138" cy="1801.5" rx="84" ry="28.5" fill="url(#fungus)" stroke="#5EBEBF" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="1158" cy="1847" r="8" fill="url(#fungus)" stroke="#5EBEBF" stroke-width="2.5"/>
+  <circle cx="1158" cy="1866" r="4.8" fill="url(#fungus)" stroke="#5EBEBF" stroke-width="2"/>
+  <text id="TXT_CH02_P01_L011" class="txt" font-size="18"><tspan x="1081" y="1809.5" fill="#8959A0">Shh…</tspan></text></g>
+<g id="UI_CH02_P01_F05_TRANSLATOR" data-kind="localizable_tech_ui" filter="url(#shadow)"><rect x="1165" y="1841" width="232" height="34" rx="9" fill="#0C3950" fill-opacity=".97" stroke="#61E3E7" stroke-width="2.2"/><circle cx="1181" cy="1858" r="5.5" fill="#69E6D0"/><text id="TXT_UI_CH02_P01_F05_TRANSLATOR" x="1192" y="1863" class="hud" font-size="13.4" fill="#CBFFEA">SIMULADOR · CONECTADO</text></g>
+<g id="CH02_P01_L008" data-frame="CH02_P01_F05" data-speaker-id="CHR_022" data-kind="speech" filter="url(#shadow)"><path d="M1204 1892 L1144 1811 L1244 1892 Z" fill="url(#hello)" stroke="#418F9E" stroke-width="3.6" stroke-linejoin="round"/>
+    <rect x="1171" y="1892" width="226" height="83" rx="24" fill="url(#hello)" stroke="#418F9E" stroke-width="3.5"/>
+    <path d="M1201 1907 h76" stroke="#5ED4BA" stroke-width="4" stroke-linecap="round"/><text id="TXT_CH02_P01_L008" class="txt" font-size="28"><tspan x="1200" y="1946" fill="#277D8B">¡Hola!</tspan></text></g>
+</svg>

@@ -176,7 +176,7 @@
       "kind": "dialogue",
       "spoken_text": "Freut mich, Sie kennenzulernen, Kollege!",
       "audio_path": "res://mika_motion_comic/ch04_clips/de/CH04_P05_L006_de.mp3",
-      "audio_duration_s": 2.769,
+      "audio_duration_s": 2.847,
       "camera_target": [
         0.188,
         0.379,
@@ -188,7 +188,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "dffd54eb7504484695d06f3adb65e156a379d651aa316e1cb279f30663d8db33"
+      "sha256": "99a2d42844c6746a5dbfabd4467d29f144ed3e979b0da208176b4f9ddc017daa"
     },
     {
       "line_id": "CH04_P05_L007",
@@ -264,7 +264,7 @@
       "kind": "dialogue",
       "spoken_text": "Bei Ausgrabungen fanden wir Spuren eines uralten Volkes. Offenbar konnte es die Schwerkraft beherrschen!",
       "audio_path": "res://mika_motion_comic/ch04_clips/de/CH04_P05_L010_de.mp3",
-      "audio_duration_s": 7.001,
+      "audio_duration_s": 6.531,
       "camera_target": [
         0.79,
         0.804,
@@ -276,7 +276,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "ce972caa71635cbcbdec64e7b733b5bf06e40d5d3db45d0bd7799a88b817d9f8"
+      "sha256": "e0bc3eb2580e1da1d1c18d7c58b056e7d4c1c2e79362b47d979aba0783c57890"
     },
     {
       "line_id": "CH04_P05_L011",
@@ -286,7 +286,7 @@
       "kind": "dialogue",
       "spoken_text": "Vielleicht hilft dir sein Wissen, das Geheimnis des Sturms zu lösen, Mika.",
       "audio_path": "res://mika_motion_comic/ch04_clips/de/CH04_P05_L011_de.mp3",
-      "audio_duration_s": 4.441,
+      "audio_duration_s": 4.049,
       "camera_target": [
         0.766,
         0.84,
@@ -298,7 +298,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "e24a0a0394a64adaab9ae6fdf0395c5c28494f3b06fcb06d0395b055ccb18df3"
+      "sha256": "1bd8b2758b56e9fa7bcaae690ef4e4f85ff11996d4939a6a62cafc827f3a6d38"
     },
     {
       "line_id": "CH04_P05_L012",

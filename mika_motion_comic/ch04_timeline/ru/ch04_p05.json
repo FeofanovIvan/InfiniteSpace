@@ -176,7 +176,7 @@
       "kind": "dialogue",
       "spoken_text": "Рад познакомиться, коллега!",
       "audio_path": "res://mika_motion_comic/ch04_clips/ru/CH04_P05_L006_ru.mp3",
-      "audio_duration_s": 2.038,
+      "audio_duration_s": 2.508,
       "camera_target": [
         0.188,
         0.379,
@@ -188,7 +188,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "fa02aa0f0d885ffabae427626018feb8d322188e819b200d923562829f7ae179"
+      "sha256": "1f599ad5351240278f8ce22a340b42730bf41153d389085b7bc65050312104a5"
     },
     {
       "line_id": "CH04_P05_L007",
@@ -264,7 +264,7 @@
       "kind": "dialogue",
       "spoken_text": "На раскопках мы обнаружили следы древней расы. Похоже, она умела управлять гравитацией!",
       "audio_path": "res://mika_motion_comic/ch04_clips/ru/CH04_P05_L010_ru.mp3",
-      "audio_duration_s": 6.426,
+      "audio_duration_s": 6.034,
       "camera_target": [
         0.79,
         0.804,
@@ -276,7 +276,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "7385f04132bc993dfb1f434b1df0dea62dd2ffcb8107c6431dab05be113475e2"
+      "sha256": "e86cff7ed60e0e1af45c5a8235ee8e3ddcd7232a61d6a239d03a2940259962ec"
     },
     {
       "line_id": "CH04_P05_L011",
@@ -298,7 +298,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "fbbb6e02f6d9a63af46fca2f23fcfc395fea3b21cb0cc35053c212df7d82e68b"
+      "sha256": "400b7eea703de9f9a0805d5b8b5051e93c34c6075f2fa5c64d13a1fda20b5879"
     },
     {
       "line_id": "CH04_P05_L012",

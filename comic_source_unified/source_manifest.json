@@ -1,0 +1,1262 @@
+[
+  {
+    "page": "ch01_p01",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch01_p01_full.jpg",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P01_NEBULA_Six_Languages_SVG_PNG_v3.zip!MIKA_CH01_P01_NEBULA_6LANG_v3/chapter_01/page_01/overlays/CH01_P01_ru.svg",
+        "sha256": "bdef24e2ee63318643227625a8e3f77648dfcb7ba77d56ec1456be6ed4334eb1"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P01_NEBULA_Six_Languages_SVG_PNG_v3.zip!MIKA_CH01_P01_NEBULA_6LANG_v3/chapter_01/page_01/overlays/CH01_P01_en.svg",
+        "sha256": "f54bac0a7ec796a2da6aec2722ce2d2523833a9df2a042bb161eed8822e7f9a9"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P01_NEBULA_Six_Languages_SVG_PNG_v3.zip!MIKA_CH01_P01_NEBULA_6LANG_v3/chapter_01/page_01/overlays/CH01_P01_pt_BR.svg",
+        "sha256": "e1f7740dd429de8e2e1e14a7692c5c8d26f4264506c8f6f8742cddc978f0ac4b"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P01_NEBULA_Six_Languages_SVG_PNG_v3.zip!MIKA_CH01_P01_NEBULA_6LANG_v3/chapter_01/page_01/overlays/CH01_P01_es.svg",
+        "sha256": "1b0b95404be1e323f644d9633135acd67bcfc813f6367725721715ba2c374872"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P01_NEBULA_Six_Languages_SVG_PNG_v3.zip!MIKA_CH01_P01_NEBULA_6LANG_v3/chapter_01/page_01/overlays/CH01_P01_fr.svg",
+        "sha256": "83ea7b198be1a62f87a0a526166a363e38d439dd2910586cc004dae5b5b835c2"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P01_NEBULA_Six_Languages_SVG_PNG_v3.zip!MIKA_CH01_P01_NEBULA_6LANG_v3/chapter_01/page_01/overlays/CH01_P01_de.svg",
+        "sha256": "92198ab9a4d82c8ab6bda847f887262e1cffbc0cf9025efdf93ee6f88597b4ee"
+      }
+    ]
+  },
+  {
+    "page": "ch01_p02",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch01_p02_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P02_NEBULA_6LANG_v2 (1).zip!chapter_01/page_02/overlays/CH01_P02_ru.svg",
+        "sha256": "beab15eb2d71a833327c1dd46c4f4b47c4ae1e7f02aa378a2bab05e5f817bc2c"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P02_NEBULA_6LANG_v2 (1).zip!chapter_01/page_02/overlays/CH01_P02_en.svg",
+        "sha256": "cec2409808c334764b514cdedb46386116d472e49f5c62d1cbb4235d1e368edf"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P02_NEBULA_6LANG_v2 (1).zip!chapter_01/page_02/overlays/CH01_P02_pt_BR.svg",
+        "sha256": "c5f38bcd06353e3071248ca998f266b99e9051d8a7def184df509fa657570ee7"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P02_NEBULA_6LANG_v2 (1).zip!chapter_01/page_02/overlays/CH01_P02_es.svg",
+        "sha256": "2d59f60930768002124d501246a5858b9467cb7f8eda21253a0cd08890885699"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P02_NEBULA_6LANG_v2 (1).zip!chapter_01/page_02/overlays/CH01_P02_fr.svg",
+        "sha256": "ba7c8a03778cf310fd70cc0ea4a65580bf30ae4cbca5c54fb98579e6229d60af"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P02_NEBULA_6LANG_v2 (1).zip!chapter_01/page_02/overlays/CH01_P02_de.svg",
+        "sha256": "98ca49718dee2397fb7c32bc3ef67d7673f812bd374c80a3b0d898b1e90a5ad2"
+      }
+    ]
+  },
+  {
+    "page": "ch01_p03",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch01_p03_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P03_NEBULA_6LANG_v3.zip!MIKA_CH01_P03_NEBULA_6LANG_v3/chapter_01/page_03/overlays/CH01_P03_ru.svg",
+        "sha256": "5a50f7b684bad9ccfa96cffef2cbac3fba7ebf1a0af4ceefa4859fb1c3e4098a"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P03_NEBULA_6LANG_v3.zip!MIKA_CH01_P03_NEBULA_6LANG_v3/chapter_01/page_03/overlays/CH01_P03_en.svg",
+        "sha256": "eee0236a7ef1957a568e2f7017d7d09e0a9b0eb78215cd8185b8d3d8705f7a94"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P03_NEBULA_6LANG_v3.zip!MIKA_CH01_P03_NEBULA_6LANG_v3/chapter_01/page_03/overlays/CH01_P03_pt_BR.svg",
+        "sha256": "de740e0005e95d5cad43d5285d1c8c86ebf25b6a9b86248a455255f72660a8bb"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P03_NEBULA_6LANG_v3.zip!MIKA_CH01_P03_NEBULA_6LANG_v3/chapter_01/page_03/overlays/CH01_P03_es.svg",
+        "sha256": "ba24bd53a57a945e9d31193c06f5dad05b7e1e05c49eb2d212025366a5125bf1"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P03_NEBULA_6LANG_v3.zip!MIKA_CH01_P03_NEBULA_6LANG_v3/chapter_01/page_03/overlays/CH01_P03_fr.svg",
+        "sha256": "7b9362937165ce1b80d7136117029b53cf205f34e4ce918c520cc66b2812d122"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P03_NEBULA_6LANG_v3.zip!MIKA_CH01_P03_NEBULA_6LANG_v3/chapter_01/page_03/overlays/CH01_P03_de.svg",
+        "sha256": "2f70bec8fadbf80f0a34798b448e9e0938b2348968abc4cc14a7a1734d57ffaa"
+      }
+    ]
+  },
+  {
+    "page": "ch01_p04",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch01_p04_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P04_NEBULA_6LANG_v4 (1).zip!MIKA_CH01_P04_NEBULA_6LANG_v4/chapter_01/page_04/overlays/CH01_P04_ru.svg",
+        "sha256": "3f308b7b96712144fad30905209eb94601e56f04f39a363848dee6d1981a2327"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P04_NEBULA_6LANG_v4 (1).zip!MIKA_CH01_P04_NEBULA_6LANG_v4/chapter_01/page_04/overlays/CH01_P04_en.svg",
+        "sha256": "d3fe029ef657fc59a755decf07575ed47447ff9bb40e312841adfca3d71e0c11"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P04_NEBULA_6LANG_v4 (1).zip!MIKA_CH01_P04_NEBULA_6LANG_v4/chapter_01/page_04/overlays/CH01_P04_pt_BR.svg",
+        "sha256": "7c809aefa5b394c5602d206e0a390d26c1b92f55e4d1287952788335cb60ca1d"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P04_NEBULA_6LANG_v4 (1).zip!MIKA_CH01_P04_NEBULA_6LANG_v4/chapter_01/page_04/overlays/CH01_P04_es.svg",
+        "sha256": "ba8694677ac22e51ffa6339643cda09d9d67fa87d6789e281682a7447ede60f3"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P04_NEBULA_6LANG_v4 (1).zip!MIKA_CH01_P04_NEBULA_6LANG_v4/chapter_01/page_04/overlays/CH01_P04_fr.svg",
+        "sha256": "2c476f3c1065695a636e6fb75e4ad11fa300c3e0faea9c599c9460c5698600a7"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P04_NEBULA_6LANG_v4 (1).zip!MIKA_CH01_P04_NEBULA_6LANG_v4/chapter_01/page_04/overlays/CH01_P04_de.svg",
+        "sha256": "98af6ea880c22b8f419145d593887e6b63424b25ddf35e7bc2ac112b29173978"
+      }
+    ]
+  },
+  {
+    "page": "ch01_p05",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch01_p05_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P05_NEBULA_6LANG_v5.zip!MIKA_CH01_P05_NEBULA_6LANG_v5/chapter_01/page_05/overlays/CH01_P05_ru.svg",
+        "sha256": "322af5492e5b7825183f13169adc88fe5c09a61495efcfa2e0760b63b026fee6"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P05_NEBULA_6LANG_v5.zip!MIKA_CH01_P05_NEBULA_6LANG_v5/chapter_01/page_05/overlays/CH01_P05_en.svg",
+        "sha256": "424a93702b2f18385d5760594f3a78a2c6d1c48b90d2e948768d85279751848d"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P05_NEBULA_6LANG_v5.zip!MIKA_CH01_P05_NEBULA_6LANG_v5/chapter_01/page_05/overlays/CH01_P05_pt_BR.svg",
+        "sha256": "5341e6fbf7b51fdcad0456a3c2bd77b236c8e3a8cbe0275663a2df864af55a5d"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P05_NEBULA_6LANG_v5.zip!MIKA_CH01_P05_NEBULA_6LANG_v5/chapter_01/page_05/overlays/CH01_P05_es.svg",
+        "sha256": "382eaecb7b1d8b76b3e1c8c971dc7267a9410da45665fe0ca5c45dd83aaafd97"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P05_NEBULA_6LANG_v5.zip!MIKA_CH01_P05_NEBULA_6LANG_v5/chapter_01/page_05/overlays/CH01_P05_fr.svg",
+        "sha256": "c8424b6f82756d721b4f2c0465cc3a3cf3907453c42e0f89377f6b622f42d432"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P05_NEBULA_6LANG_v5.zip!MIKA_CH01_P05_NEBULA_6LANG_v5/chapter_01/page_05/overlays/CH01_P05_de.svg",
+        "sha256": "883bb8b58b8d8d9fe71422891ec311db47649e4a88b65c634020e930307dc640"
+      }
+    ]
+  },
+  {
+    "page": "ch01_p06",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch01_p06_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P06_NEBULA_6LANG_v6.zip!chapter_01/page_06/overlays/CH01_P06_ru.svg",
+        "sha256": "a468e3cc2c4b21f8ca3ae571b902be24cf4293a379f2a81b6395ab84b828c142"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P06_NEBULA_6LANG_v6.zip!chapter_01/page_06/overlays/CH01_P06_en.svg",
+        "sha256": "591827a9cc0ffbecde1576c5a60a2a3c4b2b34463d986aed5a5f7050fb422403"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P06_NEBULA_6LANG_v6.zip!chapter_01/page_06/overlays/CH01_P06_pt_BR.svg",
+        "sha256": "614573de23da586af89a3222009856e60a9655edc46ad071b8a372b446d806ba"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P06_NEBULA_6LANG_v6.zip!chapter_01/page_06/overlays/CH01_P06_es.svg",
+        "sha256": "ad707a65860153b397c59e2b023bcce47943f75725cd900f35fcf8fc92a4d3d8"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P06_NEBULA_6LANG_v6.zip!chapter_01/page_06/overlays/CH01_P06_fr.svg",
+        "sha256": "b1bcd1f5371255d09e53282b9934336d0931fd02cf91e7378394a57fbd9c453a"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P06_NEBULA_6LANG_v6.zip!chapter_01/page_06/overlays/CH01_P06_de.svg",
+        "sha256": "13101e8eb2b84fe07d42733ecb39921d8ec981bd467a74b2f9848e80b87d0210"
+      }
+    ]
+  },
+  {
+    "page": "ch01_p07",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch01_p07_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P07_NEBULA_6LANG_v7.zip!chapter_01/page_07/overlays/CH01_P07_ru.svg",
+        "sha256": "64a4b97a1302f463f0be055b78f52e93d617ac2b47b4fec80ffd5f6de837676d"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P07_NEBULA_6LANG_v7.zip!chapter_01/page_07/overlays/CH01_P07_en.svg",
+        "sha256": "2b2dcbcafb90aad57e1ed54c899c1e82b0ef22dc7a0dee099e3c4f8953b5b7bb"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P07_NEBULA_6LANG_v7.zip!chapter_01/page_07/overlays/CH01_P07_pt_BR.svg",
+        "sha256": "3d7bc34725c3af7bcbbf575ed85933b60f72d099d07febfb330ade7bc2857efb"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P07_NEBULA_6LANG_v7.zip!chapter_01/page_07/overlays/CH01_P07_es.svg",
+        "sha256": "1e626191a38d6622d92597bcb8912736a72299923de56c6ed3202228ed11bbba"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P07_NEBULA_6LANG_v7.zip!chapter_01/page_07/overlays/CH01_P07_fr.svg",
+        "sha256": "dbadb2a0d06027d7d05927c642b5e945a4454122a9f17420c75c6a99fe3034d5"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH01_P07_NEBULA_6LANG_v7.zip!chapter_01/page_07/overlays/CH01_P07_de.svg",
+        "sha256": "a5bd72a0a7cb929aabd4264265fc7debe1c1f896ae9f0c86a84ffafb52a63012"
+      }
+    ]
+  },
+  {
+    "page": "ch02_p01",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch02_p01_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P01_NEBULA_6LANG_v8.zip!MIKA_CH02_P01_NEBULA_6LANG_v8/chapter_02/page_01/overlays/CH02_P01_ru.svg",
+        "sha256": "7f67a90e3c9d695f3e181ff3db24c74d06cc6da80d61fced28239e599b471fc7"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P01_NEBULA_6LANG_v8.zip!MIKA_CH02_P01_NEBULA_6LANG_v8/chapter_02/page_01/overlays/CH02_P01_en.svg",
+        "sha256": "cdd98bb0b01311c5bd11603cfc565477536bf577ed0563a0c9e259ab2ef0bff0"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P01_NEBULA_6LANG_v8.zip!MIKA_CH02_P01_NEBULA_6LANG_v8/chapter_02/page_01/overlays/CH02_P01_pt_BR.svg",
+        "sha256": "fcf3d72ea479961982366628ba71e7d605195ccbd200e94b85a1d06eaff090b6"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P01_NEBULA_6LANG_v8.zip!MIKA_CH02_P01_NEBULA_6LANG_v8/chapter_02/page_01/overlays/CH02_P01_es.svg",
+        "sha256": "5deeb79dd8bc310fab0fb583db4af228547be7727303264237d7169b3245c31d"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P01_NEBULA_6LANG_v8.zip!MIKA_CH02_P01_NEBULA_6LANG_v8/chapter_02/page_01/overlays/CH02_P01_fr.svg",
+        "sha256": "5fb57741020b6e32ecaa4bfbdde67c30c349f04a6c68344ccc5b4db21660798b"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P01_NEBULA_6LANG_v8.zip!MIKA_CH02_P01_NEBULA_6LANG_v8/chapter_02/page_01/overlays/CH02_P01_de.svg",
+        "sha256": "40f943df22989c9bdd7b4eb846abef452422f76ae597d554da3f229a8be355f6"
+      }
+    ]
+  },
+  {
+    "page": "ch02_p02",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch02_p02_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P02_NEBULA_6LANG_v9.zip!MIKA_CH02_P02_NEBULA_6LANG_v9/overlays/svg/CH02_P02_ru.svg",
+        "sha256": "fe36444890c48f29cc2fd4006437d4d683592191e5cdcabe0f23547ff3b44907"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P02_NEBULA_6LANG_v9.zip!MIKA_CH02_P02_NEBULA_6LANG_v9/overlays/svg/CH02_P02_en.svg",
+        "sha256": "0a1b1901869ba31066efa13c10c7c3284fa486480b769bb6746346d1444f91c0"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P02_NEBULA_6LANG_v9.zip!MIKA_CH02_P02_NEBULA_6LANG_v9/overlays/svg/CH02_P02_pt_BR.svg",
+        "sha256": "736918df9d7464aec01f4d2845eca962ce3c99228cf767bb8709f3909426f7ff"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P02_NEBULA_6LANG_v9.zip!MIKA_CH02_P02_NEBULA_6LANG_v9/overlays/svg/CH02_P02_es.svg",
+        "sha256": "5247387f08fffcd6b25b612b3ed989440f3570513415d68ad54c984976465435"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P02_NEBULA_6LANG_v9.zip!MIKA_CH02_P02_NEBULA_6LANG_v9/overlays/svg/CH02_P02_fr.svg",
+        "sha256": "2453cb39a299e9068e8899f53e3cf1e4af36f93681b9ed430c03c94f214b3799"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P02_NEBULA_6LANG_v9.zip!MIKA_CH02_P02_NEBULA_6LANG_v9/overlays/svg/CH02_P02_de.svg",
+        "sha256": "9cf9540133042c2c05c7c362ae1cc4cce992204d9533719c41655355f04ad6a9"
+      }
+    ]
+  },
+  {
+    "page": "ch02_p03",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch02_p03_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P03_NEBULA_6LANG_v10.zip!MIKA_CH02_P03_NEBULA_6LANG_v10/overlays/svg/CH02_P03_ru.svg",
+        "sha256": "a6b45e7151dcc5b4003d2e01dcb192f74ebadbcde08c3c7cfb5120abfbefcbad"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P03_NEBULA_6LANG_v10.zip!MIKA_CH02_P03_NEBULA_6LANG_v10/overlays/svg/CH02_P03_en.svg",
+        "sha256": "f8be3e660f9794feec56cda6eb66eee63ebe304a145df8a7e96ec36d113cc88e"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P03_NEBULA_6LANG_v10.zip!MIKA_CH02_P03_NEBULA_6LANG_v10/overlays/svg/CH02_P03_pt_BR.svg",
+        "sha256": "8630f38739881d550a074b1e3c74f6dd30022a5cd84b4d0b65a8ea8ade2768ad"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P03_NEBULA_6LANG_v10.zip!MIKA_CH02_P03_NEBULA_6LANG_v10/overlays/svg/CH02_P03_es.svg",
+        "sha256": "dafee49b310f4c435a24fb879d1e5ee110a7e37f3b94dec3ffba2829c30014aa"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P03_NEBULA_6LANG_v10.zip!MIKA_CH02_P03_NEBULA_6LANG_v10/overlays/svg/CH02_P03_fr.svg",
+        "sha256": "ddcb172cb032ed3006f227b92d551e5882721a3e83b5c88ef4e2736f25206994"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P03_NEBULA_6LANG_v10.zip!MIKA_CH02_P03_NEBULA_6LANG_v10/overlays/svg/CH02_P03_de.svg",
+        "sha256": "14e61189a001417457b9fdec9ce4c21b3bc6a567aeb5d2b552bc262d48cdce82"
+      }
+    ]
+  },
+  {
+    "page": "ch02_p04",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch02_p04_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P04_NEBULA_6LANG_v11 (1).zip!svg/CH02_P04_ru.svg",
+        "sha256": "0c9fc512bd412e4b801c812f65115cfc5d8ab6bc98c6e4c6e6d3dd65f28a261c"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P04_NEBULA_6LANG_v11 (1).zip!svg/CH02_P04_en.svg",
+        "sha256": "4b75f08b993006496ba41fa012d73baed561dfc43f22ebf4c6be0d841473c1e8"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P04_NEBULA_6LANG_v11 (1).zip!svg/CH02_P04_pt_BR.svg",
+        "sha256": "ddf830edb68a7bcf6756f8743e7cd33aa000f9be00a0bb3adf9676476ca27b2b"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P04_NEBULA_6LANG_v11 (1).zip!svg/CH02_P04_es.svg",
+        "sha256": "af7c651a1aa322caf1707495c817f6ec819f91c9ec273d179bfdc0a6cfa9aac0"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P04_NEBULA_6LANG_v11 (1).zip!svg/CH02_P04_fr.svg",
+        "sha256": "05d2b2fad5d473d23d75d04ab7cbf17f2aa0ab04c296a4ba6d4acc7c31212a28"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH02_P04_NEBULA_6LANG_v11 (1).zip!svg/CH02_P04_de.svg",
+        "sha256": "525613ddb5c1708de1f2f1b6a0434569a5cfe6142d281dbda627331319cef85e"
+      }
+    ]
+  },
+  {
+    "page": "ch03_p01",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/mika_motion_comic/assets/pages/ch03_p01_story.webp",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P01_NEBULA_6LANG_v12 (1).zip!overlays/CH03_P01_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "ce55207a4851bbe908a57c07ffe3679b11cd984e0f65858ea8293ad1f4dc84e9"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P01_NEBULA_6LANG_v12 (1).zip!overlays/CH03_P01_en_EDITABLE_OVERLAY.svg",
+        "sha256": "5c1c57e6866a14aab9d912246b5a2bd08d078f9b3858b03e3a59d35a7557b398"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P01_NEBULA_6LANG_v12 (1).zip!overlays/CH03_P01_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "2c598f4117b2d07024d408eea5d2e7a77bc603c3864c83f06ecfbe9df6219360"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P01_NEBULA_6LANG_v12 (1).zip!overlays/CH03_P01_es_EDITABLE_OVERLAY.svg",
+        "sha256": "1f5b4700480df2397ede89a41c251831cbfd17b7a95372efcdcf178a8e5fea7f"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P01_NEBULA_6LANG_v12 (1).zip!overlays/CH03_P01_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "eea2532d157e5b31246295f090a8f9fabbcd34111bbab10cd0dc4c2acdf7ef59"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P01_NEBULA_6LANG_v12 (1).zip!overlays/CH03_P01_de_EDITABLE_OVERLAY.svg",
+        "sha256": "f9144f09445e2922f8005eb31f473a90e8655da784cbe95c89c95740300d17d0"
+      }
+    ]
+  },
+  {
+    "page": "ch03_p02",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P02_NEBULA_6LANG_v13 (1).zip!MIKA_CH03_P02_NEBULA_6LANG_v13/source/3-2(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P02_NEBULA_6LANG_v13 (1).zip!MIKA_CH03_P02_NEBULA_6LANG_v13/overlays/CH03_P02_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "08b843270e9a180b21e6bf7fa06ee9a5d8490602fe0cdb7d267c63eb4359dc2a"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P02_NEBULA_6LANG_v13 (1).zip!MIKA_CH03_P02_NEBULA_6LANG_v13/overlays/CH03_P02_en_EDITABLE_OVERLAY.svg",
+        "sha256": "d0f2c59e91f477cfb2c2b91b3ce5d35f13e92075a280f2f139d675313a37e0f0"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P02_NEBULA_6LANG_v13 (1).zip!MIKA_CH03_P02_NEBULA_6LANG_v13/overlays/CH03_P02_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "57e8db3ed6d2031e09a2010b98902029dc379cb32d997ee85c4c47648428bdd1"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P02_NEBULA_6LANG_v13 (1).zip!MIKA_CH03_P02_NEBULA_6LANG_v13/overlays/CH03_P02_es_EDITABLE_OVERLAY.svg",
+        "sha256": "763ab2046ba3b3866efccfa300aea1f2041737f8b7a1ffdeba2f9c0b75261d89"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P02_NEBULA_6LANG_v13 (1).zip!MIKA_CH03_P02_NEBULA_6LANG_v13/overlays/CH03_P02_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "1289fefad4d8b26a72905c85423681eaa2014478435e57e3d5a421e983245518"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P02_NEBULA_6LANG_v13 (1).zip!MIKA_CH03_P02_NEBULA_6LANG_v13/overlays/CH03_P02_de_EDITABLE_OVERLAY.svg",
+        "sha256": "8a256839796fd1fa0996d4eff89d56e8a81d23c13d37e1f1fe2f4c7915580683"
+      }
+    ]
+  },
+  {
+    "page": "ch03_p03",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P03_NEBULA_6LANG_v15.zip!MIKA_CH03_P03_NEBULA_6LANG_v15/source/3-3(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P03_NEBULA_6LANG_v15.zip!MIKA_CH03_P03_NEBULA_6LANG_v15/overlays/CH03_P03_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "f9e32d1b9d81aea7b821b842230452a50f5899c323806800983fa318722edfac"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P03_NEBULA_6LANG_v15.zip!MIKA_CH03_P03_NEBULA_6LANG_v15/overlays/CH03_P03_en_EDITABLE_OVERLAY.svg",
+        "sha256": "2e4cdb83923be199f38f1ffe9978fe02be97092a9e2c227570433b7eedbba266"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P03_NEBULA_6LANG_v15.zip!MIKA_CH03_P03_NEBULA_6LANG_v15/overlays/CH03_P03_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "564ea3ffc725df59c27be131a987485636b8c17f409084440a37a5d6e2e102c1"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P03_NEBULA_6LANG_v15.zip!MIKA_CH03_P03_NEBULA_6LANG_v15/overlays/CH03_P03_es_EDITABLE_OVERLAY.svg",
+        "sha256": "f5f357bb4d6046629681118e9f9a50026d847bdc48c03f40d622f8c3e87c7f5b"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P03_NEBULA_6LANG_v15.zip!MIKA_CH03_P03_NEBULA_6LANG_v15/overlays/CH03_P03_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "e1a83e149bbcb0a5a19787e99be5dbcb8e1297d9845d76b6766bd89219aa5ddc"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH03_P03_NEBULA_6LANG_v15.zip!MIKA_CH03_P03_NEBULA_6LANG_v15/overlays/CH03_P03_de_EDITABLE_OVERLAY.svg",
+        "sha256": "0253d5d71a401aa2696fe83cb96196715810d690c976a9fb83f9524ea304bc35"
+      }
+    ]
+  },
+  {
+    "page": "ch03_p04",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH03_P04/base_page.png",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH03_P04/overlays/CH03_P04_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "ecb9ce4654efabd40cb82da37014a69178ee6c9abb10d8045e19d9f0cf695850"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH03_P04/overlays/CH03_P04_en_EDITABLE_OVERLAY.svg",
+        "sha256": "2b67521361911644b11dc84b56e289a02ca305a90526ba11cd75bfc7e51ec379"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH03_P04/overlays/CH03_P04_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "0ee2f6fa5096ad949f1ad3b3a96681151165d5008f73f180f9ccfa4fb201f83b"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH03_P04/overlays/CH03_P04_es_EDITABLE_OVERLAY.svg",
+        "sha256": "3736c16014bdff39fe00a8b2c6e09e6d5314bac37c1defa96ab741b5fa6b622d"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH03_P04/overlays/CH03_P04_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "c8c06367e3b6c2f2b8c9b97d99cb8b255896aea704eaa042be9726b77d912ee9"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH03_P04/overlays/CH03_P04_de_EDITABLE_OVERLAY.svg",
+        "sha256": "76b3cda07284f75fff8f738a3b2217e83f27aa43f149ed51a011b71ee8a65bdd"
+      }
+    ]
+  },
+  {
+    "page": "ch04_p01",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH04_P01_NEBULA_6LANG_v17.zip!MIKA_CH04_P01_NEBULA_6LANG_v17/source/4-1(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH04_P01_NEBULA_6LANG_v17.zip!MIKA_CH04_P01_NEBULA_6LANG_v17/overlays/CH04_P01_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "9dd7ea9b45b75624e2b2b2dfa4d9d03e12840300cb2056ba3868ffd802c51946"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH04_P01_NEBULA_6LANG_v17.zip!MIKA_CH04_P01_NEBULA_6LANG_v17/overlays/CH04_P01_en_EDITABLE_OVERLAY.svg",
+        "sha256": "0a902fcb292cd3ef9ba52907fbc32273f36774fc72d6ffaab322e6721178297a"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH04_P01_NEBULA_6LANG_v17.zip!MIKA_CH04_P01_NEBULA_6LANG_v17/overlays/CH04_P01_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "9b36e3f6129a7c0b2696ef86f971f9e479c676fdd49b7ee6569701fd5d36de09"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH04_P01_NEBULA_6LANG_v17.zip!MIKA_CH04_P01_NEBULA_6LANG_v17/overlays/CH04_P01_es_EDITABLE_OVERLAY.svg",
+        "sha256": "13acc59ca73e590c597c0ee3c7a54c464fca2d1ebc3d3c4659e97d1d05053b2a"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH04_P01_NEBULA_6LANG_v17.zip!MIKA_CH04_P01_NEBULA_6LANG_v17/overlays/CH04_P01_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "fe8953b4b22b5b4f73e50b81757829a311cce717ec729b3f339cb5b460ff86b1"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH04_P01_NEBULA_6LANG_v17.zip!MIKA_CH04_P01_NEBULA_6LANG_v17/overlays/CH04_P01_de_EDITABLE_OVERLAY.svg",
+        "sha256": "bcf0884db0a1b10794835162055f0bc0c6d26e1e7c81d310e453ca5a72def301"
+      }
+    ]
+  },
+  {
+    "page": "ch04_p02",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P02/base_page.png",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P02/overlays/CH04_P02_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "17db49aed1e4c81192b31c7cf5aae9913ccd5f5ad8ff08c7a54f467ebf2849eb"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P02/overlays/CH04_P02_en_EDITABLE_OVERLAY.svg",
+        "sha256": "86883ae821adf004331115a428540e1e8e85185f34cc48fb4fc8ac07b7e9c6b3"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P02/overlays/CH04_P02_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "42797cfd80e741544de202d298176e67a2ff61560188cffdc683ec20ebea91c3"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P02/overlays/CH04_P02_es_EDITABLE_OVERLAY.svg",
+        "sha256": "e4c6e62ec644c5c5d7345a8a1a7cc631a2804b51ff7ff8044571f9ce8761dde8"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P02/overlays/CH04_P02_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "ccf752a6324dde646d76d111e0d457a6075f2d9077f182f87639b1d7d3976a3e"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P02/overlays/CH04_P02_de_EDITABLE_OVERLAY.svg",
+        "sha256": "1d8b1589d12c94834358ae7f87d26a9283676cf2cb9383ea15cb1c4fed9425dc"
+      }
+    ]
+  },
+  {
+    "page": "ch04_p03",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P03/base_page.png",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P03/overlays/CH04_P03_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "e0adad9187e840f3b7b01c7bc36605adc6600db3af572cc16bc3c2a11e68fd31"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P03/overlays/CH04_P03_en_EDITABLE_OVERLAY.svg",
+        "sha256": "a4cfbd41face8986a448476c15e8fdb2269512857dccdcfc87164b1ccc906069"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P03/overlays/CH04_P03_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "4a62bcede11875f66c55df2a364e6061e29e009bd167a496bab036b4288c4731"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P03/overlays/CH04_P03_es_EDITABLE_OVERLAY.svg",
+        "sha256": "56420b4a62a70c58b6b0821e49f03f0000ee062a09a5c64b84fe5e350831af7f"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P03/overlays/CH04_P03_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "d599936ce235e8c79c5e090a3005aefe468325f6ea0e320dd83de039a3d4fd1e"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P03/overlays/CH04_P03_de_EDITABLE_OVERLAY.svg",
+        "sha256": "1505d3440e4d6bd6a2a1460648965a1e30e09962d1a850d7c3e52a2ed84bea00"
+      }
+    ]
+  },
+  {
+    "page": "ch04_p04",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P04/base_page.png",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P04/overlays/CH04_P04_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "9156aa1ec81e4d726208d82e7452a58c61185da89e8634d67521af14da5b41a8"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P04/overlays/CH04_P04_en_EDITABLE_OVERLAY.svg",
+        "sha256": "c2d421dc219b5da4ff4665359b20093ff76e44dced2002eb8571b145e1b4c926"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P04/overlays/CH04_P04_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "cb4811b94fbcc8475bb6440179fd8649ad3a7e714ea6eacf4d7ecbd1a9ce6112"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P04/overlays/CH04_P04_es_EDITABLE_OVERLAY.svg",
+        "sha256": "66762e6e4ac31313cf56af4ec54ad2d63a84eb485866f5b2a9932e97248d6978"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P04/overlays/CH04_P04_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "3a09dcd8a65852fca982e78fa18dc08f1be4fed0b855742e8ccb1ae228218671"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P04/overlays/CH04_P04_de_EDITABLE_OVERLAY.svg",
+        "sha256": "30091b248dbc8aace59fc8ffe7ea2264f7923dbdf79bc2f855072e6f46aa65b9"
+      }
+    ]
+  },
+  {
+    "page": "ch04_p05",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P05/base_page.png",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P05/overlays/CH04_P05_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "a2b450c060b73c95bac349bb968f70343035826a950767f0cb11d75888091b99"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P05/overlays/CH04_P05_en_EDITABLE_OVERLAY.svg",
+        "sha256": "486f33e874f0d20edb5a0250da1fc8a65f91e6d1e215414286bedc6b5e1bda44"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P05/overlays/CH04_P05_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "1e15b66749f8bd320e12c6844489e1a40fb4f1fc57ce59ddbfde9695855fc6d2"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P05/overlays/CH04_P05_es_EDITABLE_OVERLAY.svg",
+        "sha256": "cd8585fa7598461ef9aa27509615ca2aa2b68f800b7577cb18237cd3090a4ec2"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P05/overlays/CH04_P05_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "11f127557a40c84f2605c3c254bb2e463e62709e1908111d242c6a250c7c5bfa"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH04_P05/overlays/CH04_P05_de_EDITABLE_OVERLAY.svg",
+        "sha256": "5bfd55431463d60dae7213ca418c7eb09478b84238d086d3c63cf62edbf9edf8"
+      }
+    ]
+  },
+  {
+    "page": "ch05_p01",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P01/base_page.png",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P01/overlays/CH05_P01_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "2b4f82966bb8b8aed577746a9fffb3c745f6d9d9f147deee6b70197f70b9f69b"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P01/overlays/CH05_P01_en_EDITABLE_OVERLAY.svg",
+        "sha256": "846c71bd0de1cf7baab2a9b8194422b0f449c7422f5821f375e1c2c434be4ce0"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P01/overlays/CH05_P01_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "5da07957e3d0e6ae8b7d7025b29cc37e3c8b824901c17356cc4b405cbd21617e"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P01/overlays/CH05_P01_es_EDITABLE_OVERLAY.svg",
+        "sha256": "6d0b9a1f75ef4dcd81333b669f3c3dee2af85f51615110951edabb25fe0cc9c4"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P01/overlays/CH05_P01_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "8555e252232c1ce263e8b32fcee2a3086cc02ab6f3b5d79cb3cbd922fb90a92f"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P01/overlays/CH05_P01_de_EDITABLE_OVERLAY.svg",
+        "sha256": "004cdc6316ee9bbe686d5d46a4191e57ab1fc0ab5942226af77dd30743a91a57"
+      }
+    ]
+  },
+  {
+    "page": "ch05_p02",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P02/base_page.png",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P02/overlays/CH05_P02_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "876c381fbecf6d4b86a6ac5df55e2e926f6c0946e9e2070714f4c99b2a6bd997"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P02/overlays/CH05_P02_en_EDITABLE_OVERLAY.svg",
+        "sha256": "1640a12903597dfa062704e87558ff278150b5186e6aa43dd5ee5620d3009632"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P02/overlays/CH05_P02_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "a78d476223191779bc773bd6004b67d9b659b1a1a3295b43ac9f8874a643b865"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P02/overlays/CH05_P02_es_EDITABLE_OVERLAY.svg",
+        "sha256": "efa92f34ed3e3b7e3f44ee9b53a0893029385bb3cc6b84093315d6118e1f7f1e"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P02/overlays/CH05_P02_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "0bd0cff78d5adeb711ac12e88cc0f7b35b73c852b5378f8c5c91f2acd7f58dda"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P02/overlays/CH05_P02_de_EDITABLE_OVERLAY.svg",
+        "sha256": "337f478a6486a4054ead94a3ea840e970cbc9773f6a04d4421f2007468f06b99"
+      }
+    ]
+  },
+  {
+    "page": "ch05_p03",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P03/base_page.png",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P03/overlays/CH05_P03_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "0bd0be0f77176cbdf3d02717987939d0c4c0a8ff61c9d842d6e570e08e842cfe"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P03/overlays/CH05_P03_en_EDITABLE_OVERLAY.svg",
+        "sha256": "5d8d37043343fc0e09a552e12f9ccb583587fd86355b11c71d28241ed003ed9d"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P03/overlays/CH05_P03_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "afacf6b444bdbf6559afa1214f49ee4e6f962cb71b8d77315fc4ed0481332822"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P03/overlays/CH05_P03_es_EDITABLE_OVERLAY.svg",
+        "sha256": "3a03381ee2802f43be03c52cfbee364dcb2c7bf535c87baa495c46c6ed158680"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P03/overlays/CH05_P03_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "2ee75dbe838b205282376969503a9e2078c871f0ae7a87aecd9cf3d9e6d2a96c"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P03/overlays/CH05_P03_de_EDITABLE_OVERLAY.svg",
+        "sha256": "c0fd3f5e5b9e53b5809c7ae43579ecb3fdd0b0e4d6091d19788ef51b791bbeda"
+      }
+    ]
+  },
+  {
+    "page": "ch05_p04",
+    "base": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P04/base_page.png",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P04/overlays/CH05_P04_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "b2f76cc1fa9d9c755591f1ddb94d350286ac3fe60e1dc473ba3c8fd738e6b27c"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P04/overlays/CH05_P04_en_EDITABLE_OVERLAY.svg",
+        "sha256": "e06a9bd01363a7a2493c2726a4490e535bbe5c0c11c884f130ada8758a4fdf02"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P04/overlays/CH05_P04_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "acf86ef83e178076d56dbaa304ad55125c8def64857b54c49de2efb245493c65"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P04/overlays/CH05_P04_es_EDITABLE_OVERLAY.svg",
+        "sha256": "63c35a1698bd525a6ae3f51083852e8ae6c720131b1fc7f22688565fb6b37d3a"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P04/overlays/CH05_P04_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "0d256da416ed77efbeb56280cb5796b45c73b328c8da8972ba0ce39d75d2bb8d"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Projects/InfiniteSpace/InfiniteSpace_Develop/comic_production/CH05_P04/overlays/CH05_P04_de_EDITABLE_OVERLAY.svg",
+        "sha256": "541ef81f7cd4e95145c07935f153dd5d3fe245d49f2c911e5f3c0cc3e1a367b3"
+      }
+    ]
+  },
+  {
+    "page": "ch06_p01",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P01_NEBULA_6LANG_v26 (1).zip!MIKA_CH06_P01_NEBULA_6LANG_v26/source/6-1(2).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P01_NEBULA_6LANG_v26 (1).zip!MIKA_CH06_P01_NEBULA_6LANG_v26/overlays/CH06_P01_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "2ea58a10c9018c8f30472902029055373b16b377b419cece2b5423d860571b0d"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P01_NEBULA_6LANG_v26 (1).zip!MIKA_CH06_P01_NEBULA_6LANG_v26/overlays/CH06_P01_en_EDITABLE_OVERLAY.svg",
+        "sha256": "4a7e75f4d2e151ba1c1058006993799613464fbbc17aa58ae131136ed1b1d08b"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P01_NEBULA_6LANG_v26 (1).zip!MIKA_CH06_P01_NEBULA_6LANG_v26/overlays/CH06_P01_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "680e841d64ad791b8296c34e8d66fada6569cfeaff532ded1daf02c7280f6fbe"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P01_NEBULA_6LANG_v26 (1).zip!MIKA_CH06_P01_NEBULA_6LANG_v26/overlays/CH06_P01_es_EDITABLE_OVERLAY.svg",
+        "sha256": "08716e6be9a47077b422b29c963b90d41955576ab0d0e72afe69a4bcfcc37125"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P01_NEBULA_6LANG_v26 (1).zip!MIKA_CH06_P01_NEBULA_6LANG_v26/overlays/CH06_P01_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "dbc7d05e304b4d0917b6ab4f69cceefebe0a06e197fe5ab324df4f569934ab8f"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P01_NEBULA_6LANG_v26 (1).zip!MIKA_CH06_P01_NEBULA_6LANG_v26/overlays/CH06_P01_de_EDITABLE_OVERLAY.svg",
+        "sha256": "f0998d0e2d6fa3d9c47358443f4d2e5f61c3dc82a4b9535a1b549e243539e828"
+      }
+    ]
+  },
+  {
+    "page": "ch06_p02",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P02_NEBULA_6LANG_v27.zip!MIKA_CH06_P02_NEBULA_6LANG_v27/source/6-2(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P02_NEBULA_6LANG_v27.zip!MIKA_CH06_P02_NEBULA_6LANG_v27/overlays/CH06_P02_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "a9dc18df656756154b077197348d589ac00c876553e1ef8f090ea1198e53de37"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P02_NEBULA_6LANG_v27.zip!MIKA_CH06_P02_NEBULA_6LANG_v27/overlays/CH06_P02_en_EDITABLE_OVERLAY.svg",
+        "sha256": "be17416e744d981182bf93c2642dc19f2890fbdb192baa6218b7ffdb252c1145"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P02_NEBULA_6LANG_v27.zip!MIKA_CH06_P02_NEBULA_6LANG_v27/overlays/CH06_P02_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "266f5c46073627f24274f37f128f103fc1758be1f587c807270e5559aa71a8b7"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P02_NEBULA_6LANG_v27.zip!MIKA_CH06_P02_NEBULA_6LANG_v27/overlays/CH06_P02_es_EDITABLE_OVERLAY.svg",
+        "sha256": "340f416a50b2094c2fe0fa511690fdb141c143354667e6c1c1926332d3b142f8"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P02_NEBULA_6LANG_v27.zip!MIKA_CH06_P02_NEBULA_6LANG_v27/overlays/CH06_P02_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "0a5e07825da4975766d563bf59c3f69096224a44b5028317a95b49998d35adad"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P02_NEBULA_6LANG_v27.zip!MIKA_CH06_P02_NEBULA_6LANG_v27/overlays/CH06_P02_de_EDITABLE_OVERLAY.svg",
+        "sha256": "fb8d8b3d2b71b394872d598050df2555b9bd034834a3136f470cf9824c204124"
+      }
+    ]
+  },
+  {
+    "page": "ch06_p03",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P03_NEBULA_6LANG_v28.zip!source/6-3(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P03_NEBULA_6LANG_v28.zip!overlays/CH06_P03_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "4d5df32c993ee7d228a23638ec6a26b51e21efb4d556f23e1c6a67261e87bbcf"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P03_NEBULA_6LANG_v28.zip!overlays/CH06_P03_en_EDITABLE_OVERLAY.svg",
+        "sha256": "56127cb9600f8d775b8ada024ff0c63ef7b127d6aca4bea78eb076345824e0ad"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P03_NEBULA_6LANG_v28.zip!overlays/CH06_P03_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "e0a3175e6e1b84bc6926b736a3dd2e5cd175ca9598fe7e5de4aaf7209f565d0d"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P03_NEBULA_6LANG_v28.zip!overlays/CH06_P03_es_EDITABLE_OVERLAY.svg",
+        "sha256": "663ebf334fe940e3e3777e0a9461916219f541d505948b89b5a44e5391568e4e"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P03_NEBULA_6LANG_v28.zip!overlays/CH06_P03_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "df71f6e6a56a2a01ad93275dadc00051a18bbb322fa3c94e68893443e939388e"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P03_NEBULA_6LANG_v28.zip!overlays/CH06_P03_de_EDITABLE_OVERLAY.svg",
+        "sha256": "f294b5b8c143b4d06995719bb6b0618fefaa1ee84d96116d77856861954a0661"
+      }
+    ]
+  },
+  {
+    "page": "ch06_p04",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P04_NEBULA_6LANG_v29.zip!source/6-4(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P04_NEBULA_6LANG_v29.zip!overlays/CH06_P04_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "2945e2872fe7968ecefaa5622b580f28af4df8e32f53ae1dbf8a335c7f0ed99c"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P04_NEBULA_6LANG_v29.zip!overlays/CH06_P04_en_EDITABLE_OVERLAY.svg",
+        "sha256": "3d0431539c09eb39e6bacf14b880b2564423a8aeae268c3263993edd680dcda5"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P04_NEBULA_6LANG_v29.zip!overlays/CH06_P04_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "db5b5cf484530ac06b9991a0d2124868bbe832dbcc143743973b10c1915363b8"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P04_NEBULA_6LANG_v29.zip!overlays/CH06_P04_es_EDITABLE_OVERLAY.svg",
+        "sha256": "7d9ccf47d8f8fdfdc7e453cf15fc0df612395abc9eb9302b5361fc811fdbb404"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P04_NEBULA_6LANG_v29.zip!overlays/CH06_P04_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "6b59f23450b217caca44b3598c8c9bdc5e6a9f810c3809c4b3d2ca0dc64551e9"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH06_P04_NEBULA_6LANG_v29.zip!overlays/CH06_P04_de_EDITABLE_OVERLAY.svg",
+        "sha256": "58c8d6f15c83b861339921b7e14703fdd84bcc662877adef4e3b1377dce14498"
+      }
+    ]
+  },
+  {
+    "page": "ch07_p01",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P01_NEBULA_6LANG_v30.zip!source/7-1(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P01_NEBULA_6LANG_v30.zip!overlays/CH07_P01_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "7bdcf28bbd19d09c6060f54ebd7c71fcdca2701d811c81a3cb6a074e0b55265d"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P01_NEBULA_6LANG_v30.zip!overlays/CH07_P01_en_EDITABLE_OVERLAY.svg",
+        "sha256": "3a11e302be5d922498564099f80af36380da31c6bd4bfe70be81199eab692cfc"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P01_NEBULA_6LANG_v30.zip!overlays/CH07_P01_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "e0291277da3a030aba936a075395c207973692eab056e11a0f9791b7cca92ca7"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P01_NEBULA_6LANG_v30.zip!overlays/CH07_P01_es_EDITABLE_OVERLAY.svg",
+        "sha256": "fea7cebd990ea6aeaae12b63d9802861a86be35c0be8dee578e53a2ee5c2919c"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P01_NEBULA_6LANG_v30.zip!overlays/CH07_P01_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "6d7d6d2e8784a853038491c7553435a3ea94f4c0087b6d0cfe7c6cb6173b3110"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P01_NEBULA_6LANG_v30.zip!overlays/CH07_P01_de_EDITABLE_OVERLAY.svg",
+        "sha256": "cdd335de7335ed4fdb206e96850b00f7c7e9921d9b318373ba8253a92ea7bbd8"
+      }
+    ]
+  },
+  {
+    "page": "ch07_p02",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P02_NEBULA_6LANG_v31 (1).zip!source/7-2(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P02_NEBULA_6LANG_v31 (1).zip!overlays/CH07_P02_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "5ed5afde3420d221c4e24d67c357fd1463d48131cae64799d4d605b296fb57c5"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P02_NEBULA_6LANG_v31 (1).zip!overlays/CH07_P02_en_EDITABLE_OVERLAY.svg",
+        "sha256": "8e3b48f34eab18bd6901e4462c7341f592ac9d96c00da6653d95b1cc586386f2"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P02_NEBULA_6LANG_v31 (1).zip!overlays/CH07_P02_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "370916c6609748f1cc67d46bba2298f27a3680600f414d209ae3156f96c306c8"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P02_NEBULA_6LANG_v31 (1).zip!overlays/CH07_P02_es_EDITABLE_OVERLAY.svg",
+        "sha256": "b5e03a293dc179f1b74eb72cc255e149dfe140988ce4c7ccdf35b7c013983f79"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P02_NEBULA_6LANG_v31 (1).zip!overlays/CH07_P02_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "7dd20ef47cff972a81372f3216e9d88cb0ee1470241bfc3979325356a989e93e"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P02_NEBULA_6LANG_v31 (1).zip!overlays/CH07_P02_de_EDITABLE_OVERLAY.svg",
+        "sha256": "d656710c889acf3ac3315a8b5578a9c23e18aa50d573c474857c3b96f536e091"
+      }
+    ]
+  },
+  {
+    "page": "ch07_p03",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P03_NEBULA_6LANG_v32.zip!source/7-3(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P03_NEBULA_6LANG_v32.zip!overlays/CH07_P03_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "bfc734dca8b74c260e2318e2da8831ffa57eedbda4ae3877945558c142d49f0b"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P03_NEBULA_6LANG_v32.zip!overlays/CH07_P03_en_EDITABLE_OVERLAY.svg",
+        "sha256": "0cac4f240bca543c0e6c8f38b1e98b4b6ffe4b39626b9eb4d28edd155498f220"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P03_NEBULA_6LANG_v32.zip!overlays/CH07_P03_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "07f48b4ce3f0dc5ea0bbdf5d425cb1aa66c3a6e66aca91812cdbf2a151143f17"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P03_NEBULA_6LANG_v32.zip!overlays/CH07_P03_es_EDITABLE_OVERLAY.svg",
+        "sha256": "0e6ccfea1951f4fc63fd7ba95038ded697771c9f9b979a6e75007836b4711203"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P03_NEBULA_6LANG_v32.zip!overlays/CH07_P03_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "ab2e35a19cad37201ed596488e82f936b732abae6f1d7e034c85bb2a1e93e6d2"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P03_NEBULA_6LANG_v32.zip!overlays/CH07_P03_de_EDITABLE_OVERLAY.svg",
+        "sha256": "78b4cdf9f6ff5c98c287d7df61828bf86d04ed8146a82524e9105eb1fe2361d5"
+      }
+    ]
+  },
+  {
+    "page": "ch07_p04",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P04_NEBULA_6LANG_v33.zip!source/7-4(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P04_NEBULA_6LANG_v33.zip!overlays/CH07_P04_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "ea0799b5ffa693590227cba60fc201649add5164cae597a901d3f6d6b1ce9f1f"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P04_NEBULA_6LANG_v33.zip!overlays/CH07_P04_en_EDITABLE_OVERLAY.svg",
+        "sha256": "1451c789fca292baa9f9cc8881615673df565993d06294539bdd8cd81d312d74"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P04_NEBULA_6LANG_v33.zip!overlays/CH07_P04_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "ff6be2c53d9bac600f7aab83f87efd6934253fdfa0e0154cdab45ca238ad1a3f"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P04_NEBULA_6LANG_v33.zip!overlays/CH07_P04_es_EDITABLE_OVERLAY.svg",
+        "sha256": "ec459bece962b5be7e9b39130fd9d8add0b6f9128996433cd23b7ee87cc9a8de"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P04_NEBULA_6LANG_v33.zip!overlays/CH07_P04_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "0dd18a55d1b7b556a8c372f506413fbbc9c4a411b022fed543b37f8b06e2c52c"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH07_P04_NEBULA_6LANG_v33.zip!overlays/CH07_P04_de_EDITABLE_OVERLAY.svg",
+        "sha256": "9a6d3f1093d9755526759971d72546f18b1b6d77f97839515b8298062028502e"
+      }
+    ]
+  },
+  {
+    "page": "ch08_p01",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_CH08_P01_NEBULA_6LANG_v34 (1).zip!source/8-1(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH08_P01_NEBULA_6LANG_v34 (1).zip!overlays/CH08_P01_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "d5ddf73c6a1bd321d30d652245039f75a4fd6d636c7c617da08b39962179d1a7"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH08_P01_NEBULA_6LANG_v34 (1).zip!overlays/CH08_P01_en_EDITABLE_OVERLAY.svg",
+        "sha256": "178134d7e9de05df4f128612fbde07377e588b13ec7078074ea6fe2a47b2b80d"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH08_P01_NEBULA_6LANG_v34 (1).zip!overlays/CH08_P01_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "d3d2b7231e9bb838929c91c9e73cb345bbec6162a5c7ce9fee0ba35c749dbeec"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH08_P01_NEBULA_6LANG_v34 (1).zip!overlays/CH08_P01_es_EDITABLE_OVERLAY.svg",
+        "sha256": "b08bf947448e3baed4ba66e21430c4845a2e9b49d824e971778a216a86d2262c"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH08_P01_NEBULA_6LANG_v34 (1).zip!overlays/CH08_P01_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "ec1aa208b876bbc05278f05cd3db21ea45e24d4cf5b478f25ef83495f786ccbd"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_CH08_P01_NEBULA_6LANG_v34 (1).zip!overlays/CH08_P01_de_EDITABLE_OVERLAY.svg",
+        "sha256": "3de6dc031213df9c1275f5d77979f5b0569205be57ae3e699db55be3a61605b8"
+      }
+    ]
+  },
+  {
+    "page": "ch08_p02",
+    "base": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!source/8-2(1).pdf",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_P02_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "ad138dfb33ccd2b5bb3841b4d66701fe1221e3e257bf658f75ed20afd5ba3a50"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_P02_en_EDITABLE_OVERLAY.svg",
+        "sha256": "b3009dcf23cecccae02ef05c9fdc055bf7dea8a75ec2c8fb488e485dc4d41346"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_P02_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "539b9f1636e87e8898d04c176733351bdf5823e3175e995f88717c9aa0b7f9d5"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_P02_es_EDITABLE_OVERLAY.svg",
+        "sha256": "20e743cdad5e27223eda35222c53313bea0856d0d05053a1adb7ee5075355957"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_P02_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "4545b5347e2209b98c6bbe947ba7e0220569e58006185cc80a8096095b2330bc"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_P02_de_EDITABLE_OVERLAY.svg",
+        "sha256": "630090ef7aae06ac5b77ec7ba7567cab50656fbdb1ecc920117814489ce0cf57"
+      }
+    ]
+  },
+  {
+    "page": "ch08_final",
+    "base": "white",
+    "svg": [
+      {
+        "lang": "ru",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_FINAL_ru_EDITABLE_OVERLAY.svg",
+        "sha256": "43dc7855ff6e85e3c7a4910297149ed196148ab8ebf8640cbc36ee2e60d42114"
+      },
+      {
+        "lang": "en",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_FINAL_en_EDITABLE_OVERLAY.svg",
+        "sha256": "bd53ae9feef415c4e96a8b5e7471f8fa39846f9c5c397c29c2038877f86ebee5"
+      },
+      {
+        "lang": "pt_BR",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_FINAL_pt_BR_EDITABLE_OVERLAY.svg",
+        "sha256": "2a0ce83e13a62b04656e031c59149ff87642f57d1c080e23f9c78026b3fb70e7"
+      },
+      {
+        "lang": "es",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_FINAL_es_EDITABLE_OVERLAY.svg",
+        "sha256": "2b8d286db36b23a2c9502d5bd956df5a9bdcf7866fa698eb7dcd25c1294de4f0"
+      },
+      {
+        "lang": "fr",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_FINAL_fr_EDITABLE_OVERLAY.svg",
+        "sha256": "3a6f9ef99f4bba5583103610ce213cf94356589f4dc2eb3686911c8632d6fa9b"
+      },
+      {
+        "lang": "de",
+        "source": "/Users/ivanfeofanov/Downloads/MIKA_Finale_v35_Full.zip!overlays/CH08_FINAL_de_EDITABLE_OVERLAY.svg",
+        "sha256": "dc71a154bdd4bdb9f898fe22d89330e539f132398ee2a983176475db3e48229e"
+      }
+    ]
+  }
+]

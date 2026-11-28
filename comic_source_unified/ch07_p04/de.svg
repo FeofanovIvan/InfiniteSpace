@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="3508" viewBox="0 0 2480 3508">
+<title>MIKA CH07 P04 — русский черновик v4</title>
+<desc>Исправленная компоновка: верх/низ относительно картинок, точечные текстовые правки пользователя.</desc>
+<g id="CH07_P04_L001" data-role="CHR_040" data-kind="dialogue_offscreen" data-nebula-style="history">
+<rect x="117" y="118" width="1195" height="145" rx="27" fill="#1F283F" opacity=".10"/>
+<rect x="112" y="111" width="1195" height="145" rx="27" fill="#FDEBF5" fill-opacity=".96" stroke="#C764A8" stroke-width="4.5"/>
+<path d="M131 128 h40" stroke="#E6A2C9" stroke-width="4.5" stroke-linecap="round"/>
+<text x="140" y="173.42" font-family="DejaVu Sans" font-weight="700" font-size="36" fill="#6E3568">Das Leben in deiner Heimatwelt hat sich stark</text><text x="140" y="217.34" font-family="DejaVu Sans" font-weight="700" font-size="36" fill="#6E3568">verändert.</text></g>
+<g id="CH07_P04_L002" data-role="CHR_040" data-kind="dialogue_offscreen" data-nebula-style="history">
+<rect x="1525" y="118" width="825" height="185" rx="27" fill="#1F283F" opacity=".10"/>
+<rect x="1520" y="111" width="825" height="185" rx="27" fill="#FDEBF5" fill-opacity=".96" stroke="#C764A8" stroke-width="4.5"/>
+<path d="M1539 128 h40" stroke="#E6A2C9" stroke-width="4.5" stroke-linecap="round"/>
+<text x="1548" y="193.70" font-family="DejaVu Sans" font-weight="700" font-size="35" fill="#6E3568">Die Lebensformen, die du kanntest,</text><text x="1548" y="236.40" font-family="DejaVu Sans" font-weight="700" font-size="35" fill="#6E3568">gibt es dort nicht mehr.</text></g>
+<g id="CH07_P04_L003" data-role="CHR_040" data-kind="dialogue_offscreen" data-nebula-style="comfort">
+<rect x="120" y="1103" width="780" height="113" rx="27" fill="#1F283F" opacity=".10"/>
+<rect x="115" y="1096" width="780" height="113" rx="27" fill="#DEF9EF" fill-opacity=".96" stroke="#3F9C84" stroke-width="4.5"/>
+<path d="M134 1113 h40" stroke="#52C5A0" stroke-width="4.5" stroke-linecap="round"/>
+<text x="143" y="1144.38" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#23594E">Aber du bist nicht der Einzige, der überlebt</text><text x="143" y="1179.76" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#23594E">hat.</text></g>
+<g id="CH07_P04_L004" data-role="CHR_040" data-kind="dialogue_offscreen" data-nebula-style="science">
+<rect x="1765" y="1111" width="588" height="207" rx="27" fill="#1F283F" opacity=".10"/>
+<rect x="1760" y="1104" width="588" height="207" rx="27" fill="#E3F8FF" fill-opacity=".96" stroke="#3CA8C7" stroke-width="4.5"/>
+<path d="M1779 1121 h40" stroke="#78CDE8" stroke-width="4.5" stroke-linecap="round"/>
+<text x="1788" y="1181.69" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#23566E">Ich unterliege denselben</text><text x="1788" y="1217.07" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#23566E">Naturgesetzen wie alle Wesen</text><text x="1788" y="1252.45" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#23566E">dieser Welt.</text></g>
+<g id="CH07_P04_L005" data-role="CHR_040" data-kind="dialogue_offscreen" data-nebula-style="mystery">
+<rect x="1039" y="1867" width="637" height="181" rx="27" fill="#1F283F" opacity=".10"/>
+<rect x="1034" y="1860" width="637" height="181" rx="27" fill="#F0ECFF" fill-opacity=".96" stroke="#8A78BB" stroke-width="4.5"/>
+<path d="M1053 1877 h40" stroke="#BB9BF3" stroke-width="4.5" stroke-linecap="round"/>
+<text x="1062" y="1913.00" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#443E76">Auch ich kenne nicht alle Geheimnisse</text><text x="1062" y="1943.50" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#443E76">des Universums. Diese natürliche</text><text x="1062" y="1974.00" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#443E76">Anomalie entstand mit mir. Ich weiß</text><text x="1062" y="2004.50" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#443E76">nicht mehr, wann oder wie.</text></g>
+<g id="CH07_P04_L006" data-role="CHR_040" data-kind="dialogue_offscreen" data-nebula-style="caution">
+<rect x="1039" y="1103" width="637" height="216" rx="27" fill="#1F283F" opacity=".10"/>
+<rect x="1034" y="1096" width="637" height="216" rx="27" fill="#FFF2DF" fill-opacity=".96" stroke="#CE9B4D" stroke-width="4.5"/>
+<path d="M1053 1113 h40" stroke="#F5C87F" stroke-width="4.5" stroke-linecap="round"/>
+<text x="1062" y="1179.08" font-family="DejaVu Sans" font-weight="700" font-size="28" fill="#785127">Wir können nicht in natürliche</text><text x="1062" y="1213.24" font-family="DejaVu Sans" font-weight="700" font-size="28" fill="#785127">Abläufe eingreifen oder die Gesetze</text><text x="1062" y="1247.40" font-family="DejaVu Sans" font-weight="700" font-size="28" fill="#785127">des Universums ändern.</text></g>
+<g id="CH07_P04_L007" data-role="CHR_040" data-kind="dialogue_offscreen" data-nebula-style="choice">
+<rect x="1765" y="1842" width="588" height="206" rx="27" fill="#1F283F" opacity=".10"/>
+<rect x="1760" y="1835" width="588" height="206" rx="27" fill="#E7FAF0" fill-opacity=".96" stroke="#3C9C79" stroke-width="4.5"/>
+<path d="M1779 1852 h40" stroke="#5DBD9B" stroke-width="4.5" stroke-linecap="round"/>
+<text x="1788" y="1913.97" font-family="DejaVu Sans" font-weight="700" font-size="27" fill="#255A49">Darum kann ich dich nicht in die</text><text x="1788" y="1946.91" font-family="DejaVu Sans" font-weight="700" font-size="27" fill="#255A49">Vergangenheit schicken. Aber ich</text><text x="1788" y="1979.85" font-family="DejaVu Sans" font-weight="700" font-size="27" fill="#255A49">kann dir anders helfen.</text></g>
+<g id="CH07_P04_L008" data-role="CHR_040" data-kind="dialogue_offscreen" data-nebula-style="adventure">
+<rect x="140" y="2127" width="930" height="223" rx="27" fill="#1F283F" opacity=".10"/>
+<rect x="135" y="2120" width="930" height="223" rx="27" fill="#EAFBFD" fill-opacity=".96" stroke="#329DBB" stroke-width="4.5"/>
+<path d="M154 2137 h40" stroke="#70D1E8" stroke-width="4.5" stroke-linecap="round"/>
+<text x="163" y="2188.00" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#1F5E77">Du kannst zurückkehren und mit deinen neuen</text><text x="163" y="2223.38" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#1F5E77">Freunden das Universum weiter erkunden. Vielleicht</text><text x="163" y="2258.76" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#1F5E77">triffst du andere Überlebende oder lüftest neue</text><text x="163" y="2294.14" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#1F5E77">Geheimnisse.</text></g>
+<g id="CH07_P04_L009" data-role="CHR_040" data-kind="dialogue_offscreen" data-nebula-style="return">
+<rect x="1455" y="2127" width="890" height="209" rx="27" fill="#1F283F" opacity=".10"/>
+<rect x="1450" y="2120" width="890" height="209" rx="27" fill="#F2ECFF" fill-opacity=".96" stroke="#816EC5" stroke-width="4.5"/>
+<path d="M1469 2137 h40" stroke="#B5A2ED" stroke-width="4.5" stroke-linecap="round"/>
+<text x="1478" y="2197.80" font-family="DejaVu Sans" font-weight="700" font-size="30" fill="#564581">Oder du verwandelst dich und kehrst in die Welt</text><text x="1478" y="2234.40" font-family="DejaVu Sans" font-weight="700" font-size="30" fill="#564581">deiner Geburt zurück, Millionen Jahre später —</text><text x="1478" y="2271.00" font-family="DejaVu Sans" font-weight="700" font-size="30" fill="#564581">in ihre Gegenwart.</text></g>
+<g id="CH07_P04_L010" data-role="CHR_040" data-kind="exclamation" data-nebula-style="burst">
+<rect x="1102" y="2145" width="270" height="95" rx="26" fill="#FFF0A4" stroke="#CC8F32" stroke-width="5.5"/>
+<path d="M1122 2159 h30" stroke="#FFB334" stroke-width="4" stroke-linecap="round"/>
+<text x="1237.00" y="2207.70" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#764322">Du hast die Wahl!</text></g>
+</svg>

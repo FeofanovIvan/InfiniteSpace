@@ -176,7 +176,7 @@
       "kind": "dialogue",
       "spoken_text": "…¡encantado de conocerlo, colega!",
       "audio_path": "res://mika_motion_comic/ch04_clips/es/CH04_P05_L006_es.mp3",
-      "audio_duration_s": 2.429,
+      "audio_duration_s": 2.691,
       "camera_target": [
         0.188,
         0.379,
@@ -188,7 +188,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "080567d7b18ac54d7f0fdc04e5ee5492d551acb51324934d6053e37e900f0b8c"
+      "sha256": "7f831d8507e36aec9db1ee2a5165010f7095de03f51333e9c9d6eccc7465b0fd"
     },
     {
       "line_id": "CH04_P05_L007",
@@ -276,7 +276,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "bd5bd7de53093590e0e5ab4b892132844ab9f68dc17ef37851159ba79bf0fb47"
+      "sha256": "b6993342936cf733a25a08d240c67387ebf26b035187197a15764718431bf329"
     },
     {
       "line_id": "CH04_P05_L011",
@@ -286,7 +286,7 @@
       "kind": "dialogue",
       "spoken_text": "Quizá sus conocimientos te ayuden a desentrañar el misterio de la tormenta, Mika.",
       "audio_path": "res://mika_motion_comic/ch04_clips/es/CH04_P05_L011_es.mp3",
-      "audio_duration_s": 4.989,
+      "audio_duration_s": 4.754,
       "camera_target": [
         0.766,
         0.84,
@@ -298,7 +298,7 @@
       "transition_sfx_path": "",
       "voice_start_rule": "after_camera_presented_and_sfx_finished",
       "audio_kind": "voice",
-      "sha256": "bb15e0ec3d557e49a5d8227ed4ccd52871ff9d37815a7b7527af13ccb00001c2"
+      "sha256": "b3ffb6de100fa31136ca89e7ff271f3881eab5548a3d2fefb468c313b9958efa"
     },
     {
       "line_id": "CH04_P05_L012",

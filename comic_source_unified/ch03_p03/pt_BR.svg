@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="3508" viewBox="0 0 1024 1448">
+<title>MIKA CH03 P03: NEBULA Russian Editable Overlay</title>
+<desc>Separate editable SVG overlay with vector speech bubbles and live text only. NO embedded bitmap or PDF content. Align over untouched original 3-3(1).pdf on A4 2480x3508.</desc>
+<g id="CH03_P03_L001" data-role="author" data-actor="CHR_004" data-locale="pt_BR">
+<rect x="48.5" y="55.5" width="520" height="101" rx="13" fill="#10142D" opacity="0.28" />
+<rect x="46" y="52" width="520" height="101" rx="13" fill="#FFFAF2" stroke="#8A67BD" stroke-width="3.1" />
+<rect x="60" y="60" width="34" height="4" rx="2" fill="#FFAB54" />
+<text font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16.20" text-anchor="start" fill="#2B2445" x="62.00" y="86.79">Quando as naves chegaram de Okeia, os Seres</text><text font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16.20" text-anchor="start" fill="#2B2445" x="62.00" y="107.85">de Fase detiveram o lagarto.</text></g>
+<g id="CH03_P03_L002" data-role="phase" data-actor="CHR_026" data-locale="pt_BR">
+<polygon points="822,133 849,133 844,163" fill="#E9FCFF" stroke="#26B9DE" stroke-width="2.5" stroke-linejoin="round" />
+<rect x="759.5" y="84.5" width="211" height="52" rx="13" fill="#10142D" opacity="0.28" />
+<rect x="757" y="81" width="211" height="52" rx="13" fill="#E9FCFF" stroke="#26B9DE" stroke-width="3.1" />
+<text x="773.00" y="112.21" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="15.80" text-anchor="start" fill="#173354">Agora te pegamos!</text></g>
+<g id="CH03_P03_L003" data-role="phase" data-actor="CHR_026" data-locale="pt_BR">
+<polygon points="866,215 881,215 869,239" fill="#E9FCFF" stroke="#26B9DE" stroke-width="2.5" stroke-linejoin="round" />
+<rect x="749.5" y="167.5" width="225" height="51" rx="13" fill="#10142D" opacity="0.28" />
+<rect x="747" y="164" width="225" height="51" rx="13" fill="#E9FCFF" stroke="#26B9DE" stroke-width="3.1" />
+<text x="763.00" y="194.65" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="15.60" text-anchor="start" fill="#173354">A gente avisou!</text></g>
+<g id="CH03_P03_L004" data-role="mika" data-actor="CHR_001" data-locale="pt_BR">
+<polygon points="377,434 396,434 397,407" fill="#FFFDF9" stroke="#66538D" stroke-width="2.5" stroke-linejoin="round" />
+<rect x="302.5" y="437.5" width="228" height="51" rx="13" fill="#10142D" opacity="0.28" />
+<rect x="300" y="434" width="228" height="51" rx="13" fill="#FFFDF9" stroke="#66538D" stroke-width="3.1" />
+<text x="316.00" y="465.27" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17.50" text-anchor="start" fill="#302349">O que houve?!</text></g>
+<g id="CH03_P03_L005" data-role="phase_dark" data-actor="CHR_027" data-locale="pt_BR">
+<rect x="50.5" y="526.5" width="371" height="71" rx="13" fill="#10142D" opacity="0.28" />
+<rect x="48" y="523" width="371" height="71" rx="13" fill="#132A4C" stroke="#36CBEA" stroke-width="3.1" />
+<rect x="62" y="531" width="34" height="4" rx="2" fill="#FFB050" />
+<text x="64.00" y="553.38" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16.00" text-anchor="start" fill="#F6FBFF">Você devia visitar o Arquivo Vivo.</text><text x="64.00" y="574.18" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16.00" text-anchor="start" fill="#F6FBFF">Talvez encontre suas respostas lá.</text></g>
+<g id="CH03_P03_L006" data-role="mika" data-actor="CHR_001" data-locale="pt_BR">
+<polygon points="295,806 321,806 276,770" fill="#FFFDF9" stroke="#66538D" stroke-width="2.5" stroke-linejoin="round" />
+<rect x="272.5" y="809.5" width="231" height="53" rx="13" fill="#10142D" opacity="0.28" />
+<rect x="270" y="806" width="231" height="53" rx="13" fill="#FFFDF9" stroke="#66538D" stroke-width="3.1" />
+<text x="286.00" y="837.71" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="15.80" text-anchor="start" fill="#302349">Mas o que aconteceu?</text></g>
+<g id="CH03_P03_L007" data-role="author" data-actor="CHR_004" data-locale="pt_BR">
+<rect x="565.5" y="781.5" width="411" height="86" rx="13" fill="#10142D" opacity="0.28" />
+<rect x="563" y="778" width="411" height="86" rx="13" fill="#FFFAF2" stroke="#8A67BD" stroke-width="3.1" />
+<rect x="577" y="786" width="34" height="4" rx="2" fill="#FFAB54" />
+<text x="579.00" y="805.19" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16.30" text-anchor="start" fill="#2B2445">O Arquivo Vivo parecia uma flor</text><text x="579.00" y="826.38" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16.30" text-anchor="start" fill="#2B2445">brilhante e guardava o saber de muitas</text><text x="579.00" y="847.57" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16.30" text-anchor="start" fill="#2B2445">gerações.</text></g>
+<g id="CH03_P03_L008" data-role="author" data-actor="CHR_004" data-locale="pt_BR">
+<rect x="187.5" y="1305.5" width="663" height="74" rx="13" fill="#10142D" opacity="0.28" />
+<rect x="185" y="1302" width="663" height="74" rx="13" fill="#FFFAF2" stroke="#8A67BD" stroke-width="3.1" />
+<rect x="199" y="1310" width="34" height="4" rx="2" fill="#FFAB54" />
+<text x="201.00" y="1333.50" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17.20" text-anchor="start" fill="#2B2445">Mika chegou ao Arquivo Vivo e seguiu até o salão central.</text><text x="201.00" y="1355.86" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="17.20" text-anchor="start" fill="#2B2445">Alguém já estava à sua espera.</text></g>
+</svg>

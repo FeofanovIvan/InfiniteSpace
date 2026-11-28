@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="3508" viewBox="0 0 1024 1448">
+<title>MIKA CH03 P01 NEBULA de v12 - original artwork not embedded</title>
+<desc>All bubbles and text are editable vectors, without embedded artwork. Overlay aligns exactly to original PDF 3-1(1).pdf.</desc>
+<g id="CH03_P01_L001" data-panel="01_top_left" data-actor="CHR_004" data-type="author">
+<rect x="46.3" y="123.6" width="209" height="89" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="45" y="121" width="209" height="89" rx="12" fill="#FFF9F0" stroke="#8460BC" stroke-width="2.8"/>
+<rect x="58" y="127" width="30" height="3.5" rx="1.5" fill="#FFAD49"/>
+<text x="59.0" y="153.58" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#292345" text-anchor="start">Zwischen der Großen</text><text x="59.0" y="169.56" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#292345" text-anchor="start">und der Kleinen</text><text x="59.0" y="185.54" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#292345" text-anchor="start">Magellanschen Wolke …</text></g>
+<g id="CH03_P01_L002" data-panel="02_top_right" data-actor="PROFESSOR" data-type="prof_shout">
+<polygon points="873.5,80.0 899.6,84.9 927.8,84.4 944.9,92.5 967.5,96.5 971.0,105.5 982.0,113.0 971.0,120.5 967.5,129.5 944.9,133.5 927.8,141.6 899.6,141.1 873.5,146.0 847.4,141.1 819.2,141.6 802.1,133.5 779.5,129.5 776.0,120.5 765.0,113.0 776.0,105.5 779.5,96.5 802.1,92.5 819.2,84.4 847.4,84.9" fill="#FFD972" stroke="#EE8C35" stroke-width="2.7" stroke-linejoin="round"/>
+<text x="873" y="106.47" font-family="DejaVu Sans, sans-serif" font-size="12.70" font-weight="700" fill="#4D2F3D" text-anchor="middle">Erwischt! Du hast</text><text x="873" y="120.70" font-family="DejaVu Sans, sans-serif" font-size="12.70" font-weight="700" fill="#4D2F3D" text-anchor="middle">meinen Burger</text><text x="873" y="134.92" font-family="DejaVu Sans, sans-serif" font-size="12.70" font-weight="700" fill="#4D2F3D" text-anchor="middle">gegessen!</text></g>
+<g id="CH03_P01_L003" data-panel="02_top_right" data-actor="FUNGAL_COMPANION" data-type="fungal">
+<polygon points="523,140 533,168 543,140" fill="#F3E4FE" stroke="#AD75DB" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="460.3" y="94.6" width="157" height="53" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="459" y="92" width="157" height="53" rx="12" fill="#F3E4FE" stroke="#AD75DB" stroke-width="2.8"/>
+<text x="473.0" y="113.97" font-family="DejaVu Sans, sans-serif" font-size="15.10" font-weight="700" fill="#46285B" text-anchor="start">Ich war’s</text><text x="473.0" y="132.39" font-family="DejaVu Sans, sans-serif" font-size="15.10" font-weight="700" fill="#46285B" text-anchor="start">nicht!</text></g>
+<g id="CH03_P01_L004" data-panel="02_top_right" data-actor="UI_NAV" data-type="system">
+<rect x="643.3" y="329.6" width="229" height="56" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="642" y="327" width="229" height="56" rx="12" fill="#142D52" stroke="#19CEE9" stroke-width="2.8"/>
+<rect x="655" y="333" width="30" height="3.5" rx="1.5" fill="#FCA94F"/>
+<path d="M 841 337 h 13 M 846 341 h 9" fill="none" stroke="#19CEE9" stroke-width="1.8" opacity=".75"/>
+<text x="656.0" y="359.34" font-family="DejaVu Sans, sans-serif" font-size="14.00" font-weight="700" fill="#FCFEFF" text-anchor="start">KURS AUF OKEA</text></g>
+<g id="CH03_P01_L005" data-panel="03_city" data-actor="CHR_004" data-type="author">
+<rect x="43.3" y="446.6" width="386" height="72" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="42" y="444" width="386" height="72" rx="12" fill="#FFF9F0" stroke="#8460BC" stroke-width="2.8"/>
+<rect x="55" y="450" width="30" height="3.5" rx="1.5" fill="#FFAD49"/>
+<text x="56.0" y="475.59" font-family="DejaVu Sans, sans-serif" font-size="14.70" font-weight="700" fill="#292345" text-anchor="start">Auf Okea glänzten prächtige Städte voller</text><text x="56.0" y="493.52" font-family="DejaVu Sans, sans-serif" font-size="14.70" font-weight="700" fill="#292345" text-anchor="start">seltsamer Wesen.</text></g>
+<g id="CH03_P01_L006" data-panel="04_meeting" data-actor="UI_SIMULATOR" data-type="system">
+<rect x="723.3" y="441.6" width="256" height="56" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="722" y="439" width="256" height="56" rx="12" fill="#142D52" stroke="#19CEE9" stroke-width="2.8"/>
+<rect x="735" y="445" width="30" height="3.5" rx="1.5" fill="#FCA94F"/>
+<path d="M 948 449 h 13 M 953 453 h 9" fill="none" stroke="#19CEE9" stroke-width="1.8" opacity=".75"/>
+<text x="736.0" y="462.80" font-family="DejaVu Sans, sans-serif" font-size="14.00" font-weight="700" fill="#FCFEFF" text-anchor="start">SIMULATOR · NEUE</text><text x="736.0" y="479.88" font-family="DejaVu Sans, sans-serif" font-size="14.00" font-weight="700" fill="#FCFEFF" text-anchor="start">LEBENSFORM</text></g>
+<g id="CH03_P01_L007" data-panel="04_meeting" data-actor="CHR_001" data-type="mika">
+<polygon points="673,701 683,672 693,701" fill="#FFFDFC" stroke="#5C497C" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="515.3" y="697.6" width="217" height="67" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="514" y="695" width="217" height="67" rx="12" fill="#FFFDFC" stroke="#5C497C" stroke-width="2.8"/>
+<text x="528.0" y="732.84" font-family="DejaVu Sans, sans-serif" font-size="14.00" font-weight="700" fill="#292542" text-anchor="start">Was für eine tolle Welt!</text></g>
+<g id="CH03_P01_L008" data-panel="04_meeting" data-actor="PHASE_RESIDENT" data-type="phase">
+<polygon points="890,696 900,667 910,696" fill="#F5FFFF" stroke="#3BBFCB" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="751.3" y="692.6" width="234" height="74" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="750" y="690" width="234" height="74" rx="12" fill="#F5FFFF" stroke="#3BBFCB" stroke-width="2.8"/>
+<text x="764.0" y="722.80" font-family="DejaVu Sans, sans-serif" font-size="14.00" font-weight="700" fill="#264458" text-anchor="start">Soll ich dir unsere Welt</text><text x="764.0" y="739.88" font-family="DejaVu Sans, sans-serif" font-size="14.00" font-weight="700" fill="#264458" text-anchor="start">zeigen?</text></g>
+<g id="CH03_P01_L009" data-panel="05_council" data-actor="CHR_004" data-type="author"><rect x="43.3" y="996.6" width="265" height="118" rx="12" fill="#1C1737" opacity=".23"/><rect x="42" y="994.0" width="265" height="118" rx="12" fill="#FFF9F0" stroke="#8460BC" stroke-width="2.8"/><rect x="55" y="1001.0" width="30" height="3.5" rx="1.5" fill="#FFAD49"/><text x="56.0" y="1031.80" font-family="DejaVu Sans, sans-serif" font-size="13.95" font-weight="700" fill="#292345" text-anchor="start">Mika bat die Ältesten von</text><text x="56.0" y="1048.82" font-family="DejaVu Sans, sans-serif" font-size="13.95" font-weight="700" fill="#292345" text-anchor="start">Okea um Hilfe. Doch sie</text><text x="56.0" y="1065.83" font-family="DejaVu Sans, sans-serif" font-size="13.95" font-weight="700" fill="#292345" text-anchor="start">konnten — oder wollten —</text><text x="56.0" y="1082.85" font-family="DejaVu Sans, sans-serif" font-size="13.95" font-weight="700" fill="#292345" text-anchor="start">ihm nicht helfen.</text></g><g id="CH03_P01_L011" data-panel="06_sad" data-actor="CHR_001" data-type="thought">
+<circle cx="518" cy="1029" r="3" fill="#F1E2FB" stroke="#B77CCF" stroke-width="1.2"/>
+<circle cx="524" cy="1019" r="4.5" fill="#F1E2FB" stroke="#B77CCF" stroke-width="1.5"/>
+<rect x="339.3" y="958.6" width="167" height="83" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="338" y="956" width="167" height="83" rx="12" fill="#F1E2FB" stroke="#B77CCF" stroke-width="2.8"/>
+<text x="352.0" y="993.36" font-family="DejaVu Sans, sans-serif" font-size="13.80" font-weight="700" fill="#53336C" text-anchor="start">Was mache ich</text><text x="352.0" y="1010.20" font-family="DejaVu Sans, sans-serif" font-size="13.80" font-weight="700" fill="#53336C" text-anchor="start">denn jetzt?..</text></g>
+<g id="CH03_P01_L012" data-panel="06_sad" data-actor="LIZARD_VISITOR" data-type="lizard">
+<polygon points="398,1063 408,1034 418,1063" fill="#FFF8EA" stroke="#D28C46" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="339.3" y="1059.6" width="243" height="57" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="338" y="1057" width="243" height="57" rx="12" fill="#FFF8EA" stroke="#D28C46" stroke-width="2.8"/>
+<text x="352.0" y="1081.36" font-family="DejaVu Sans, sans-serif" font-size="13.80" font-weight="700" fill="#43313E" text-anchor="start">Ich hörte, du brauchst</text><text x="352.0" y="1098.20" font-family="DejaVu Sans, sans-serif" font-size="13.80" font-weight="700" fill="#43313E" text-anchor="start">Hilfe.</text></g>
+<g id="CH03_P01_L013" data-panel="07_lizard" data-actor="CHR_001" data-type="mika">
+<polygon points="670,1060 680,1031 690,1060" fill="#FFFDFC" stroke="#5C497C" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="612.3" y="1056.6" width="154" height="57" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="611" y="1054" width="154" height="57" rx="12" fill="#FFFDFC" stroke="#5C497C" stroke-width="2.8"/>
+<text x="625.0" y="1086.93" font-family="DejaVu Sans, sans-serif" font-size="14.30" font-weight="700" fill="#292542" text-anchor="start">Ja, unbedingt!</text></g>
+<g id="CH03_P01_L014" data-panel="07_lizard" data-actor="LIZARD_VISITOR" data-type="lizard">
+<polygon points="872,1038 882,1009 892,1038" fill="#FFF8EA" stroke="#D28C46" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="778.3" y="1034.6" width="210" height="84" rx="12" fill="#1C1737" opacity=".23"/>
+<rect x="777" y="1032" width="210" height="84" rx="12" fill="#FFF8EA" stroke="#D28C46" stroke-width="2.8"/>
+<text x="791.0" y="1062.08" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#43313E" text-anchor="start">Auf Cela gibt es uraltes</text><text x="791.0" y="1078.06" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#43313E" text-anchor="start">Wissen. Vielleicht hilft</text><text x="791.0" y="1094.04" font-family="DejaVu Sans, sans-serif" font-size="13.10" font-weight="700" fill="#43313E" text-anchor="start">es dir!</text></g>
+<g id="CH03_P01_L015" data-panel="08_space" data-actor="CHR_004" data-type="author"><rect x="43.3" y="1336.6" width="940" height="44" rx="12" fill="#1C1737" opacity=".23"/><rect x="42" y="1334" width="940" height="44" rx="12" fill="#FFF9F0" stroke="#8460BC" stroke-width="2.8"/><rect x="55" y="1340" width="30" height="3.5" rx="1.5" fill="#FFAD49"/><text x="512.0" y="1363.31" font-family="DejaVu Sans, sans-serif" font-size="21.50" font-weight="700" fill="#292345" text-anchor="middle">Nächster Halt: Cela — und eine Spur in die Vergangenheit.</text></g></svg>
