@@ -30,6 +30,10 @@ func set_show_expiration_notice(value: bool) -> void:
 	show_expiration_notice = value
 
 func _ready() -> void:
+	if OS.has_feature("mika_free_test"):
+		# No subscription UI in the fully unlocked QA export.
+		call_deferred("_dismiss_free_test_overlay")
+		return
 	layer = 120
 	backdrop = ColorRect.new()
 	backdrop.color = Color(0.04, 0.08, 0.12, 0.78)
@@ -79,7 +83,13 @@ func _ready() -> void:
 	else:
 		_show_adult_gate()
 
+func _dismiss_free_test_overlay() -> void:
+	closed.emit()
+	queue_free()
+
 func _process(_delta: float) -> void:
+	if OS.has_feature("mika_free_test"):
+		return
 	var current_height := DisplayServer.virtual_keyboard_get_height()
 	if current_height == keyboard_height:
 		return
