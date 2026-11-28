@@ -64,7 +64,7 @@ func _ready() -> void:
     _voice = AudioStreamPlayer.new()
     _voice.name = "CH01_ModularVoice_P%02d" % _page_number()
     _voice.process_mode = Node.PROCESS_MODE_ALWAYS
-    _voice.bus = "Master"
+    _voice.bus = "Voice"
     add_child(_voice)
     _voice.finished.connect(_on_clip_finished)
     RenderingServer.frame_post_draw.connect(_on_frame_post_draw)

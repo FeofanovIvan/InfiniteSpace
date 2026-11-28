@@ -2116,6 +2116,7 @@ func _v1051_open_existing_game(game_id: String) -> void:
 	_v1051_game_layer.show()
 	_v1051_game_layer.move_to_front()
 	portal.call("start_game", scene_path)
+	EduVoice.register_game(instance)
 	_v1051_viewport.add_child(instance)
 	if _story_lotus_stage == "molecule":
 		# The native simulator game's shuffled 20-molecule queue is untouched

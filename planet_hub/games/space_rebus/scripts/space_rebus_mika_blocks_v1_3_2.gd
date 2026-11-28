@@ -101,6 +101,8 @@ func _ready() -> void:
     if mobile != null and mobile.has_signal("language_changed"):
         mobile.connect("language_changed", Callable(self, "_on_mobile_language_changed"))
     _relayout()
+    if scene_file_path.ends_with("/SpaceRebusAdventures.tscn"):
+        EduVoice.play_game_intro.call_deferred(self, "M33_SPACE_REBUS")
 
 
 
@@ -650,6 +652,8 @@ func _put(slot_index: int, card_index: int) -> void:
 func _handle_press(pos: Vector2) -> void:
     if _hint_rect.has_point(pos):
         _show_hint = not _show_hint
+        if _show_hint:
+            EduVoice.play_game_help(self, "M33_SPACE_REBUS")
         queue_redraw()
         return
     if _finished:

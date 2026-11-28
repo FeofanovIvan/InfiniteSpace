@@ -11,6 +11,13 @@ func _ready() -> void:
     print("[MIKA PICK NUMBER v1.3] ACTIVE — MP3 first, native TTS 11..20; language: ", str(LanguageService.learning_locale))
 
 func _play_number_voice(n: int) -> void:
+    if n > 0 and n <= MIKA_MAX_PICK_NUMBER and EduVoice.has_phrase("W_NUMBER_%02d" % n):
+        _mika_number_speech.call("stop")
+        if is_instance_valid(voice_player):
+            voice_player.stop()
+            voice_player.stream = null
+        if EduVoice.play_id("W_NUMBER_%02d" % n, self):
+            return
     if n <= 10:
         super._play_number_voice(n)
         return

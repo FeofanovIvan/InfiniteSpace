@@ -48,19 +48,13 @@ func _speak_instruction_once() -> void:
     if not _intro_voice_pending or not is_inside_tree():
         return
     _intro_voice_requested = true
-    if not bool(ProjectSettings.get_setting("audio/general/text_to_speech", false)):
-        _finish_intro_voice()
+    if EduVoice.play_game_intro(self, "M31_ELECTRIC_PULSES"):
+        _intro_voice_observed = MikaVoice.has_recording_for(self)
+        if not _intro_voice_observed:
+            _finish_intro_voice()
         return
-    var voices: PackedStringArray = DisplayServer.tts_get_voices_for_language(_ui_lang)
-    if voices.is_empty():
-        # Unsupported voice: do not block children from playing forever.
+    if not MikaVoice.speak_text(str(INSTRUCTIONS.get(_ui_lang, INSTRUCTIONS["en"])), _ui_lang, "tablet", "", self):
         _finish_intro_voice()
-        return
-    DisplayServer.tts_speak(str(INSTRUCTIONS.get(_ui_lang, INSTRUCTIONS["en"])), voices[0], 70, 1.0, 0.95)
-    # tts_is_speaking() observes both active speech and queued utterances.
-    # Polling avoids replacing the shared DisplayServer utterance callbacks.
-    if DisplayServer.tts_is_speaking():
-        _intro_voice_observed = true
 
 
 func _finish_intro_voice() -> void:
@@ -82,7 +76,7 @@ func _process(delta: float) -> void:
         if not _intro_voice_requested:
             return
         _intro_voice_elapsed += delta
-        var speaking: bool = DisplayServer.tts_is_speaking()
+        var speaking: bool = MikaVoice.is_speaking_for(self)
         if speaking:
             _intro_voice_observed = true
             _intro_voice_silent = 0.0

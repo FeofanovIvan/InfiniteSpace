@@ -66,6 +66,7 @@ func _ready() -> void:
     # music and original joystick. Our overridden _layout uses the old layout
     # until the adapter's nodes have been created.
     super._ready()
+    EduVoice.play_game_intro.call_deferred(self, "SMC_RESOURCE_RUSH")
 
     # Old PlayTown home button duplicates the simulator's return button.
     # Preserve this node for compatibility; don't show it in Resource Rush.

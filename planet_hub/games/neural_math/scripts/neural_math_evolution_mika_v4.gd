@@ -80,18 +80,16 @@ func _v4_play(key: String) -> void:
 
 
 func _v4_speak_instruction() -> void:
-	if not is_inside_tree() or DisplayServer.get_name() == "headless":
+	if not is_inside_tree():
 		return
 	var language: String = _locale if INSTRUCTIONS.has(_locale) else "en"
-	var voices: PackedStringArray = DisplayServer.tts_get_voices_for_language(language)
-	if not voices.is_empty():
+	if EduVoice.play_game_intro(self, "M33_NEURAL_MATH"):
+		_v4_spoken = true
+		return
+	if _v4_voice != null:
 		_v4_voice.stop()
-		DisplayServer.tts_stop()
-		DisplayServer.tts_speak(str(INSTRUCTIONS[language]), voices[0], 75, 0.93, 1.0, 0, true)
-	else:
-		# Guaranteed offline fallback, no network and no audio dependencies.
+	if not MikaVoice.speak_text(str(INSTRUCTIONS[language]), language, "neuron", "", self):
 		if _v4_voice != null and _v4_voice.stream != null:
-			_v4_voice.stop()
 			_v4_voice.play()
 	_v4_spoken = true
 

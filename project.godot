@@ -36,6 +36,7 @@ LanguageService="*res://learning/src/core/localization/language_service.gd"
 MobileLocale="*res://scripts/MobileLocale.gd"
 ChildProfileStore="*res://planet_hub/scripts/child_profile_store.gd"
 MikaVoice="*res://addons/mika_voice/MikaVoice.gd"
+EduVoice="*res://audio/education_voice/EduVoiceRouter.gd"
 MikaEncyclopediaBridge="*res://mika_encyclopedia_v18/scripts/encyclopedia_bridge.gd"
 MikaEncyclopediaSettingsButton="*res://addons/mika_ency_settings/EncyclopediaSettingsButton.gd"
 

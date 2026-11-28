@@ -8,7 +8,10 @@ signal speech_completed(full_text: String, role: String)
 signal speech_stopped
 signal speech_unavailable(locale: String)
 
+const AUDIO_RESOURCE := preload("res://mika_motion_comic/scripts/comic_audio.gd")
 const MAX_SEGMENT_CHARS: int = 240
+const SPEECH_BUS := &"Voice"
+const DEFAULT_VOLUME := 75
 
 # Distinct gentle timbres; never sacrifice intelligibility.
 const ROLE_PRESETS: Dictionary = {
@@ -42,9 +45,17 @@ const EN_SPECIAL_KEYS: Dictionary = {
     "!": "exclamation mark", "'": "apostrophe", "-": "hyphen",
 }
 
-var enabled: bool = true
+var enabled: bool = true:
+    set(value):
+        enabled = value
+        _update_recording_volume()
+        if not enabled:
+            stop()
 var pronounce_keys: bool = true
-var volume: int = 75
+var volume: int = DEFAULT_VOLUME:
+    set(value):
+        volume = clampi(value, 0, 100)
+        _update_recording_volume()
 var user_rate_scale: float = 1.0
 
 var _segments: Array[String] = []
@@ -59,9 +70,21 @@ var _voice_id: String = ""
 var _pitch: float = 1.0
 var _rate: float = 1.0
 var _session_id: int = 0
+var _recorded_player: AudioStreamPlayer
+var _recorded_owner: Node
+var _tts_owner: Node
+var _next_recording := ""
 
 
 func _ready() -> void:
+    _recorded_player = AudioStreamPlayer.new()
+    _recorded_player.name = "SharedRecordedSpeech"
+    _recorded_player.bus = SPEECH_BUS
+    _recorded_player.process_mode = Node.PROCESS_MODE_ALWAYS
+    add_child(_recorded_player)
+    _recorded_player.finished.connect(_recording_finished)
+    _update_recording_volume()
+    get_node("/root/MobileLocale").connect("language_changed", _on_locale_changed)
     if not DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH):
         return
     DisplayServer.tts_set_utterance_callback(DisplayServer.TTS_UTTERANCE_STARTED, Callable(self, "_on_tts_started"))
@@ -77,7 +100,7 @@ func has_voice(locale: String = "en") -> bool:
 
 ## Use for a hint, an NPC bubble, a Crossroads answer, or a whole article.
 ## speaker_id is an existing stable character ID (e.g. npc_mars_01), not a new lore identity.
-func speak_text(full_text: String, locale: String = "en", role: String = "tablet", speaker_id: String = "") -> bool:
+func speak_text(full_text: String, locale: String = "en", role: String = "tablet", speaker_id: String = "", owner: Node = null) -> bool:
     stop()
     if not enabled or full_text.strip_edges().is_empty():
         return false
@@ -95,6 +118,9 @@ func speak_text(full_text: String, locale: String = "en", role: String = "tablet
     var preset: Dictionary = ROLE_PRESETS.get(role, ROLE_PRESETS["tablet"])
     _pitch = clampf(float(preset.get("pitch", 1.0)), 0.5, 1.5)
     _rate = clampf(float(preset.get("rate", 0.9)) * user_rate_scale, 0.4, 1.6)
+    _tts_owner = owner
+    if is_instance_valid(_tts_owner):
+        _tts_owner.tree_exiting.connect(stop, CONNECT_ONE_SHOT)
     _reading = true
     _paused = false
     _play_next_segment(_session_id)
@@ -112,6 +138,68 @@ func speak_key(key: String, locale: String = "en") -> bool:
     return speak_text(spoken, locale, "tablet")
 
 
+func _update_recording_volume() -> void:
+    var index := AudioServer.get_bus_index(SPEECH_BUS)
+    if index >= 0:
+        AudioServer.set_bus_volume_linear(index, float(volume) / DEFAULT_VOLUME if enabled else 0.0)
+
+
+func _on_locale_changed(_locale: String) -> void:
+    stop()
+
+
+func play_recording(path: String, owner: Node, next_path: String = "") -> bool:
+    if not enabled or not is_instance_valid(owner) or not owner.is_inside_tree() or owner.is_queued_for_deletion():
+        return false
+    var clip: AudioStream = AUDIO_RESOURCE.load_stream(path)
+    if clip == null:
+        return false
+    stop()
+    _recorded_owner = owner
+    _next_recording = next_path
+    _recorded_owner.tree_exiting.connect(_stop_recording, CONNECT_ONE_SHOT)
+    _recorded_player.stream = clip
+    _recorded_player.play()
+    return true
+
+
+func has_recording_for(owner: Node) -> bool:
+    return _recorded_owner == owner and _recorded_player != null and _recorded_player.playing
+
+
+func is_speaking_for(owner: Node) -> bool:
+    return has_recording_for(owner) or (_tts_owner == owner and _reading)
+
+
+func stop_for(owner: Node) -> void:
+    if is_instance_valid(_tts_owner) and (_tts_owner == owner or owner.is_ancestor_of(_tts_owner)):
+        stop()
+        return
+    if is_instance_valid(_recorded_owner) and (_recorded_owner == owner or owner.is_ancestor_of(_recorded_owner)):
+        _stop_recording()
+
+
+func _recording_finished() -> void:
+    if not _next_recording.is_empty() and is_instance_valid(_recorded_owner):
+        var next: AudioStream = AUDIO_RESOURCE.load_stream(_next_recording)
+        _next_recording = ""
+        if next != null:
+            _recorded_player.stream = next
+            _recorded_player.play()
+            return
+    _stop_recording()
+
+
+func _stop_recording() -> void:
+    _next_recording = ""
+    if is_instance_valid(_recorded_owner) and _recorded_owner.tree_exiting.is_connected(_stop_recording):
+        _recorded_owner.tree_exiting.disconnect(_stop_recording)
+    _recorded_owner = null
+    if _recorded_player != null:
+        _recorded_player.stop()
+        _recorded_player.stream = null
+
+
 func pause() -> void:
     if _reading and not _paused:
         _paused = true
@@ -126,7 +214,15 @@ func resume() -> void:
             _play_next_segment(_session_id)
 
 
+func _clear_tts_owner() -> void:
+    if is_instance_valid(_tts_owner) and _tts_owner.tree_exiting.is_connected(stop):
+        _tts_owner.tree_exiting.disconnect(stop)
+    _tts_owner = null
+
+
 func stop() -> void:
+    _stop_recording()
+    _clear_tts_owner()
     _session_id += 1
     var was_reading: bool = _reading
     _reading = false
@@ -141,7 +237,7 @@ func stop() -> void:
 
 
 func is_reading() -> bool:
-    return _reading
+    return _reading or (_recorded_player != null and _recorded_player.playing)
 
 
 func is_paused() -> bool:
@@ -157,6 +253,7 @@ func _play_next_segment(session_id: int) -> void:
         _reading = false
         _active_utterance_id = -1
         _segments.clear()
+        _clear_tts_owner()
         speech_completed.emit(completed, completed_role)
         return
     _next_utterance_id += 1

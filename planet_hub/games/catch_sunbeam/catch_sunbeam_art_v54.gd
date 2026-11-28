@@ -172,9 +172,11 @@ func _speak_intro_once() -> void:
         return
     _intro_spoken = true
     var speaker: Node = get_node_or_null("/root/MikaVoice")
+    if EduVoice.play_game_intro(self, "LMC_SUNBEAM_CATCHER"):
+        return
     if speaker != null and speaker.has_method("speak_text"):
         var speech_locale: String = "pt_BR" if _locale == "pt" else _locale
-        speaker.call("speak_text", _t("intro"), speech_locale, "fungal")
+        speaker.call("speak_text", _t("intro"), speech_locale, "fungal", "", self)
 
 func _vibrate(duration_ms: int) -> void:
     # Unsupported desktop platforms are deliberately silent.

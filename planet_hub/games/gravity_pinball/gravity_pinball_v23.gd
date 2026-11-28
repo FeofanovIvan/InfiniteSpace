@@ -238,12 +238,8 @@ func _announce_game_start() -> void:
     # Missing OS voices are a silent no-op; never speak another language by mistake.
     if not is_inside_tree():
         return
-    if not bool(ProjectSettings.get_setting("audio/general/text_to_speech", false)):
-        return
-    var voices: PackedStringArray = DisplayServer.tts_get_voices_for_language(_locale)
-    if voices.is_empty():
-        return
-    DisplayServer.tts_speak(str(INTRO_TEXT.get(_locale, INTRO_TEXT["en"])), voices[0], 70, 1.0, 0.95)
+    if not EduVoice.play_game_intro(self, "M31_GRAVITY_PINBALL"):
+        MikaVoice.speak_text(str(INTRO_TEXT.get(_locale, INTRO_TEXT["en"])), _locale, "tablet", "", self)
 
 
 func _read_locale() -> void:

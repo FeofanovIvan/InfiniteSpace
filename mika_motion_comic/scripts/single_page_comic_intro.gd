@@ -82,6 +82,7 @@ func _ready() -> void:
 	_voice = AudioStreamPlayer.new()
 	_voice.name = "CH01_P01_IndividualVoiceClips"
 	_voice.process_mode = Node.PROCESS_MODE_ALWAYS
+	_voice.bus = "Voice"
 	_voice.finished.connect(_on_clip_finished)
 	RenderingServer.frame_post_draw.connect(_on_frame_post_draw)
 	add_child(_voice)

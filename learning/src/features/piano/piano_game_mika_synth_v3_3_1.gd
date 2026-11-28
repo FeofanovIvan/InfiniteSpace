@@ -11,6 +11,7 @@ var _mika_simulator_back_initially_visible: bool = false
 
 func _ready() -> void:
     super._ready()
+    EduVoice.play_game_intro.call_deferred(self, "M33_PIANO")
     # v3.2 hides this button when embedded. The user wants the toolbar's own
     # real back button, not the simulator's separate button above this scene.
     if _mika_back != null:

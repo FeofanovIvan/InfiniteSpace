@@ -67,6 +67,7 @@ func _ready() -> void:
     process_mode = Node.PROCESS_MODE_ALWAYS
     mouse_filter = Control.MOUSE_FILTER_PASS
     _rng.randomize()
+    EduVoice.play_game_intro.call_deferred(self, "LMC_FUNGAL_PATHS")
     _map_frame = Panel.new()
     _map_frame.name = "FungalCyanMapFrame"
     _map_frame.mouse_filter = Control.MOUSE_FILTER_PASS

@@ -64,6 +64,7 @@ func _ready() -> void:
 	_layout()
 
 func begin() -> void:
+	MikaVoice.stop()
 	visible = true
 	_mode = "comic"
 	_intro.visible = true
@@ -84,6 +85,7 @@ func begin_space_sequence() -> void:
 	_skip.visible = true
 
 func show_panels(panel_ids: Array) -> void:
+	MikaVoice.stop()
 	visible = true
 	_mode = "panels"
 	_intro.visible = false

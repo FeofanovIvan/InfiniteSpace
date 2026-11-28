@@ -39,6 +39,7 @@ func attach_player(player: Control) -> void:
     _meta = _json(CONFIG)
     _audio = AudioStreamPlayer.new()
     _audio.process_mode = Node.PROCESS_MODE_ALWAYS
+    _audio.bus = "Voice"
     add_child(_audio)
 
 func handles(panel: String) -> bool:

@@ -305,7 +305,8 @@ func _ui_speak_current_shape() -> void:
     # Two independent concepts avoids adjective gender mismatch across locales.
     var phrase: String = "%s. %s." % [str(shapes.get(shape_key, shape_key)), str(colors.get(color_key, color_key))]
     var locale: String = "pt_BR" if language == "pt" else language
-    speaker.call("speak_text", phrase, locale, "tablet")
+    if not EduVoice.play_pair("W_SHAPE_" + shape_key.to_upper(), "W_COLOR_" + color_key.to_upper(), self, locale):
+        speaker.call("speak_text", phrase, locale, "tablet", "", self)
 
 
 func _ui_speak_move_hint() -> void:
@@ -313,7 +314,8 @@ func _ui_speak_move_hint() -> void:
     if speaker == null or not speaker.has_method("speak_text"):
         return
     var locale: String = "pt_BR" if language == "pt" else language
-    speaker.call("speak_text", str(MESSAGES.get(language, MESSAGES["en"])["move"]), locale, "tablet")
+    if not EduVoice.play_game_help(self, "SIM_10"):
+        speaker.call("speak_text", str(MESSAGES.get(language, MESSAGES["en"])["move"]), locale, "tablet", "", self)
 
 
 func _ui_play_sound(sound: AudioStream) -> void:

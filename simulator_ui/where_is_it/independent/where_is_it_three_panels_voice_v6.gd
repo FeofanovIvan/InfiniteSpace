@@ -285,7 +285,9 @@ func _v6_speak_preposition(key: String) -> void:
         locale = "pt_BR"
     # The project's existing system-TTS service chooses an available local
     # voice, respects its enabled/volume settings, and supports all six locales.
-    var success: bool = bool(speech.call("speak_text", _word(key).to_lower(), locale, "tablet"))
+    var success: bool = EduVoice.play_id("W_POSITION_" + key.to_upper(), self, locale)
+    if not success:
+        success = bool(speech.call("speak_text", _word(key).to_lower(), locale, "tablet", "", self))
     if success:
         _v6_last_word = key
         _v6_last_spoken_ms = now

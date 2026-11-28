@@ -19,7 +19,12 @@ func _ready() -> void:
         pressed.connect(_play_phrase)
 
 
-func configure(phrase: String, locale: String = "en", role: String = "tablet", character_id: String = "") -> void:
+var _recording_id := ""
+var _speech_owner: Node
+
+func configure(phrase: String, locale: String = "en", role: String = "tablet", character_id: String = "", recording_id: String = "", owner: Node = null) -> void:
+    _recording_id = recording_id
+    _speech_owner = owner
     phrase_text = phrase
     language_code = locale
     voice_role = role
@@ -29,7 +34,9 @@ func configure(phrase: String, locale: String = "en", role: String = "tablet", c
 func _play_phrase() -> void:
     var service: Node = get_node_or_null("/root/MikaVoice")
     if service != null and not phrase_text.strip_edges().is_empty():
-        service.call("speak_text", phrase_text, language_code, voice_role, speaker_id)
+        var owner: Node = _speech_owner if is_instance_valid(_speech_owner) else self
+        if _recording_id.is_empty() or not EduVoice.play_id(_recording_id, owner, language_code):
+            service.call("speak_text", phrase_text, language_code, voice_role, speaker_id, owner)
 
 
 func _install_style() -> void:

@@ -48,9 +48,6 @@ const MOLECULE_VOICE_LINES: Dictionary = {
 	"fr": {"intro": "Construisons une molécule ! Choisis un atome en bas et glisse-le vers un emplacement numéroté. Notre première molécule est ", "next": "Molécule suivante : ", "hint": "Un indice. Il te faut de l'élément ", "wrong": "Essaie un autre atome.", "win": "Bravo ! Molécule terminée !"},
 	"de": {"intro": "Wir bauen ein Molekül! Wähle unten ein Atom und ziehe es auf einen nummerierten Platz. Unser erstes Molekül ist ", "next": "Nächstes Molekül: ", "hint": "Ein Tipp. Du brauchst das Element ", "wrong": "Versuche ein anderes Atom.", "win": "Prima! Das Molekül ist fertig!"}
 }
-const MOLECULE_VOICE_REGIONS: Dictionary = {
-	"ru": "ru_ru", "en": "en_us", "pt": "pt_br", "es": "es_es", "fr": "fr_fr", "de": "de_de"
-}
 const TOOLBAR: Script = preload("res://simulator_ui/scripts/mika_shared_tracing_toolbar_v2.gd")
 const HUD: Script = preload("res://planet_hub/scripts/bottom_hud.gd")
 const GLYPH: Script = preload("res://simulator_ui/back_arrow_glyph.gd")
@@ -94,10 +91,8 @@ var _wrong_streak: int = 0
 var _completed := false
 var _finished := false
 var _auto_next_seconds: float = -1.0
-var _molecule_voice_ids: Dictionary = {}
 var _molecule_voice_intro: bool = true
 var _molecule_voice_started: bool = false
-var _molecule_voice_warned: bool = false
 var _molecule_voice_duck_sec: float = 0.0
 var _hint_slot := -1
 var _hint_remaining := 0.0
@@ -691,7 +686,7 @@ func _process(delta: float) -> void:
 	_time += delta
 	_voice_duck_music(delta)
 	if _auto_next_seconds >= 0.0:
-		if DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH) and DisplayServer.tts_is_speaking():
+		if DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH) and MikaVoice.is_speaking_for(self):
 			_auto_next_seconds = 1.65  # Start hold after speech finishes
 		else:
 			_auto_next_seconds -= delta
@@ -1005,7 +1000,7 @@ func _exit_tree() -> void:
 	if _feedback != null:
 		_feedback.call("stop_feedback")
 	if _molecule_voice_started and DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH):
-		DisplayServer.tts_stop()
+		MikaVoice.stop_for(self)
 	if is_instance_valid(_host_back):
 		_host_back.show()
 
@@ -1070,60 +1065,18 @@ func _voice_phrase(locale: String, key: String) -> String:
 	var text_map: Dictionary = MOLECULE_VOICE_LINES.get(locale, MOLECULE_VOICE_LINES["en"])
 	return str(text_map.get(key, ""))
 
-func _voice_available(locale: String) -> String:
-	if _molecule_voice_ids.has(locale):
-		return str(_molecule_voice_ids[locale])
-	if not DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH):
-		return ""
-	var voices: Array[Dictionary] = DisplayServer.tts_get_voices()
-	var preferred_language: String = str(MOLECULE_VOICE_REGIONS.get(locale, locale))
-	var best_id: String = ""
-	var best_score: int = -10000
-	for entry in voices:
-		var code: String = str(entry.get("language", "")).to_lower().replace("-", "_")
-		if not code.begins_with(locale + "_") and code != locale:
-			continue
-		var voice_id: String = str(entry.get("id", ""))
-		if voice_id.is_empty():
-			continue
-		var name: String = str(entry.get("name", ""))
-		var quality: String = (name + " " + voice_id).to_lower()
-		var score: int = 0
-		if code == preferred_language:
-			score += 55
-		if quality.contains("neural") or quality.contains("natural"):
-			score += 220
-		if quality.contains("premium"):
-			score += 180
-		if quality.contains("enhanced"):
-			score += 140
-		if quality.contains("siri"):
-			score += 75
-		if quality.contains("compact") or quality.contains("novelty") or quality.contains("robot"):
-			score -= 170
-		if score > best_score:
-			best_score = score
-			best_id = voice_id
-	_molecule_voice_ids[locale] = best_id
-	return best_id
-
 func _voice_speak(text: String) -> void:
 	if text.strip_edges().is_empty():
 		return
 	if _feedback != null:
 		_feedback.call("stop_feedback")
 	var code: String = _learning_lang if MOLECULE_VOICE_LINES.has(_learning_lang) else "en"
-	var voice_id: String = _voice_available(code)
-	if voice_id.is_empty():
-		if not _molecule_voice_warned:
-			_molecule_voice_warned = true
-			push_warning("Molecule Builder: no installed TTS voice for " + code + ". Install a macOS Enhanced/Premium voice for natural narration.")
+	if not MikaVoice.speak_text(text, code, "phase", "", self):
 		return
 	_molecule_voice_started = true
 	_molecule_voice_duck_sec = 0.85
 	if is_instance_valid(_ambient):
 		_ambient.volume_db = -39.0
-	DisplayServer.tts_speak(text, voice_id, 85, 1.0, 0.94, 0, true)
 
 func _voice_announce_current() -> void:
 	if _model.is_empty():
@@ -1134,7 +1087,10 @@ func _voice_announce_current() -> void:
 
 func _voice_read_element(element: String) -> void:
 	if ELEMENTS.has(element):
-		_voice_speak(_element_name(element))
+		if _feedback != null:
+			_feedback.call("stop_feedback")
+		if not EduVoice.play_id("W_ATOM_" + element.to_upper(), self):
+			_voice_speak(_element_name(element))
 
 func _voice_read_hint(required: String) -> void:
 	_voice_speak(_voice_phrase(_learning_lang, "hint") + _element_name(required))
@@ -1146,7 +1102,7 @@ func _voice_duck_music(delta: float) -> void:
 		_molecule_voice_duck_sec = maxf(0.0, _molecule_voice_duck_sec - delta)
 	var speaking: bool = false
 	if DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH):
-		speaking = DisplayServer.tts_is_speaking()
+		speaking = MikaVoice.is_speaking_for(self)
 	_ambient.volume_db = -39.0 if speaking or _molecule_voice_duck_sec > 0.0 else -26.0
 
 func _preview_atom_fill(index: int, element: String) -> Color:

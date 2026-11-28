@@ -223,12 +223,15 @@ func _speak_next_step() -> void:
         return
     if _phase == "care" and _correct_actions % 3 != 0:
         return
+    var step_ids := {"shovel": "DIG", "seed": "PLANT", "water": "WATER", "sun": "SUN", "minerals": "MINERALS"}
+    if step_ids.has(_expected) and EduVoice.play_id("G_LMC_GROW_TREE_" + str(step_ids[_expected]), self):
+        return
     var message: String = _step_speech()
     if message.is_empty():
         return
     var speaker: Node = get_node_or_null("/root/MikaVoice")
     if speaker != null and speaker.has_method("speak_text"):
-        speaker.call("speak_text", message, _language, "fungal")
+        speaker.call("speak_text", message, _language, "fungal", "", self)
 
 func _task_prefix() -> String:
     match _language:
@@ -244,10 +247,12 @@ func _play_intro() -> void:
     if _intro_spoken:
         return
     _intro_spoken = true
+    if EduVoice.play_game_intro(self, "LMC_GROW_TREE"):
+        return
     var voice: Node = get_node_or_null("/root/MikaVoice")
     if voice != null and voice.has_method("speak_text"):
         var locale := _language if _language != "pt" else "pt_BR"
-        voice.call("speak_text", _instruction_line(), locale, "fungal")
+        voice.call("speak_text", _instruction_line(), locale, "fungal", "", self)
 
 func _buzz(ms: int = 35) -> void:
     if OS.get_name() in ["Android", "iOS"]:
@@ -511,6 +516,9 @@ func _register_error(from_player: bool = true) -> void:
 
 func _finish(won: bool) -> void:
     _finished = true
+    if _feedback != null:
+        _feedback.call("stop_feedback")
+    EduVoice.play_id("G_LMC_GROW_TREE_GROWN", self)
     _won = won
     if won:
         _plant_level = 9

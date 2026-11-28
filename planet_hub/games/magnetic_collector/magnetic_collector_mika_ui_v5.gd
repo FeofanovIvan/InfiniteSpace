@@ -45,14 +45,19 @@ func _ready() -> void:
 
 
 func _v2_speak(key: String) -> void:
-	# v2 already announces the instructions and actual errors via TTS.
-	# Only replace its final completion TTS, so two voices never congratulate
-	# the child simultaneously; all existing pickup and drop SFX remain.
 	if key == "complete":
 		if _m31_action_voice != null:
 			_m31_action_voice.call("praise", _v2_locale())
 		return
-	super._v2_speak(key)
+	var cues := {"first": "INTRO", "horizontal": "HORIZONTAL", "vertical": "VERTICAL", "grab": "PICKUP", "bay": "RETURN"}
+	if cues.has(key):
+		if _m31_action_voice != null:
+			_m31_action_voice.call("stop_feedback")
+		if EduVoice.play_id("G_M31_MAGNETIC_COLLECTOR_" + str(cues[key]), self):
+			return
+	var locale: String = _v2_locale()
+	var phrases: Dictionary = SPEECH.get(locale, SPEECH["en"])
+	MikaVoice.speak_text(str(phrases.get(key, "")), locale, "magnetic", "", self)
 
 
 func _exit_tree() -> void:

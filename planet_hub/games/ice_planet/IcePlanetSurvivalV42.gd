@@ -176,8 +176,11 @@ func _v42_speak(key: String) -> void:
     # warnings and final loss messages retain their existing priority.
     if (key == "intro" or key == "crystal") and voice.has_method("is_reading") and bool(voice.call("is_reading")):
         return
+    var cue: String = "COLD" if key == "ice" else key.to_upper()
+    if EduVoice.play_id("G_SMC_ICY_PLANET_" + cue, self):
+        return
     var language: String = _interface_lang.substr(0, 2)
     var dictionary: Dictionary = SPEECH.get(language, SPEECH["en"])
     var sentence: String = str(dictionary.get(key, ""))
     if not sentence.is_empty():
-        voice.call("speak_text", sentence, "pt_BR" if language == "pt" else language, "phase")
+        voice.call("speak_text", sentence, "pt_BR" if language == "pt" else language, "phase", "", self)

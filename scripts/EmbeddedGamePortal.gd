@@ -9,6 +9,7 @@ func start_game(scene: String) -> void:
 	current_scene = scene
 
 func stop_game() -> void:
+	EduVoice.end_game()
 	active = false
 	current_scene = ""
 

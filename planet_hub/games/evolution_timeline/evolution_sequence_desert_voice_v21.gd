@@ -78,9 +78,11 @@ func _speak_instruction() -> void:
 func _speak_evolution_text(key: String) -> void:
     if _smoke_mode or not is_inside_tree():
         return
+    if key == "instruction" and EduVoice.play_game_intro(self, "NGC_EVOLUTION"):
+        return
     var voice: Node = get_node_or_null("/root/MikaVoice")
     if voice != null and voice.has_method("speak_text"):
-        voice.call("speak_text", _word(key), _language, "tablet", "evolution_timeline")
+        voice.call("speak_text", _word(key), _language, "tablet", "evolution_timeline", self)
 
 func _award() -> void:
     super._award()

@@ -333,6 +333,7 @@ void fragment() {
     _sfx.volume_db = -8.0
     add_child(_sfx)
     _voice_player = AudioStreamPlayer.new()
+    _voice_player.bus = "Voice"
     _voice_player.name = "RecordedColorVoice"
     if AudioServer.get_bus_index("VOICE") >= 0:
         _voice_player.bus = "VOICE"
@@ -800,6 +801,15 @@ func _speak_target() -> void:
 func _speak_color(id: String, voice_index: int, target: bool) -> void:
     if _feedback != null:
         _feedback.call("stop_feedback")
+    if target:
+        _voice_player.stop()
+        _voice_player.stream = null
+        if EduVoice.play_id("G_SMC_SOLUTION_LAB_TARGET_" + id.to_upper(), self):
+            return
+    if not target and EduVoice.play_id("W_COLOR_" + id.to_upper(), self):
+        _voice_player.stop()
+        _voice_player.stream = null
+        return
     var service: Node = get_node_or_null("/root/LanguageService")
     if voice_index >= 0 and service != null and service.has_method("get_color_voice"):
         var recorded: Variant = service.call("get_color_voice",voice_index)
@@ -825,7 +835,7 @@ func _speak_color(id: String, voice_index: int, target: bool) -> void:
             "de": phrase = "Stelle eine Lösung in dieser Farbe her: " + color
             "fr": phrase = "Prépare une solution de couleur " + color
             _: phrase = "Make a solution this color: " + color
-    tts.call("speak_text",phrase,"pt_BR" if _locale == "pt" else _locale,"phase")
+    tts.call("speak_text", phrase, "pt_BR" if _locale == "pt" else _locale, "phase", "", self)
 
 func _go_back() -> void:
     var portal: Node = get_node_or_null("/root/EmbeddedGamePortal")

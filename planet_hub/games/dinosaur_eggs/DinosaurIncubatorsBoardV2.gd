@@ -345,43 +345,11 @@ func _play_feedback(sound: AudioStream) -> void:
 
 
 func _voice_intro() -> void:
-    if not is_inside_tree() or not DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH):
+    if not is_inside_tree():
         return
-    var voice: String = _preferred_voice()
-    if voice.is_empty():
-        # If this device has no voice for the chosen language, stay silent.
-        return
-    var line: String = str(VOICE_INTRO.get(locale, VOICE_INTRO["en"]))
-    DisplayServer.tts_speak(line, voice, 78, 1.0, 0.94, 0, true)
-
-
-func _preferred_voice() -> String:
-    # Prefer localized higher-quality system voices, especially pt_BR.
-    var best_id: String = ""
-    var best_score: int = -100
-    for entry in DisplayServer.tts_get_voices():
-        var lang: String = str(entry.get("language", "")).to_lower().replace("-", "_")
-        if not lang.begins_with(locale.to_lower()):
-            continue
-        var name: String = str(entry.get("name", "")).to_lower()
-        var score: int = 0
-        if locale == "pt" and (lang.find("br") >= 0 or name.find("brasil") >= 0):
-            score += 12
-        for quality in ["premium", "enhanced", "natural", "neural", "siri"]:
-            if name.find(quality) >= 0:
-                score += 10
-        for undesirable in ["compact", "robot", "espeak"]:
-            if name.find(undesirable) >= 0:
-                score -= 8
-        if score > best_score:
-            best_score = score
-            best_id = str(entry.get("id", ""))
-    return best_id
-
-
-func _exit_tree() -> void:
-    if DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH) and DisplayServer.tts_is_speaking():
-        DisplayServer.tts_stop()
+    if not EduVoice.play_game_intro(self, "NGC_DINO_EGGS"):
+        var line: String = str(VOICE_INTRO.get(locale, VOICE_INTRO["en"]))
+        MikaVoice.speak_text(line, locale, "tablet", "", self)
 
 
 func _is_finished_rack(index: int) -> bool:

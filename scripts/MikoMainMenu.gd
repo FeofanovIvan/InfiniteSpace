@@ -537,6 +537,7 @@ func _open_game(scene_path: String) -> void:
 		portal.call("start_game", scene_path)
 	var original: Node = packed.instantiate()
 	original.name = "UnchangedGameFromSafeCityKids"
+	EduVoice.register_game(original)
 	_game_viewport.add_child(original)
 	_playing = true
 	_gallery.visible = false
